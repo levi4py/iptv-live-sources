@@ -25,8 +25,9 @@ from iptv_sync.cache_store import (
 from iptv_sync.checker import check_channels
 from iptv_sync.crawler import fetch_community_sources
 from iptv_sync.git_sync import commit_and_push
-from iptv_sync.models import Channel, CheckResult, ParseStats
-from iptv_sync.parser import normalize_url, parse_playlist
+from iptv_sync.models import Channel, CheckMode, CheckResult, ParseStats
+from iptv_sync.organizer import detect_mode_from_labels
+from iptv_sync.parser import normalize_url, parse_m3u, parse_playlist
 from iptv_sync.writer import write_outputs
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -76,6 +77,11 @@ def parse_args() -> argparse.Namespace:
         choices=["direct", "vpn"],
         default=None,
         help="仅将当前 output/live.m3u 快速导入为 direct 或 vpn 缓存（不发起网络请求）",
+    )
+    parser.add_argument(
+        "--reorganize-only",
+        action="store_true",
+        help="不发起网络探活，直接对当前 output/live.m3u 执行美化、按国家/地区重组与全局去重",
     )
     parser.add_argument("--concurrency", type=int, default=None, help="覆盖直连并发数")
     parser.add_argument("--timeout", type=float, default=None, help="覆盖请求超时（秒）")
@@ -197,8 +203,87 @@ async def main_async(args: argparse.Namespace) -> int:
     max_per_channel = (
         args.max_per_channel
         if args.max_per_channel is not None
-        else int(config.get("max_links_per_channel", 5))
+        else int(config.get("max_links_per_channel", 3))
     )
+
+    if args.reorganize_only:
+        live_path = output_dir / "live.m3u"
+        if not live_path.exists():
+            print(f"错误: 找不到 {live_path}，无法重组。", file=sys.stderr)
+            return 2
+        t0 = time.monotonic()
+        community_urls: set[str] = set()
+        comm_path = output_dir / "community.m3u"
+        if comm_path.exists():
+            c_parsed = parse_m3u(comm_path.read_text(encoding="utf-8", errors="ignore"), config, source="community")
+            community_urls = {normalize_url(ch.url) for ch in c_parsed.channels}
+
+        raw_text = live_path.read_text(encoding="utf-8", errors="ignore")
+        # Read original group-title before parse_m3u strips -直连/-代理/-需对应地区代理 suffixes
+        raw_mode_by_url: dict[str, CheckMode] = {}
+        pending_mode: CheckMode | None = None
+        for ln in raw_text.splitlines():
+            s = ln.strip()
+            if s.startswith("#EXTINF"):
+                if "-需对应地区代理" in s or "[需地区代理]" in s or "[需对应地区代理]" in s:
+                    pending_mode = "geo_proxy"
+                elif "-代理" in s or "[代理]" in s:
+                    pending_mode = "proxy"
+                elif "-直连" in s or "[直连]" in s:
+                    pending_mode = "direct"
+                else:
+                    pending_mode = None
+            elif s and not s.startswith("#"):
+                if pending_mode is not None:
+                    raw_mode_by_url[normalize_url(s)] = pending_mode
+                pending_mode = None
+
+        raw_parsed = parse_m3u(raw_text, config, source="primary")
+        reorg_results: list[CheckResult] = []
+        for ch in raw_parsed.channels:
+            if normalize_url(ch.url) in community_urls:
+                ch.source = "community"
+            inferred_mode = raw_mode_by_url.get(normalize_url(ch.url)) or detect_mode_from_labels(ch.group, ch.name) or "direct"
+            reorg_results.append(
+                CheckResult(
+                    channel=ch,
+                    ok=True,
+                    mode=inferred_mode,
+                    latency_ms=None,
+                    status_code=200,
+                    reason=f"reorganized_{inferred_mode}",
+                    resolved_url=ch.url,
+                )
+            )
+        elapsed = time.monotonic() - t0
+        paths = write_outputs(
+            output_dir=output_dir,
+            epg_urls=raw_parsed.epg_urls,
+            source_url="本地重组（output/live.m3u）",
+            stats=raw_parsed.stats,
+            results=reorg_results,
+            proxy_used=None,
+            elapsed_seconds=elapsed,
+            max_per_channel=max_per_channel,
+            env_label="reorganize-only（免重测）",
+            cache_restored=0,
+        )
+        print(f"重组完成! 输入 {len(reorg_results)} 条，耗时 {elapsed:.2f} 秒。")
+        for key, p in paths.items():
+            print(f"  - {key}: {p}")
+
+        git_cfg = config.get("git", {}) or {}
+        if (not args.no_push) and bool(git_cfg.get("auto_push", True)):
+            ok, msg = commit_and_push(
+                repo_dir=BASE_DIR,
+                output_dir=output_dir,
+                valid_count=len(reorg_results),
+                commit_prefix=str(git_cfg.get("commit_prefix", "chore: reorganize playlists")),
+                branch=str(git_cfg.get("branch", "main")),
+            )
+            print(msg)
+            return 0 if ok else 1
+        return 0
 
     print(f"当前运行环境: {env_label}")
 

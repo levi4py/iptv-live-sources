@@ -4,22 +4,48 @@ from iptv_sync.models import Channel, CheckResult, ParseStats
 from iptv_sync.writer import write_outputs
 
 
-def test_writer_limits_per_channel_and_splits_community(tmp_path: Path):
+def test_writer_global_dedup_and_single_country_groups(tmp_path: Path):
+    # CCTV1 appears across TWO different raw groups (央视卫视-A and 📺央视频道)
     results = [
         CheckResult(
-            channel=Channel(name=f"CCTV1 HD", group="央视卫视", url=f"http://cdn/{i}.m3u8", source="primary" if i < 4 else "gh:test"),
+            channel=Channel(
+                name="CCTV1 HD",
+                group="央视卫视-A" if i < 3 else "📺央视频道",
+                url=f"http://cdn/{i}.m3u8",
+                source="primary" if i < 2 else "gh:test",
+            ),
             ok=True,
             mode="direct",
-            latency_ms=float((7 - i) * 100),  # i=6 is fastest (100ms)
+            latency_ms=float((6 - i) * 100),  # i=5 is fastest (100ms)
         )
-        for i in range(7)
+        for i in range(6)
     ]
     results.append(
         CheckResult(
-            channel=Channel(name="CNN", group="美国频道", url="http://us/cnn.m3u8", is_overseas=True, source="iptv-org/us"),
+            channel=Channel(
+                name="CNN",
+                group="美国频道-代理",
+                url="http://us/cnn.m3u8",
+                is_overseas=True,
+                source="iptv-org/us",
+            ),
+            ok=True,
+            mode="proxy",
+            latency_ms=250.0,
+        )
+    )
+    results.append(
+        CheckResult(
+            channel=Channel(
+                name="CNN",
+                group="国际频道-直连",
+                url="http://us/cnn_direct.m3u8",
+                is_overseas=True,
+                source="iptv-org/us",
+            ),
             ok=True,
             mode="direct",
-            latency_ms=250.0,
+            latency_ms=400.0,
         )
     )
 
@@ -31,25 +57,26 @@ def test_writer_limits_per_channel_and_splits_community(tmp_path: Path):
         results=results,
         proxy_used=None,
         elapsed_seconds=1.5,
-        max_per_channel=5,
+        max_per_channel=3,
     )
 
     live_text = paths["live"].read_text(encoding="utf-8")
     community_text = paths["community"].read_text(encoding="utf-8")
     report_text = paths["report"].read_text(encoding="utf-8")
 
-    # 5 fastest CCTV1 links + 1 CNN = 6 total
-    assert live_text.count("#EXTINF:-1") == 6
-    # Fastest CCTV1 (i=6, 100ms) kept, slowest (i=0, 700ms and i=1, 600ms) trimmed
-    assert "http://cdn/6.m3u8" in live_text
+    # 3 fastest CCTV1 links + 2 CNN (direct + proxy) = 5 total
+    assert live_text.count("#EXTINF:-1") == 5
+    assert "http://cdn/5.m3u8" in live_text
+    assert "http://cdn/4.m3u8" in live_text
+    assert "http://cdn/3.m3u8" in live_text
     assert "http://cdn/0.m3u8" not in live_text
-    assert "http://cdn/1.m3u8" not in live_text
 
-    # community.m3u only contains non-primary sources (i=4,5,6 + CNN = 4)
-    assert community_text.count("#EXTINF:-1") == 4
-    assert "http://cdn/3.m3u8" not in community_text
-    assert "美国频道-直连" in community_text
+    # Single clean country/region group with badge in channel name
+    assert 'group-title="📺 央视频道"' in live_text
+    assert 'group-title="🇺🇸 美国"' in live_text
+    assert "CNN [代理]" in live_text
+    assert "CNN [直连]" in live_text
 
-    # Report records trimmed count and source table
-    assert "同名频道超出上限裁剪 | 2" in report_text
-    assert "| iptv-org/us |" in report_text
+    # community.m3u has all 5 since kept CCTV1 (3,4,5) and both CNNs are from community
+    assert community_text.count("#EXTINF:-1") == 5
+    assert "全局同名频道去重裁剪 | 3" in report_text

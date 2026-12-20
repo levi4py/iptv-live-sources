@@ -18,8 +18,8 @@ max_playlist_depth: 2
 # 输出目录（相对项目根目录或绝对路径）
 output_dir: "output"
 
-# 同分组内每个同名频道最多保留的最快备用线路数（0 或留空表示不限制）
-max_links_per_channel: 5
+# 全局同名频道最多保留的最快备用线路数（优先级: 直连 > 代理 > 需地区代理；0 或留空表示不限制）
+max_links_per_channel: 3
 
 # 双环境增量缓存设置（保存直连与 VPN/代理各自测通的结果，自动合并保留两边有效源）
 cache_dir: "cache"

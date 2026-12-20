@@ -1,11 +1,18 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from dataclasses import replace
 from datetime import datetime
 from pathlib import Path
 
 from .models import CheckResult, ParseStats
-from .parser import normalize_channel_name
+from .organizer import (
+    channel_in_group_sort_key,
+    dedup_key,
+    format_display_name,
+    group_sort_rank,
+    organize_channel,
+)
 
 
 def _escape_attr(value: str) -> str:
@@ -14,7 +21,7 @@ def _escape_attr(value: str) -> str:
 
 def _format_extinf(res: CheckResult) -> str:
     ch = res.channel
-    group_label = ch.display_group(res.mode)
+    display_name = format_display_name(res)
     attrs: list[str] = []
     if ch.tvg_id:
         attrs.append(f'tvg-id="{_escape_attr(ch.tvg_id)}"')
@@ -22,37 +29,38 @@ def _format_extinf(res: CheckResult) -> str:
         attrs.append(f'tvg-name="{_escape_attr(ch.tvg_name)}"')
     if ch.tvg_logo:
         attrs.append(f'tvg-logo="{_escape_attr(ch.tvg_logo)}"')
-    attrs.append(f'group-title="{_escape_attr(group_label)}"')
-    return f"#EXTINF:-1 {' '.join(attrs)},{ch.name}"
+    attrs.append(f'group-title="{_escape_attr(ch.group)}"')
+    return f"#EXTINF:-1 {' '.join(attrs)},{display_name}"
 
 
-def _sort_key(res: CheckResult) -> tuple[int, float]:
+def _sort_key(res: CheckResult) -> tuple[int, float, int]:
     mode_rank = {"direct": 0, "proxy": 1, "geo_proxy": 2, "failed": 3}.get(res.mode, 3)
     lat = res.latency_ms if res.latency_ms is not None else float("inf")
-    return (mode_rank, lat)
+    g_rank = group_sort_rank(res.channel.group)[0]
+    return (mode_rank, lat, g_rank)
 
 
-def _limit_per_channel(items: list[CheckResult], max_per_channel: int) -> tuple[list[CheckResult], int]:
-    """Within each display group, keep at most max_per_channel fastest links per normalized name."""
+def _limit_per_channel_global(
+    items: list[CheckResult],
+    max_per_channel: int,
+) -> tuple[list[CheckResult], int]:
+    """Globally deduplicate by normalized channel name across all groups, keeping best max_per_channel links."""
     if max_per_channel <= 0:
         return items, 0
 
-    grouped: dict[str, list[CheckResult]] = defaultdict(list)
-    for item in items:
-        grouped[item.channel.display_group(item.mode)].append(item)
-
+    ordered = sorted(items, key=_sort_key)
+    seen_counts: dict[tuple[bool, str], int] = defaultdict(int)
     kept: list[CheckResult] = []
     trimmed = 0
-    for group_items in grouped.values():
-        group_items.sort(key=_sort_key)
-        seen_names: dict[str, int] = defaultdict(int)
-        for item in group_items:
-            key = normalize_channel_name(item.channel.name)
-            if seen_names[key] >= max_per_channel:
-                trimmed += 1
-                continue
-            seen_names[key] += 1
-            kept.append(item)
+
+    for item in ordered:
+        key = dedup_key(item.channel)
+        if seen_counts[key] >= max_per_channel:
+            trimmed += 1
+            continue
+        seen_counts[key] += 1
+        kept.append(item)
+
     return kept, trimmed
 
 
@@ -65,10 +73,11 @@ def _write_m3u(path: Path, epg_urls: list[str], items: list[CheckResult]) -> Non
 
     grouped: dict[str, list[CheckResult]] = defaultdict(list)
     for item in items:
-        grouped[item.channel.display_group(item.mode)].append(item)
+        grouped[item.channel.group].append(item)
 
-    for group_items in grouped.values():
-        group_items.sort(key=_sort_key)
+    for group_name in sorted(grouped.keys(), key=group_sort_rank):
+        group_items = grouped[group_name]
+        group_items.sort(key=channel_in_group_sort_key)
         for item in group_items:
             lines.append(_format_extinf(item))
             lines.append(item.channel.url)
@@ -108,16 +117,17 @@ def _write_report(
         source_stats.setdefault(r.channel.source, {"checked": 0, "valid": 0, "kept": 0})["kept"] += 1
 
     group_stats: dict[str, dict[str, float]] = {}
-    for r in all_results:
-        g = r.channel.display_group(r.mode) if r.ok else r.channel.group
+    for r in kept_valid:
+        g = r.channel.group
         st = group_stats.setdefault(g, {"valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0})
-        if r.ok:
-            st["valid"] += 1
-            if r.latency_ms is not None:
-                st["lat_sum"] += r.latency_ms
-                st["lat_cnt"] += 1
-        else:
-            st["failed"] += 1
+        st["valid"] += 1
+        if r.latency_ms is not None:
+            st["lat_sum"] += r.latency_ms
+            st["lat_cnt"] += 1
+    for r in failed:
+        g = r.channel.group
+        st = group_stats.setdefault(g, {"valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0})
+        st["failed"] += 1
 
     lines = [
         "# 直播源更新报告",
@@ -126,8 +136,8 @@ def _write_report(
         f"- **订阅来源**：{source_label}",
         f"- **运行环境**：{env_label}",
         f"- **代理端口**：{proxy_used if proxy_used else '未启用（直连或系统全局 VPN）'}",
-        f"- **单频道线路上限**：{max_per_channel if max_per_channel > 0 else '不限制'}",
-        f"- **检测耗时**：{elapsed_seconds:.1f} 秒",
+        f"- **全局单频道线路上限**：{max_per_channel if max_per_channel > 0 else '不限制'}",
+        f"- **检测/整理耗时**：{elapsed_seconds:.1f} 秒",
         "",
         "## 总体统计",
         "",
@@ -139,43 +149,44 @@ def _write_report(
         f"| 剔除 IPv6 字面量 URL | {stats.dropped_ipv6} |",
         f"| 剔除重复 URL | {stats.dropped_duplicate} |",
         f"| 剔除无效协议/URL | {stats.dropped_invalid_url} |",
-        f"| 本轮合并后总频道数 | {len(all_results)} |",
+        f"| 本轮输入频道总数 | {len(all_results)} |",
         f"| 跨环境缓存补回有效数 | {cache_restored} |",
-        f"| 有效/保留频道数（裁剪前） | {raw_valid_count} |",
-        f"| 同名频道超出上限裁剪 | {trimmed_count} |",
+        f"| 有效/保留频道数（去重前） | {raw_valid_count} |",
+        f"| 全局同名频道去重裁剪 | {trimmed_count} |",
         f"| **最终输出有效频道数** | **{len(kept_valid)}** |",
         f"| ├ 国内及常规有效 | {len(domestic)} |",
         f"| ├ 大陆外直连有效 | {len(overseas_direct)} |",
         f"| ├ 大陆外代理有效 | {len(overseas_proxy)} |",
-        f"| ├ 大陆外需对应地区代理（保留） | {len(overseas_geo)} |",
+        f"| ├ 大陆外需地区代理（保留） | {len(overseas_geo)} |",
         f"| └ 来自 GitHub/网络精选 | {len(community_valid)} |",
         f"| 明确死链剔除数 | {len(failed)} |",
         "",
-        "## 来源贡献统计",
+        "## 分组明细（按国家/地区优先排序）",
         "",
-        "| 来源 | 检测数 | 探活/保留 | 最终输出 |",
+        "| 分组 | 最终保留 | 死链 | 平均延迟 (ms) |",
         "| :--- | ---: | ---: | ---: |",
     ]
 
-    for src_name, st in sorted(source_stats.items(), key=lambda kv: (-kv[1]["kept"], kv[0])):
-        lines.append(f"| {src_name} | {st['checked']} | {st['valid']} | {st['kept']} |")
-
-    lines.extend(
-        [
-            "",
-            "## 分组明细",
-            "",
-            "| 分组 | 有效/保留 | 死链 | 平均延迟 (ms) |",
-            "| :--- | ---: | ---: | ---: |",
-        ]
-    )
-
-    for g, st in sorted(group_stats.items(), key=lambda kv: (-kv[1]["valid"], kv[0])):
+    for g in sorted(group_stats.keys(), key=group_sort_rank):
+        st = group_stats[g]
         valid_cnt = int(st["valid"])
         failed_cnt = int(st["failed"])
         lat_cnt = int(st["lat_cnt"])
         avg_lat = f"{st['lat_sum'] / lat_cnt:.0f}" if lat_cnt > 0 else "-"
         lines.append(f"| {g} | {valid_cnt} | {failed_cnt} | {avg_lat} |")
+
+    lines.extend(
+        [
+            "",
+            "## 来源贡献统计",
+            "",
+            "| 来源 | 输入数 | 探活/保留 | 最终输出 |",
+            "| :--- | ---: | ---: | ---: |",
+        ]
+    )
+
+    for src_name, st in sorted(source_stats.items(), key=lambda kv: (-kv[1]["kept"], kv[0])):
+        lines.append(f"| {src_name} | {st['checked']} | {st['valid']} | {st['kept']} |")
 
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -188,16 +199,21 @@ def write_outputs(
     results: list[CheckResult],
     proxy_used: str | None,
     elapsed_seconds: float,
-    max_per_channel: int = 5,
+    max_per_channel: int = 3,
     env_label: str = "direct",
     cache_restored: int = 0,
 ) -> dict[str, Path]:
-    """Write live.m3u, split playlists, community.m3u, and report.md into output_dir."""
+    """Write reorganized live.m3u, split playlists, community.m3u, and report.md into output_dir."""
     output_dir.mkdir(parents=True, exist_ok=True)
     updated_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-    raw_valid = [r for r in results if r.ok]
-    kept_valid, trimmed_count = _limit_per_channel(raw_valid, max_per_channel)
+    organized_results = [
+        replace(r, channel=organize_channel(r.channel))
+        for r in results
+    ]
+
+    raw_valid = [r for r in organized_results if r.ok]
+    kept_valid, trimmed_count = _limit_per_channel_global(raw_valid, max_per_channel)
 
     domestic = [r for r in kept_valid if not r.channel.is_overseas]
     overseas_direct = [r for r in kept_valid if r.channel.is_overseas and r.mode == "direct"]
@@ -225,7 +241,7 @@ def write_outputs(
         paths["report"],
         source_label=source_url,
         stats=stats,
-        all_results=results,
+        all_results=organized_results,
         kept_valid=kept_valid,
         trimmed_count=trimmed_count,
         max_per_channel=max_per_channel,
