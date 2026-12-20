@@ -1,0 +1,751 @@
+#EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟛
+http://222.186.39.21:35466/huya/23735126
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟞
+http://222.186.39.21:35466/huya/23863804
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟙𝟜
+http://222.186.39.21:35466/huya/23865036
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟙𝟝
+http://222.186.39.21:35466/huya/23829543
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟙𝟟
+http://222.186.39.21:35466/huya/23865058
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟚𝟘
+http://222.186.39.21:35466/huya/23734183
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="埋堆堆频道-需对应地区代理",埋堆堆 𝟚𝟙
+http://222.186.39.21:35466/huya/23728660
+#EXTINF:-1 tvg-id="nhk-bsp4k.jp" tvg-name="NHK BSP4K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg" group-title="4K/UHD频道-需对应地区代理",NHK BSP4K JP
+https://tgbot-sub.sharewithyou.dpdns.org/live/ilQnFTsbfwjRIEeQdhfQA1xde6o8ZzvUdY5UhPvuasy56NeUnRrTJ1seHmSxWJV4GwvXNm7MQMfTbHACz8skixLSIyxxPhQSl-shZMPmV1SHThhiYNoMclyzw5JZZ8hO1hqeDHExs9w_ZHqaNwHEiZDy6CZ_ul5Pm6lkNEAwj1stEFiJ6P-iDya8DC1Gh5aktfI1YYAECjY8vqf3lnpJzHyqTX7i-1-HECdSPl8k-k81hZU45UAYgmPqoc3p_zRGh8ShNJropCfiDnjw?u=1254950701
+#EXTINF:-1 tvg-id="nhk-bs8k.jp" tvg-name="NHK BS8K JP" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/NHK_BS8K_%282020%29.svg" group-title="4K/UHD频道-需对应地区代理",NHK BS8K JP
+https://tgbot-sub.sharewithyou.dpdns.org/live/2awaVQTRVoEkWKggsQFV554jvFkr2INL3OUiiEoPkeqWYDAUBNPzliwpH_Wsui8LUy6LycBOTQqfiPZ6rXnWnse1y0wmtaSMgn4E4UWvtS-2qutbox28GUYBT7ng-4mrND0GridvV69QV3iJZ07h4Eolf8P79VnfLa5yWnMWJzi48yPYf2Ik3u75O_0fn7RSoOBHbng2bDQphMlHVH7nGfAryQaNcOJfxLfA30AlYa1BxE8j-_9NV6JL_LIxVUdHRGvvXHbxDzWCqw?u=1254950701
+#EXTINF:-1 tvg-id="香港32台" tvg-name="香港32台" tvg-logo="https://epg.112114.xyz/logo/RTHKTV32.png" group-title="香港频道②-需对应地区代理",RTHK TV 32台
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="香港33台" tvg-name="香港33台" tvg-logo="https://epg.112114.xyz/logo/RTHKTV33.png" group-title="香港频道②-需对应地区代理",RTHK TV 33台
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="香港34台" tvg-name="香港34台" tvg-logo="https://epg.112114.xyz/logo/RTHKTV34.png" group-title="香港频道②-需对应地区代理",RTHK TV 34台
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-id="stream-53c86d82-edef-4e22-8e84-4275df3365b5" tvg-name="PT: NBA TV" group-title="赛事-NBA-需对应地区代理",PT: NBA TV
+https://iptv.852851.xyz/l/uXnHbKo8ZmU5RRdq3lVy6Y063GyLwABXA_Zdib3lgwQcrrrXdA5G3q7FYrjn5C9f/index.m3u8
+#EXTINF:-1 tvg-id="stream-be87cb4f-83b6-4a6c-aa6d-3de6914dd3fb" tvg-name="CA: NBA TV Canada" group-title="赛事-NBA-需对应地区代理",CA: NBA TV Canada
+https://iptv.852851.xyz/l/5UwCaqNBaRq2qB4xb3tKGY6QU5j3MkJQyDKddKgtSSg3Wc1aO8vHDeFnyVurVyRV/index.m3u8
+#EXTINF:-1 tvg-id="stream-d4cd7b2e-a947-411e-b60c-0c97235ff22e" tvg-name="CA: NBA TV" group-title="赛事-NBA-需对应地区代理",CA: NBA TV
+https://iptv.852851.xyz/l/QOsPPE_EHWOtRxfgQbWGsb_VwSwNA_lDYkLMhWVo_XZhb_VEJ8hnHiJozKFeqm7g/index.m3u8
+#EXTINF:-1 tvg-id="stream-69222d32-83b8-47ca-bda1-a19a9fb1598d" tvg-name="AR: BEIN SPORTS NBA" tvg-logo="http://x12tv.co/mbc/bein-sport-1-logo.png" group-title="赛事-NBA-需对应地区代理",AR: BEIN SPORTS NBA
+https://iptv.852851.xyz/l/lcvnZPJ8MXe3gYvEvJ3WnoslQzzqlKq7KRCx20PfE6btiXCWiiOpYe7xTMOiRNTL/index.m3u8
+#EXTINF:-1 tvg-id="stream-d5d2a67e-1b3f-4245-978e-17bcf2108ae2" tvg-name="USA: NBA" group-title="赛事-NBA-需对应地区代理",USA: NBA
+https://iptv.852851.xyz/l/gGVQhAHeb8zpjCPTKPg1kav24dULLnOJZd0qEqyws5eempyDtUQzw3Hc0a1Hg_36/index.m3u8
+#EXTINF:-1 tvg-id="stream-6d07515b-f5fd-4c76-8d28-a67b01115c50" tvg-name="USA: NBA TV" group-title="赛事-NBA-需对应地区代理",USA: NBA TV
+https://iptv.852851.xyz/l/zSkfkOp-MsRloz91jdZebcqYeChQXQgEGYegW5R6AbYYmd6IIFz7LCPorGPZ6ZqK/index.m3u8
+#EXTINF:-1 tvg-id="stream-7e175c6e-fbc1-4642-8bd2-b678fd6557e2" tvg-name="USA: NBA WASHINGTON WIZARDS" group-title="赛事-NBA-需对应地区代理",USA: NBA WASHINGTON WIZARDS
+https://iptv.852851.xyz/l/ylAkGC48nkYAfTgG2YMhRAZb1-7d8yrfIeUE6uR3162tbJ2XJBGW-reds--P_hFz/index.m3u8
+#EXTINF:-1 tvg-id="stream-3d022590-5b72-4309-a732-8e7e5c254c63" tvg-name="USA: NBA UTAH JAZZ" group-title="赛事-NBA-需对应地区代理",USA: NBA UTAH JAZZ
+https://iptv.852851.xyz/l/zxCcXI90miZrk-Fi7T5vC3RoIm3X424WePk7wi2MQj1hp0erWRRba49tP_94DC0d/index.m3u8
+#EXTINF:-1 tvg-id="stream-93d77601-1d7a-47ee-9754-5fbcf4ce1ed1" tvg-name="USA: NBA TORONTO RAPTORS" group-title="赛事-NBA-需对应地区代理",USA: NBA TORONTO RAPTORS
+https://iptv.852851.xyz/l/1-Va-Kqllom3f50H7O6QBorpS5tHzb-yGMSm3_bFKsYS5gqEH28mDIA1Mbk3I22j/index.m3u8
+#EXTINF:-1 tvg-id="stream-cb25744b-d4cc-416d-94fc-0651458d2926" tvg-name="USA: NBA SACRAMENTO KINGS" group-title="赛事-NBA-需对应地区代理",USA: NBA SACRAMENTO KINGS
+https://iptv.852851.xyz/l/gNtqsZjsYVX9RXu0Zi6wADu03sxZSWSK4SniaE2zoQxnuh8KwCvaoVi_CuXSNs0S/index.m3u8
+#EXTINF:-1 tvg-id="stream-0410de65-ac73-4718-b0e7-54ec9efc0d5f" tvg-name="USA: NBA PORTLAND TRAIL BLAZERS" group-title="赛事-NBA-需对应地区代理",USA: NBA PORTLAND TRAIL BLAZERS
+https://iptv.852851.xyz/l/9G4zTycjdQOOrwDQcYQpFlKjnx_YpkAEUdpMtqkaoFeDe-3A-HaMkpZQe88Z2g-1/index.m3u8
+#EXTINF:-1 tvg-id="stream-f1da750d-4bdd-460b-adef-4eb15aa9bda5" tvg-name="USA: NBA PHOENIX SUNS" group-title="赛事-NBA-需对应地区代理",USA: NBA PHOENIX SUNS
+https://iptv.852851.xyz/l/Ga1D_S1sAN6gKtdU0n9R1kxGrELyh9lshoYxWXWMOAlMxerw8bpDPFWpuh9UJMzh/index.m3u8
+#EXTINF:-1 tvg-id="stream-76a7cd36-1357-4270-a065-c513522f4443" tvg-name="USA: NBA PHILADELPHIA 76ERS" group-title="赛事-NBA-需对应地区代理",USA: NBA PHILADELPHIA 76ERS
+https://iptv.852851.xyz/l/pPfsRHvuZadAwiywsfyFSJ6t3vmjPuoZO-gjrGQI5K9ySMOacrIkQGXu-_ZLhWxt/index.m3u8
+#EXTINF:-1 tvg-id="stream-903f82db-49b0-490a-8590-f5abf39d4fdd" tvg-name="USA: NBA ORLANDO MAGIC" group-title="赛事-NBA-需对应地区代理",USA: NBA ORLANDO MAGIC
+https://iptv.852851.xyz/l/EUnMFJp-JvpEyEv9iW19-7Pa2J--Rce97fFzsVh9wkFVq9VcYfIFL4S8srQfrLYE/index.m3u8
+#EXTINF:-1 tvg-id="stream-b69a435d-2d59-4171-9c03-f95de9b5c10a" tvg-name="USA: NBA OKLAHOMA CITY THUNDER" group-title="赛事-NBA-需对应地区代理",USA: NBA OKLAHOMA CITY THUNDER
+https://iptv.852851.xyz/l/DzMNbM3ZOZvb68b-5bafu6x4b4TlNQfG90hbkenySYnWlkUXqVQLHzbjeGKn9hxc/index.m3u8
+#EXTINF:-1 tvg-id="stream-d16d89fa-7b71-4c96-a7f1-26317b393e3a" tvg-name="USA: NBA NEW YORK KNICKS" group-title="赛事-NBA-需对应地区代理",USA: NBA NEW YORK KNICKS
+https://iptv.852851.xyz/l/_PRP_46W-4jMJZcMcGV1TPfNmATnXqTjyP9K_Sp1dYkLEzQsbGjUaDOWk6Nnyjy-/index.m3u8
+#EXTINF:-1 tvg-id="stream-9f48b033-12ad-4ed2-802a-131db4bf175b" tvg-name="USA: NBA NEW ORLEANS PELICANS" group-title="赛事-NBA-需对应地区代理",USA: NBA NEW ORLEANS PELICANS
+https://iptv.852851.xyz/l/vMvsoWHrqTnCLTr3lZOF6Eka8RFFZao9ySX69tUt55SzdZElf2hW3lsU7MMEMnPV/index.m3u8
+#EXTINF:-1 tvg-id="stream-adc7bc52-907b-4a7b-bdfd-1466ac1f8947" tvg-name="USA: NBA MINNESOTA TIMBERWOLVES" group-title="赛事-NBA-需对应地区代理",USA: NBA MINNESOTA TIMBERWOLVES
+https://iptv.852851.xyz/l/by4Bg4h2rtEUZE72DBz3e4S9Q7bCCg2T9XxCosVfGNbUfdaX58QugGwwTPlSvDNd/index.m3u8
+#EXTINF:-1 tvg-id="stream-1c9bf0ef-e826-4aae-a890-43dca2e66d8a" tvg-name="USA: NBA MILWAUKEE BUCKS" group-title="赛事-NBA-需对应地区代理",USA: NBA MILWAUKEE BUCKS
+https://iptv.852851.xyz/l/DU5_y9OU519n64pQrxRjsmIEpOpp54bplqpGIBsANF9uJfZb8etyIJPnt83etMnz/index.m3u8
+#EXTINF:-1 tvg-id="stream-d771ac99-4980-4ebe-a917-7331df458e86" tvg-name="USA: NBA MIAMI HEAT" group-title="赛事-NBA-需对应地区代理",USA: NBA MIAMI HEAT
+https://iptv.852851.xyz/l/L0XVBj60WzndbyUJMtDoUSs8aZqpLdhq9m1znAcLCJVUpmIHUmgzqKJovDCX_BBe/index.m3u8
+#EXTINF:-1 tvg-id="stream-3507a620-a221-4795-8aa4-99baf5d02f19" tvg-name="USA: NBA MEMPHIS GRIZZLIES" group-title="赛事-NBA-需对应地区代理",USA: NBA MEMPHIS GRIZZLIES
+https://iptv.852851.xyz/l/43GpYo9OWjMbLugn1jrU6Ttz7ezAFLkIon1mB51xheaJwxWucspaMqtDkU9ebDXk/index.m3u8
+#EXTINF:-1 tvg-id="stream-4fcf9028-bc59-4d94-8cfd-85000f060dbf" tvg-name="USA: NBA LOS ANGELES LAKERS" group-title="赛事-NBA-需对应地区代理",USA: NBA LOS ANGELES LAKERS
+https://iptv.852851.xyz/l/cIMZT7CR_KsxgJcGk-3Xg9gblMczmYwO_ssFTwRv-5Ez_93hYN-L2YYa7OS0KdY3/index.m3u8
+#EXTINF:-1 tvg-id="stream-d888eae7-05fd-4835-8069-21142feb1c3c" tvg-name="USA: NBA LOS ANGELES CLIPPERS" group-title="赛事-NBA-需对应地区代理",USA: NBA LOS ANGELES CLIPPERS
+https://iptv.852851.xyz/l/DULP2U9-fMh_CebtCT8JlHiX8co6akNQzVehfsIZoaydIEOvSt2SAIREtHS_VJs4/index.m3u8
+#EXTINF:-1 tvg-id="stream-d9c87aa5-5f88-43ba-bfb3-343ccab0edff" tvg-name="USA: NBA INDIANA PACERS" group-title="赛事-NBA-需对应地区代理",USA: NBA INDIANA PACERS
+https://iptv.852851.xyz/l/yjyboo4VznCIIl0fefJbmjfYneeN01vQYeX8AHV2xv2hUx7BDyJTfOndaSNDzR4d/index.m3u8
+#EXTINF:-1 tvg-id="stream-dafdcd2d-62de-4730-b83e-253a1a01d8eb" tvg-name="USA: NBA HOUSTON ROCKETS" group-title="赛事-NBA-需对应地区代理",USA: NBA HOUSTON ROCKETS
+https://iptv.852851.xyz/l/U9cKxvtKXiChh-8DTdbmZrTxLRLDHI7sKQwO7B7B5uflfO0YKiGTOxVbeO0OWK_y/index.m3u8
+#EXTINF:-1 tvg-id="stream-4f495a22-d38d-463c-b416-d226b8d6561f" tvg-name="USA: NBA GOLDEN STATE WARRIORS" group-title="赛事-NBA-需对应地区代理",USA: NBA GOLDEN STATE WARRIORS
+https://iptv.852851.xyz/l/3YXP9H6kHFwHH8dkdwXG5jyhgv24Rt28QdEtiD45-VpSs1JrHb_e7OPWtc2zDohH/index.m3u8
+#EXTINF:-1 tvg-id="stream-379b51b3-42c4-494c-99f7-ae8f8b4dcbf7" tvg-name="USA: NBA DETROIT PISTONS" group-title="赛事-NBA-需对应地区代理",USA: NBA DETROIT PISTONS
+https://iptv.852851.xyz/l/g4JwZ7pRhMAZURnxxtRKMlpSGxJ3xs4Qz1ALjdnVQ6YHTCIL0rPFwfXhJrVTIiCC/index.m3u8
+#EXTINF:-1 tvg-id="stream-eb02bd69-34f7-4133-95de-3a5e3d21217d" tvg-name="USA: NBA DENVER NUGGETS" group-title="赛事-NBA-需对应地区代理",USA: NBA DENVER NUGGETS
+https://iptv.852851.xyz/l/9E-ek2km871vTPrd0VO9aTqYVOux38vTw1qdJwDbFLoXiQeI3oOwh3hT1JLMB-Oc/index.m3u8
+#EXTINF:-1 tvg-id="stream-cd68ee52-f4d5-4e4c-a39b-aec088135739" tvg-name="USA: NBA DALLAS MAVERICKS" group-title="赛事-NBA-需对应地区代理",USA: NBA DALLAS MAVERICKS
+https://iptv.852851.xyz/l/8rSpnfRzkqelm5HhQC5otP3H2KJjidtxX0mxVdWB0IZKbRXyS4a5HaQbE311iNld/index.m3u8
+#EXTINF:-1 tvg-id="stream-03d97db9-2750-49ba-8a9d-57503a8989a9" tvg-name="USA: NBA CLEVELAND CAVALIERS" group-title="赛事-NBA-需对应地区代理",USA: NBA CLEVELAND CAVALIERS
+https://iptv.852851.xyz/l/DHVPcD8kXE-mb08W1KNzqM192GkVPvybWI9Yp9Ag3zS9zwCKDr77rArUkP1uP1bh/index.m3u8
+#EXTINF:-1 tvg-id="stream-a29e6f55-a7dc-45df-ad5a-2e0afc77bfbe" tvg-name="USA: NBA CHICAGO BULLS" group-title="赛事-NBA-需对应地区代理",USA: NBA CHICAGO BULLS
+https://iptv.852851.xyz/l/KBsNMpOz6GzwW_WxfFS3s43I5JIONYF0XTryanF8Q0y7CGatYnJpxICiOFlKzMYI/index.m3u8
+#EXTINF:-1 tvg-id="stream-37880c69-8a2e-445d-8cee-fc99df5252e0" tvg-name="USA: NBA CHARLOTTE HORNETS" group-title="赛事-NBA-需对应地区代理",USA: NBA CHARLOTTE HORNETS
+https://iptv.852851.xyz/l/-Yv74dhKuanDU49MlLJI-qcntKIq1Jhi2yZHzZEZijr6eS7HYv0MkUZppzsFB_Mq/index.m3u8
+#EXTINF:-1 tvg-id="stream-8843c0e1-1b37-410e-8748-391c8e8b28ec" tvg-name="USA: NBA BROOKLYN NETS" group-title="赛事-NBA-需对应地区代理",USA: NBA BROOKLYN NETS
+https://iptv.852851.xyz/l/r7C_jZUVAH0PvwTG56x7RFpuhXQPDcT_dI0ZZVraVBS3L8d0NVKesOlAxzrZ4H1P/index.m3u8
+#EXTINF:-1 tvg-id="stream-7bdda37b-bdbd-4aad-a135-4418fff977ac" tvg-name="USA: NBA BOSTON CELTICS" group-title="赛事-NBA-需对应地区代理",USA: NBA BOSTON CELTICS
+https://iptv.852851.xyz/l/JGRJv0lKnutobbL-NVChOzv_XByxaouIfWha6QWBZKbbjlrf-kkaVUCfG7HKqhdF/index.m3u8
+#EXTINF:-1 tvg-id="stream-bd7a28d2-c1e0-4ade-a760-1a4ba2ac9a7e" tvg-name="USA: NBA ATLANTA HAWKS" group-title="赛事-NBA-需对应地区代理",USA: NBA ATLANTA HAWKS
+https://iptv.852851.xyz/l/d0urS9avBN0SeWQWQvjiLLI_Voj9zG1u4DtHx9lGnp_ipahJMEhmcZmv5U41ZTGc/index.m3u8
+#EXTINF:-1 tvg-id="stream-c6568ba7-c80e-4ccd-8b0d-765d290b41bc" tvg-name="USA: NBA 45" group-title="赛事-NBA-需对应地区代理",USA: NBA 45
+https://iptv.852851.xyz/l/9HhKhNe-5jlzOlWIAiE-NRukeIgRygx2psENBRNsFJ91Bk58ZfO9vyvOUE6t9DAA/index.m3u8
+#EXTINF:-1 tvg-id="stream-bc404e9e-ff0c-4004-8734-c1d5c73b13a1" tvg-name="USA: NBA 44" group-title="赛事-NBA-需对应地区代理",USA: NBA 44
+https://iptv.852851.xyz/l/P7Nu98ecywVSZAI_sW48fBmr40K2auuGImy_ktasgTW95UotgmsJYbVI3inTO_3K/index.m3u8
+#EXTINF:-1 tvg-id="stream-17031c1f-1f30-47e4-861e-0c735d2c0ec9" tvg-name="USA: NBA 43" group-title="赛事-NBA-需对应地区代理",USA: NBA 43
+https://iptv.852851.xyz/l/bE6PJhd4mCD1v8xfPWfgbwUNDrr4XjJ-V09Oy1SdyPL5RLHWHWoWxcXV_mJoVsRW/index.m3u8
+#EXTINF:-1 tvg-id="stream-99b79771-a375-4f32-8ff9-ab6d3ccb0736" tvg-name="USA: NBA 42" group-title="赛事-NBA-需对应地区代理",USA: NBA 42
+https://iptv.852851.xyz/l/bXWCwmHAEvYR2IBt8d1xV1JSs8nam_ul2BxcG4K49rr0nUrDrZGmQj_D4e6B9neH/index.m3u8
+#EXTINF:-1 tvg-id="stream-faacb712-ad99-49cc-a12b-fb6e36ced663" tvg-name="USA: NBA 41" group-title="赛事-NBA-需对应地区代理",USA: NBA 41
+https://iptv.852851.xyz/l/0mNoemsyTh_KXsrdFsfYR5QF2qdQ8J3BMExJu5DyZITPqED6xnRHf9Bovdoxosh0/index.m3u8
+#EXTINF:-1 tvg-id="stream-d6420185-9b95-4dbe-92ce-79f95849e1e3" tvg-name="USA: NBA 40" group-title="赛事-NBA-需对应地区代理",USA: NBA 40
+https://iptv.852851.xyz/l/4pYuXL76uLmrz9K-kmZbaCUl_cJPeiEsNnPzJQwo_6-cFXeBuL1XfxsWQuVl7_k1/index.m3u8
+#EXTINF:-1 tvg-id="stream-c43b1b45-5976-4282-8d1a-8438bb649541" tvg-name="USA: NBA 39" group-title="赛事-NBA-需对应地区代理",USA: NBA 39
+https://iptv.852851.xyz/l/Q9gYyUJ5zGLC2WIMusl2_wh5NPPECu3BA5ymxYIMRjbJzoS5lh6RfZL43fJn6jfn/index.m3u8
+#EXTINF:-1 tvg-id="stream-be455d5f-6f7d-450c-854b-09e22028ee1e" tvg-name="USA: NBA 38" group-title="赛事-NBA-需对应地区代理",USA: NBA 38
+https://iptv.852851.xyz/l/xfGXGz3fLoS4g4-AZM-jyIrTYxPLaeNbVQJYk_haGlI0NNdbsvWYJdGSoeMpGoF4/index.m3u8
+#EXTINF:-1 tvg-id="stream-3f5d62c4-ccbc-4c2a-ac56-cde8ba5fbb4d" tvg-name="USA: NBA 37" group-title="赛事-NBA-需对应地区代理",USA: NBA 37
+https://iptv.852851.xyz/l/oUQ_Guck2XAmsWiMRE9NjXSHDneGMFjWwD1dOL8TVbf1MT81pq4ra2S1F9XZtUdl/index.m3u8
+#EXTINF:-1 tvg-id="stream-43b299e6-6507-4a90-a043-889951d74bcb" tvg-name="USA: NBA 36" group-title="赛事-NBA-需对应地区代理",USA: NBA 36
+https://iptv.852851.xyz/l/XIySRy1I1m946tJAzOOrCyIedS-hfxxYeQBYkhB_wgk4joCJq83KXsBwvb4u-0K7/index.m3u8
+#EXTINF:-1 tvg-id="stream-8524ea9b-da28-47b0-a4bf-c32f343247da" tvg-name="USA: NBA 35" group-title="赛事-NBA-需对应地区代理",USA: NBA 35
+https://iptv.852851.xyz/l/92KFE6YCK2rSg9RKr9uKtJKuRBlQbXPUdn2CG9_tg0qGMRA7EDjMlzwm0hEG8YH_/index.m3u8
+#EXTINF:-1 tvg-id="stream-df61b932-74e2-487f-80f5-128b0eb2b9cf" tvg-name="USA: NBA 34" group-title="赛事-NBA-需对应地区代理",USA: NBA 34
+https://iptv.852851.xyz/l/qq_aU8ZV702ZagEOBUiaQT0YSyNCRBCxSZTcYCOVHPIVGmtvzxTp99HYexSrT9Pu/index.m3u8
+#EXTINF:-1 tvg-id="stream-a8d1dde1-3cb8-47ca-a1c6-04060f367377" tvg-name="USA: NBA 33" group-title="赛事-NBA-需对应地区代理",USA: NBA 33
+https://iptv.852851.xyz/l/Jku6Hf5FqUhkNCN5_KVI71x7iKaco57t6qjoUW91A5wHi9_g05XfKkdDDH6DIdsO/index.m3u8
+#EXTINF:-1 tvg-id="stream-5e301dab-281e-4970-b313-debbfa3962ae" tvg-name="USA: NBA 32" group-title="赛事-NBA-需对应地区代理",USA: NBA 32
+https://iptv.852851.xyz/l/hJiohuvufmtUoFlJu6LoYhAJZrZ23yIp4-rv0yz1N2Mqpvcg3ZmUE9uUXJjeLSDs/index.m3u8
+#EXTINF:-1 tvg-id="stream-ec8e6f01-4f7b-4350-b929-abdc24b0a873" tvg-name="USA: NBA 31" group-title="赛事-NBA-需对应地区代理",USA: NBA 31
+https://iptv.852851.xyz/l/OxJyZsvUYrKTuLRheS05YINmk-CFb_l7tIx4gVlXl_ns1jQy6yWHN_Y9ZnbD_e1f/index.m3u8
+#EXTINF:-1 tvg-id="stream-969a1633-cd75-461b-9e80-d1f4a6db5cf6" tvg-name="USA: NBA 30" group-title="赛事-NBA-需对应地区代理",USA: NBA 30
+https://iptv.852851.xyz/l/xIpyFwmEialaTYyvW4Enl2PRfHM8uiylaH8KU9LFNVXmn5XAWITxFxgVlxwfdaK2/index.m3u8
+#EXTINF:-1 tvg-id="stream-9a9d81fb-d294-4cc1-8fdd-63bf9e302769" tvg-name="USA: NBA 29" group-title="赛事-NBA-需对应地区代理",USA: NBA 29
+https://iptv.852851.xyz/l/dAkc25aogOPrT8D3QRBTVjo71IjunWnmmgSe6enYg7wSWI-XayPOD1H7K3CINCdS/index.m3u8
+#EXTINF:-1 tvg-id="stream-77ec03d3-ac3e-431e-a4eb-3976802c3c0c" tvg-name="USA: NBA 28" group-title="赛事-NBA-需对应地区代理",USA: NBA 28
+https://iptv.852851.xyz/l/FXCwmGdIqa49By4WfI4kieerqQAcMzk6_1xRadIMzPyG-efSar4a7Ui43YUHPStZ/index.m3u8
+#EXTINF:-1 tvg-id="stream-fd270728-c625-4289-a804-ef190b6f05d7" tvg-name="USA: NBA 27" group-title="赛事-NBA-需对应地区代理",USA: NBA 27
+https://iptv.852851.xyz/l/emDsUnXKQTe57S-utwg82uIYFirQkPTBgLvc1Jh4BQRRcU_jvXoExQqW59zn-Bvw/index.m3u8
+#EXTINF:-1 tvg-id="stream-149ae606-cbb3-47bb-8f38-4d03eece83b9" tvg-name="USA: NBA 26" group-title="赛事-NBA-需对应地区代理",USA: NBA 26
+https://iptv.852851.xyz/l/BlVO2uTRFfafIzIlElEudNVAKqysYke_MZRfYCCxPCarPQBS2QiMApDWig0oPNF5/index.m3u8
+#EXTINF:-1 tvg-id="stream-54dba8b4-dc11-4a1a-8932-a1e7001702b9" tvg-name="USA: NBA 25" group-title="赛事-NBA-需对应地区代理",USA: NBA 25
+https://iptv.852851.xyz/l/sm6DdPoAqJwAU3YNAzb9OVaPuj-Q5GgBiwlmljA-LeHjlzToYC33pd-GAHVDKU9b/index.m3u8
+#EXTINF:-1 tvg-id="stream-f70d4068-9a4f-47bd-91e6-5d5318b3df66" tvg-name="USA: NBA 24" group-title="赛事-NBA-需对应地区代理",USA: NBA 24
+https://iptv.852851.xyz/l/HQmvSNJr41NlsvEroiqGZ4ZYw3yDHubEP8giHH2VQhefHZ3AJFKuaqyWqskOKugG/index.m3u8
+#EXTINF:-1 tvg-id="stream-16605416-778f-4379-927b-c8fb4c7be86f" tvg-name="USA: NBA 23" group-title="赛事-NBA-需对应地区代理",USA: NBA 23
+https://iptv.852851.xyz/l/RDNkfc_YFzvON7PwHui3x1RdbsA-UIaj5X3KMiOSLp0Y2T6vgtzAXHR_B5sls7Uf/index.m3u8
+#EXTINF:-1 tvg-id="stream-5ed6361d-624a-477a-a9a5-40845003c351" tvg-name="USA: NBA 22" group-title="赛事-NBA-需对应地区代理",USA: NBA 22
+https://iptv.852851.xyz/l/bAz7Cl8lBDTUvfINM_6eGo4hnMNA22r5g9TNp5QLMXws7rG8N1QKBK98ahEl1fzP/index.m3u8
+#EXTINF:-1 tvg-id="stream-af67336f-835c-4768-affa-4c55e939706a" tvg-name="USA: NBA 21" group-title="赛事-NBA-需对应地区代理",USA: NBA 21
+https://iptv.852851.xyz/l/sSd4f4I07RQlXjpL_cSA66GAw8VzS4A9nmLO5gyj2v_R7tPbXSMbllqk0ieyJAJo/index.m3u8
+#EXTINF:-1 tvg-id="stream-776fe80d-9738-4759-ab71-079d2f007932" tvg-name="USA: NBA 20" group-title="赛事-NBA-需对应地区代理",USA: NBA 20
+https://iptv.852851.xyz/l/jU_E6W4q6m6sCzBTLXSbIbK5OqVuoUzduqlKhvmUZnWtZ8CVPCZ3mEJe4PVtiU3s/index.m3u8
+#EXTINF:-1 tvg-id="stream-0425c610-e300-404d-a249-fc2f79ef21f7" tvg-name="USA: NBA 19" group-title="赛事-NBA-需对应地区代理",USA: NBA 19
+https://iptv.852851.xyz/l/hEej88TyLJFUPHqxj9Rjo1a3EjD2qDdfh5F4nt0FNMvgimRj9cZXmeCthUwx5Ysm/index.m3u8
+#EXTINF:-1 tvg-id="stream-49545b74-5e58-46d2-a7dd-bf43ec6dfafb" tvg-name="USA: NBA 18" group-title="赛事-NBA-需对应地区代理",USA: NBA 18
+https://iptv.852851.xyz/l/DwmOpO5d0TvHugLg2XdUM2iHN_gprasvVaQTZA_Ov39L2WrpazV16ATki7JwbAI1/index.m3u8
+#EXTINF:-1 tvg-id="stream-6b4f79c4-9086-4907-810c-c4d6cdfee993" tvg-name="USA: NBA 17" group-title="赛事-NBA-需对应地区代理",USA: NBA 17
+https://iptv.852851.xyz/l/XWW5IdzmuXzijLrGehQZ2jzW_Cozsf_RDKsAkQE5eg_TddAYeB41Pbbkh6gh5rKt/index.m3u8
+#EXTINF:-1 tvg-id="stream-03a6a0e2-b45f-4d00-b8a6-d3d684c53c4a" tvg-name="USA: NBA 16" group-title="赛事-NBA-需对应地区代理",USA: NBA 16
+https://iptv.852851.xyz/l/h-ZWobNP7GfoK3fz2n07uizuSFlo755zv24JxDr26RoT6dij7eUIXAfRXABdysO4/index.m3u8
+#EXTINF:-1 tvg-id="stream-94cedac9-cca9-4429-9590-bdec042ffa59" tvg-name="USA: NBA 14" group-title="赛事-NBA-需对应地区代理",USA: NBA 14
+https://iptv.852851.xyz/l/IKHadky-EV_DAv4qwEQrX3EO_goMj4uKdbQW1zuAsRiG4wi7i6qN_filDGqXDLkM/index.m3u8
+#EXTINF:-1 tvg-id="stream-2f9dc34e-ab0a-4244-a805-f1f9cb142f68" tvg-name="USA: NBA 13" group-title="赛事-NBA-需对应地区代理",USA: NBA 13
+https://iptv.852851.xyz/l/FySKDMnqqyX-kE6WVGX5rfANSHnyejGA7Cz3NZ1_cTSmvJg5XKvSA1oe_rFAV_wd/index.m3u8
+#EXTINF:-1 tvg-id="stream-18ea0746-67bd-4bad-83f7-81e4d5181773" tvg-name="USA: NBA 12" group-title="赛事-NBA-需对应地区代理",USA: NBA 12
+https://iptv.852851.xyz/l/L5rCvCvs-7MLuciHXVwLcO7uBPcO7KUmvPWowXxqGDfHwweDG7d1tUd42fWf2G-r/index.m3u8
+#EXTINF:-1 tvg-id="stream-8965359f-c9d4-4bd2-8eca-c24aa09c8a89" tvg-name="USA: NBA 11" group-title="赛事-NBA-需对应地区代理",USA: NBA 11
+https://iptv.852851.xyz/l/-_vZlMBkBWsDK8Sqs9t5qqXMvwUqTGNp9Zji7tp9yik7Ozwlv79wZ3AXJiC02nU4/index.m3u8
+#EXTINF:-1 tvg-id="stream-f78266a2-1ff5-44c5-9c0f-c7b1c53a41b9" tvg-name="USA: NBA 10" group-title="赛事-NBA-需对应地区代理",USA: NBA 10
+https://iptv.852851.xyz/l/TzFXmZ7TUUahF0SNRVXhsgbRGqmSfBcUD7H2dsqmgttRtYI2EvzmBA4HiTFl97qO/index.m3u8
+#EXTINF:-1 tvg-id="stream-87e66965-3c01-4876-acd7-7bd4dfe50d55" tvg-name="USA: NBA 08" group-title="赛事-NBA-需对应地区代理",USA: NBA 08
+https://iptv.852851.xyz/l/la4ABHMX40v08ZtomSM35nx8wlyWjF-O4RMRmTt5NtGCJQ7m76XQD_BJnUByMIgA/index.m3u8
+#EXTINF:-1 tvg-id="stream-fa6a15a0-85a4-44bd-a29d-601bd9928001" tvg-name="USA: NBA 02" group-title="赛事-NBA-需对应地区代理",USA: NBA 02
+https://iptv.852851.xyz/l/6REf_A_837vINh6wBPMbHeqnZUxAXb2K4eMZtgBDtUl-cl1jzI45emUpVUKiJzC6/index.m3u8
+#EXTINF:-1 tvg-id="stream-a2327602-51b9-4ca9-ade4-6e16f61aef05" tvg-name="USA: NBA 01" group-title="赛事-NBA-需对应地区代理",USA: NBA 01
+https://iptv.852851.xyz/l/-gbAUAlDlFkEhV_H-YuS7YHBiT7_uIWpHI31nzVjRcxPEnWpFaYQjKgImfK-TnUT/index.m3u8
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://epg.iill.top/logo/五星体育.png" group-title="赛事-F1-需对应地区代理",五星体育2
+https://kan.waiguotai.top/appletvf1.m3u8
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://epg.iill.top/logo/五星体育.png" group-title="赛事-F1-需对应地区代理",五星体育3
+https://cdn.qd.je/163189/wxty
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://epg.iill.top/logo/五星体育.png" group-title="赛事-F1-需对应地区代理",五星体育 {上海移动专用}
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001018/index.m3u8
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://epg.iill.top/logo/五星体育.png" group-title="赛事-F1-需对应地区代理",五星体育 {上海联通专用}
+http://live.zhongping.jsinfo.net:6060/live/program/live/wxtyhd8m/8000000/mnf.m3u8?m3u8_level=2
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/luoluowoaini/666-@iill-logo-mytvsuper/广东体育.png" group-title="赛事-F1-需对应地区代理",广东体育
+https://181166.xyz/gdty
+#EXTINF:-1 tvg-id="rch_94" tvg-name="NEW KPOP" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/new_kpop.png" group-title="日本频道-需对应地区代理",NEW KPOP
+https://ads.its-newid.net/api/manifest.m3u8?tp=r_channel&channel_name=newkpop&channel_id=newid_165
+#EXTINF:-1 tvg-id="rch_42" tvg-name="映画（年齢制限あり）" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_42.png" group-title="日本频道-需对应地区代理",映画（年齢制限あり）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-movie2cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="hdgd01" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="日本频道-需对应地区代理",NHK G
+http://58.82.168.138:5002/hdgd01.m3u8?token=guoziyun&gid=hdgd01&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd02" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png" group-title="日本频道-需对应地区代理",NHK E
+http://58.82.168.138:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd03" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png" group-title="日本频道-需对应地区代理",NTV
+http://58.82.168.138:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd06" tvg-name="TV Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi.png" group-title="日本频道-需对应地区代理",TV Asahi
+http://58.82.168.138:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd04" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png" group-title="日本频道-需对应地区代理",TBS
+http://58.82.168.138:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd07" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png" group-title="日本频道-需对应地区代理",TV Tokyo
+http://58.82.168.138:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd05" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png" group-title="日本频道-需对应地区代理",Fuji TV
+http://58.82.168.138:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
+#EXTINF:-1 tvg-id="hdgd08" tvg-name="TOKYO MX1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx1.png" group-title="日本频道-需对应地区代理",TOKYO MX1
+http://58.82.168.138:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
+#EXTINF:-1 tvg-id="gx06" tvg-name="NHK G Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_osaka.png" group-title="日本频道-需对应地区代理",NHK G Osaka
+http://58.82.168.138:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
+#EXTINF:-1 tvg-id="gx01" tvg-name="MBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mbs.png" group-title="日本频道-需对应地区代理",MBS
+http://58.82.168.138:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
+#EXTINF:-1 tvg-id="gx02" tvg-name="ABC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/abc.png" group-title="日本频道-需对应地区代理",ABC
+http://58.82.168.138:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
+#EXTINF:-1 tvg-id="gx03" tvg-name="Kansai TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kansai_tv.png" group-title="日本频道-需对应地区代理",Kansai TV
+http://58.82.168.138:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
+#EXTINF:-1 tvg-id="gx04" tvg-name="ytv" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ytv.png" group-title="日本频道-需对应地区代理",ytv
+http://58.82.168.138:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
+#EXTINF:-1 tvg-id="gx05" tvg-name="TV Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_osaka.png" group-title="日本频道-需对应地区代理",TV Osaka
+http://58.82.168.138:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
+#EXTINF:-1 tvg-id="gx07" tvg-name="SUN" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sun.png" group-title="日本频道-需对应地区代理",SUN
+http://58.82.168.138:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
+#EXTINF:-1 tvg-id="bs11" tvg-name="NHK BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs.png" group-title="日本频道-需对应地区代理",NHK BS
+http://58.82.168.138:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
+#EXTINF:-1 tvg-id="bs02" tvg-name="BS NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_ntv.png" group-title="日本频道-需对应地区代理",BS NTV
+http://58.82.168.138:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying
+#EXTINF:-1 tvg-id="bs03" tvg-name="BS Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_asahi.png" group-title="日本频道-需对应地区代理",BS Asahi
+http://58.82.168.138:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying
+#EXTINF:-1 tvg-id="bs04" tvg-name="BS TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tbs.png" group-title="日本频道-需对应地区代理",BS TBS
+http://58.82.168.138:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying
+#EXTINF:-1 tvg-id="bs05" tvg-name="BS TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tv_tokyo.png" group-title="日本频道-需对应地区代理",BS TV Tokyo
+http://58.82.168.138:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying
+#EXTINF:-1 tvg-id="bs06" tvg-name="BS Fuji" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_fuji.png" group-title="日本频道-需对应地区代理",BS Fuji
+http://58.82.168.138:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying
+#EXTINF:-1 tvg-id="bs01" tvg-name="NHK BS4K" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs4k.png" group-title="日本频道-需对应地区代理",NHK BS4K
+http://58.82.168.138:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
+#EXTINF:-1 tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png" group-title="日本频道-需对应地区代理",WOWOW Prime
+http://58.82.168.138:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying
+#EXTINF:-1 tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png" group-title="日本频道-需对应地区代理",WOWOW Live
+http://58.82.168.138:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying
+#EXTINF:-1 tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png" group-title="日本频道-需对应地区代理",WOWOW Cinema
+http://58.82.168.138:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying
+#EXTINF:-1 tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png" group-title="日本频道-需对应地区代理",BS 10 Premium
+http://58.82.168.138:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying
+#EXTINF:-1 tvg-id="rch_49" tvg-name="Sky A" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sky_a.png" group-title="日本频道-需对应地区代理",Sky A
+http://58.82.168.138:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying
+#EXTINF:-1 tvg-id="rch_51" tvg-name="Gaora Sports" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gaora_sports.png" group-title="日本频道-需对应地区代理",Gaora Sports
+http://58.82.168.138:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying
+#EXTINF:-1 tvg-id="rch_75" tvg-name="Golf Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_network.png" group-title="日本频道-需对应地区代理",Golf Network
+http://58.82.168.138:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
+#EXTINF:-1 tvg-id="rch_85" tvg-name="Kayo Pops" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kayo_pops.png" group-title="日本频道-需对应地区代理",Kayo Pops
+http://58.82.168.138:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying
+#EXTINF:-1 tvg-id="rch_43" tvg-name="History" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/history.png" group-title="日本频道-需对应地区代理",History
+http://58.82.168.138:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying
+#EXTINF:-1 tvg-id="CH.572" tvg-name="TBS News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_news.png" group-title="日本频道-需对应地区代理",TBS News
+http://58.82.168.138:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying
+#EXTINF:-1 tvg-id="CH.566" tvg-name="CNNj" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cnnj.png" group-title="日本频道-需对应地区代理",CNNj
+http://58.82.168.138:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying
+#EXTINF:-1 tvg-id="CH.565" tvg-name="BBC News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bbc_news.png" group-title="日本频道-需对应地区代理",BBC News
+http://58.82.168.138:5002/cs15.m3u8?token=guoziyun&gid=cs15&channel=zhongying
+#EXTINF:-1 tvg-id="CH.603" tvg-name="JSport 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_1.png" group-title="日本频道-需对应地区代理",JSport 1
+http://58.82.168.138:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying
+#EXTINF:-1 tvg-id="CH.604" tvg-name="JSport 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_2.png" group-title="日本频道-需对应地区代理",JSport 2
+http://58.82.168.138:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying
+#EXTINF:-1 tvg-id="CH.606" tvg-name="JSport 3" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_3.png" group-title="日本频道-需对应地区代理",JSport 3
+http://58.82.168.138:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying
+#EXTINF:-1 tvg-id="CH.605" tvg-name="JSport 4" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_4.png" group-title="日本频道-需对应地区代理",JSport 4
+http://58.82.168.138:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying
+#EXTINF:-1 tvg-id="CH.608" tvg-name="Nittele G+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_g.png" group-title="日本频道-需对应地区代理",Nittele G+
+http://58.82.168.138:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying
+#EXTINF:-1 tvg-id="CH.688" tvg-name="Green Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/green_channel.png" group-title="日本频道-需对应地区代理",Green Channel
+http://58.82.168.138:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying
+#EXTINF:-1 tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png" group-title="日本频道-需对应地区代理",Nihon Eiga Senmon
+http://58.82.168.138:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying
+#EXTINF:-1 tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png" group-title="日本频道-需对应地区代理",Movie Plus
+http://58.82.168.138:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying
+#EXTINF:-1 tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png" group-title="日本频道-需对应地区代理",Eisei Gekijo
+http://58.82.168.138:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying
+#EXTINF:-1 tvg-id="CH.662" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png" group-title="日本频道-需对应地区代理",Jidaigeki Senmon
+http://58.82.168.138:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying
+#EXTINF:-1 tvg-id="CH.661" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png" group-title="日本频道-需对应地区代理",Home Drama Channel
+http://58.82.168.138:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying
+#EXTINF:-1 tvg-id="CH.654" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png" group-title="日本频道-需对应地区代理",LaLa TV
+http://58.82.168.138:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying
+#EXTINF:-1 tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png" group-title="日本频道-需对应地区代理",Family Gekijyo
+http://58.82.168.138:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying
+#EXTINF:-1 tvg-id="CH.613" tvg-name="Fuji TV NEXT" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_next.png" group-title="日本频道-需对应地区代理",Fuji TV NEXT
+http://58.82.168.138:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying
+#EXTINF:-1 tvg-id="CH.670" tvg-name="Animax" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animax.png" group-title="日本频道-需对应地区代理",Animax
+http://58.82.168.138:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying
+#EXTINF:-1 tvg-id="CH.668" tvg-name="Cartoon Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cartoon_network.png" group-title="日本频道-需对应地区代理",Cartoon Network
+http://58.82.168.138:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
+#EXTINF:-1 tvg-id="CH.669" tvg-name="Kids Staton" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kids_staton.png" group-title="日本频道-需对应地区代理",Kids Staton
+http://58.82.168.138:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying
+#EXTINF:-1 tvg-id="CH.620" tvg-name="Disney Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_channel.png" group-title="日本频道-需对应地区代理",Disney Channel
+http://58.82.168.138:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
+#EXTINF:-1 tvg-id="CH.672" tvg-name="Disney Junior" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_junior.png" group-title="日本频道-需对应地区代理",Disney Junior
+http://58.82.168.138:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying
+#EXTINF:-1 tvg-id="CH.640" tvg-name="MTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mtv.png" group-title="日本频道-需对应地区代理",MTV
+http://58.82.168.138:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying
+#EXTINF:-1 tvg-id="CH.639" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png" group-title="日本频道-需对应地区代理",Music Japan TV
+http://58.82.168.138:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying
+#EXTINF:-1 tvg-id="bs26" tvg-name="Space Shower TV (HD)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/space_shower_tv.png" group-title="日本频道-需对应地区代理",Space Shower TV (HD)
+http://58.82.168.138:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying
+#EXTINF:-1 tvg-id="CH.675" tvg-name="National Geographic Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/national_geographic_japan.png" group-title="日本频道-需对应地区代理",National Geographic Japan
+http://58.82.168.138:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying
+#EXTINF:-1 tvg-id="CH.676" tvg-name="Discovery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/discovery_channel.png" group-title="日本频道-需对应地区代理",Discovery Channel
+http://58.82.168.138:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
+#EXTINF:-1 tvg-id="CH.677" tvg-name="Animal Planet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animal_planet.png" group-title="日本频道-需对应地区代理",Animal Planet
+http://58.82.168.138:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying
+#EXTINF:-1 tvg-id="CH.544" tvg-name="Tabi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tabi_channel.png" group-title="日本频道-需对应地区代理",Tabi Channel
+http://58.82.168.138:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying
+#EXTINF:-1 tvg-id="CH.659" tvg-name="Mondo TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mondo_tv.png" group-title="日本频道-需对应地区代理",Mondo TV
+http://58.82.168.138:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying
+#EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" tvg-logo="https://i.imgur.com/sEWDmMD.png" group-title="日本频道-需对应地区代理",Fuji TV [Not 24/7]
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="日本频道-需对应地区代理",MNB World (1080p)
+https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
+#EXTINF:-1 tvg-id="NipponTV.jp@JOAXDTV" tvg-logo="https://i.imgur.com/IxD8V5X.png" group-title="日本频道-需对应地区代理",Nippon TV
+https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="TVAsahi.jp@JOEXDTV" tvg-logo="https://i.imgur.com/YCqB5Kj.png" group-title="日本频道-需对应地区代理",TV Asahi [Not 24/7]
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="TVTokyo.jp@JOTXDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png" group-title="日本频道-需对应地区代理",TV Tokyo
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="EBS1.kr" tvg-name="EBS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" group-title="韩国频道-需对应地区代理",EBS1
+https://tving-live-o2-skcdn.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjkzOTQ5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=PljIi3SfUnsZCNozYCrmGPKV2YINgO5alpC3dX-u2hGHep49EZdogAMQPXLUcPM5JpnBGAOxVhb6hDhozXdtFeTs8qEIcniRi6NsQOiIUPVU8KyCAP2vIayy30RdzYInI76an7ld3KzaSTwEqP76Hl~JGq8shoszKIDCGt~K5lmTaLwB3784DN8FOgwKZtmHkZ527QjrYZF3yWnJ0TpOkKBGrSx9aspwoFlNPopCTS9-9qom92eR1tssab7Xc~QxNptyLxm639GdkzdscYufcmUwCufpEfp3c-gh8geiLWTQdJ8eIEQObbWF6wwRgF~xauTJTQHJ62con-AFIWNLMw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="JTBC2.kr" tvg-name="JTBC2" tvg-logo="https://i.imgur.com/kljWkXS.png" group-title="韩国频道-需对应地区代理",JTBC2
+https://tving-live-o2-skcdn.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjkzNTg4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=kCrHmZU3ZWUcCCaqOV4fWxMyS3BFqRa1TqzXXTDetGmc9QNAPTrIHlP-honQ3vfF1TRTl6b9uJlzNMBUJWk4yuyi9KG~DwMQd4MqAo5qmJRiXs3GjXwHYrc7bAzq4R6S1MP93XLlWW7U6FpXSq5xNg57drZRAZzCHLPzXUlQ3MCYjz3g5DL6jKhHPlchohJdhsrAV41Vs1YhZQaFrFda7f7Y~tkK~aHtTeeP8oKvA1iKwO1dMbUAlF-Z9zMTlpxBndcveidKG4mgSdDTa7zYOJUALgEW2NJyNFQ5sYnjvvsWMtqSsC18HARiTGzbVZv9XNg46NrZcy0-NijNXrv39A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="KBS Drama.kr" tvg-name="KBS Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/KBS_DRAMA.svg/960px-KBS_DRAMA.svg.png" group-title="韩国频道-需对应地区代理",KBS Drama
+https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-02/kbsndrama-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMzc5NDgxfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=KR9FpgOSDs8aYVFoHJ~4MSnnbg6sZuGmUFCV5USfWZ2loT~u6qX6qs0NVZuAF~Kpyw4GhjXI4KNW8rd0BXM2-cMsrHJH5XYky24IzrjKyhW8V3914P8cc~K1oiqPsNNhBT9li-byroj~JoY37ZZpVJT694ECf~8ITSYZQKAcRe0i9uFUe4fZpJbk0cYbz3yRrogc0rqPw1aYrruwmKphpXRlmKJdw~E5rs7xsdA8za~MnkBAZIDbTFF6IAqH79bHhJcHqdlwpHe8t6DyDrs6olxw6bfQyOOCr8PElVIQZJxIOoqH~3F11H6ewUHBRhMueDFoDZRnd0WehIkSiO4YqQ__
+#EXTINF:-1 tvg-id="KBS Joy.kr" tvg-name="KBS Joy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KBS_JOY.svg/960px-KBS_JOY.svg.png" group-title="韩国频道-需对应地区代理",KBS Joy
+https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3ODMzNzk0ODF9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=J0sfhFaIL6B-TD8mmc529kNOJYoC6I~rNOx9fnF8AD-xlDWlm2gCyQbzpldD7313DXsivaYzhNz~YbKOoUFSKyjsqZlBobqQPBbuYmetFiIaAI3TSgH2Ahxad5GntPxkJkzqi3-YqAHBF19PQwC61IowhHc7ewC61t0UlZ216O6oV7YlthzLbtU-uOIbF--WW7bivPnmvNFVY9idrEmBWw8fB9zPAlW8EiPkeXzspCd~CUEaxUuYpNEHN3nyKQmbBbPbGryIYUV8lBiPo64S1iuKLFTheHUi0f5l0VqAKqcKKshzfmc9wNR6z93j-FLZ7trEEz1EMpmStxmi4CZEYQ__
+#EXTINF:-1 tvg-id="KBS LIFE.kr" tvg-name="KBS LIFE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/KBS_Life.svg/960px-KBS_Life.svg.png" group-title="韩国频道-需对应地区代理",KBS LIFE
+https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4MzQwMzk4NH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=cxwAr8fFdlTQGlt3Pf-4HuLXGOWHYJPvw5gIid1ZgvFeumUM9qdVXyv9xclw-4bNicrf154BlA8XfYeTqCDYqAbpKXaNpKsNqFPUdozw-p2wF~RsZYWJtH4YH-sSgiUVUZJp~FjneHup1Iahm7fkrfNOn7OO8Z3fSPA317pK6biwS6LyCCjnf0eDsVmg4Vy3AVy5BVEsOp~XrngZim3bACFR53vf41aOY~uJ2PFtyEvuZ1doGSmyh5sE4fn790IZYxQiymM6uIvqHPeNaDe9zVq8-r9rns4Xb1kCcQKucN6R84v0BGmsAoF1NvsHGz1DnUY3IWWyYbDaEiDy6foesQ__
+#EXTINF:-1 tvg-id="KBS Story.kr" tvg-name="KBS Story" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/KBS_Story.svg/960px-KBS_Story.svg.png" group-title="韩国频道-需对应地区代理",KBS Story
+https://kbsnw.gscdn.kbs.co.kr/kbsnw-02/kbsnw-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4MzQwMzk1OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Q9PPc2w7RPUGQgngY0efUC~Ogn6Tlq6OMoDWUjpjpfLvACp6h~zC3dJNSuWm5dZI0y2182sGsJEu5qTIR0xeHrNLyj1ntyq2R79LXII5aEmmz0gVaX-GC42B0ScDFQUPKbHj19UIuFGELYlmxnU0SRbJ3lOrzr7ohf4GNCPJOZ6w7n542eHNEbSNA48WpxYSYfpDdp70nSsgNoJmKfdp4VilqqlfX~sBacZ75BDbM~13p0duGu8IHpIhWT0rS8CXRECP0XuWonvCV9L-2ouwBLKek96bNMYRpsu41c0PKcUlLS0nc1iSX1qPKVojilOuW7edgAMSxaUK5YiTf3mH9Q__
+#EXTINF:-1 tvg-id="KBS WORLD.kr" tvg-name="KBS World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/KBS_World.svg/960px-KBS_World.svg.png" group-title="韩国频道-需对应地区代理",KBS World
+https://world.gscdn.kbs.co.kr/world-02/world-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4MzQwMzk0MX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AEGLMas5FW5kOxG11~HtAKDHZxdLjvUfWx9yzP3owQh0WaKOEPkObU2Pf9LncLEx3HooV8n~E7QwphZNfpcfI4CzqojO9DByNjoSmS9uHbR4yUPmJmwrNQIs4Dt3SQTfV~NSzXO5EF1w4QpTATMRH7wOrLrlamHmJrQzP84zHF0AFe8QBYSzKScddx5G9Oai11MBr4v20zPECvZaZnqkbofhBnYHMn63BCw7EX7jtG619UTEpDIvEGvssAYHT2bRWqYxEoTrxByNiKynx-m9pI~xME5njs7HT9QmqR3cYdfevh2EQOmApMiJqOB6~JAQfrFoDpd9-YwRe69Ov8a01A__
+#EXTINF:-1 tvg-id="KBS1.kr" tvg-name="KBS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/KBS_1_logo.svg/960px-KBS_1_logo.svg.png" group-title="韩国频道-需对应地区代理",KBS1
+https://tving-live-o2-skcdn.tving.com/o2/v1/0198f4a3d544153d786529a7c8050c/0198f4aec6841eb80e7929b1a2cc70/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMzE0MzUwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Xt8OaePSDG4HoOxNWcrV0cLm8jRxTm10XU6PiUbkqeadKEwnr6nv6QcpeI4LpvuuOFrqCPaRxY9gS9CTXzmWyBpleYOAsH5vlLiVmDXFgcj4CL3GyXhhxh0pZWzx1v5RyOUIMjr6yH0fiN8nuT-84U9qz3skMEKyKeUDnjmdaTER5mSLOVdvU7cUCT4lXCkuaAyFhb3U68Vx9j4JZJDnLbTj3keBZ1XjUQHpe-UvcdDvvGYP1FbDVmgud1nvY~NZ1UrGX~srLeyEUE~kGYNFq7DmAj292dIjJnkhvX8U-RlVoU0ucorSqR6sq6w~W3PPqAvBiYJFtVRmApaWqkvVEw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-name="MBN News" tvg-logo="https://iptv-epg.org/images/vqJcfsQuIktjWXVU00rkc8DfuTp4CJk40qRFLohcwXM5HXVpcevyYC7Hjt9tueQIQHRqUpzIAFb2Itz9vCUS82pO7-_cNhDAWH9w" group-title="韩国频道-需对应地区代理",MBN News
+https://tving-live-o2-skcdn.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjkzODY4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Sbx59RZWrHOI7TABM2FlzGt2hpEtZrP05tO1NIb2LTxNWJWoaAWZNSQaslDZxvzlgK9M~TBWtbdqesBsfW4k9eUp3YJnihxzptvF~CL8AsQSO-cc82rvQ3rIpOv545inUeSVz-uUuclzgnfpYbTKhFoC~G~MW39NcpO9DuazRmYgD5avhaku6KwK~QFnQu3dZbnRfjmHYu4ore9ERciTp0IF17EVpB3b~KNs3lJFUDHnQdCJAd7xiExMzAfdReA~40zboFUPrzQH0~H5nOIsR~SGTEdQpp4aR7IZOf3kvlkUuoYBVhfAHe~IA6AVYIqpfBlxH1XfcxncmX1DwgoEIA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="애니맥스.kr" tvg-name="Animax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" group-title="韩国频道-需对应地区代理",Animax
+https://tving-live-o2-skcdn.tving.com/o2/v1/019dd8e9cdf51eb80e7925af014fc2/019dd8ea6ac81eb80e7925af014fc5/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjk0MTEzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=SHearfmnz-oghc9qtHomk1NlUiZgi6aq0W16qec2yvyzHwS6Fa1Al1ZlqL8yAHdpD5bT2eihhAPdoRWzoLg6Es7ZmO1x6rGxOnJJqe~4CF5rTVppDsgYNkYwdzQxZFKPXnyj0Nlzq1CTkPnsD7F35V4zeQDgqzMODGNS1oZiJ-PmDoe9IsM6uplHGW0RRsnxedwfHDSpS-I0Jech6EAnoX4vm74eLA8US1BgHb0W1ZPrU4v7d6BnrzkISSaA-t~ZDuU99J3VNAN~48KxOtd4bwALkp6wZbeRRWCvciCMMGg~ao7eiF5RvIqLUhbxoF8-MXbFzWYji1NsVE-X3UoEVQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="애니플러스.kr" tvg-name="Aniplus" tvg-logo="https://i.imgur.com/ZDDMrQG.png" group-title="韩国频道-需对应地区代理",Aniplus
+https://tving-live-o2-skcdn.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8e1306f1eb80e7925af014fc0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjk0MTQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=XdbyItfCdWyeXr3rYqGEZB0xpiZg4LSL7zBIR1mHxs~MGLpXtsdwXfUt7t87FBd1sBumx6QE5Jaw7ED1wNpG-atadl7RoeYtZ0hUSUsgUrymjxEmKBbMyb7vUCnzqik26MoxWyKBNzGeBWKC96eaN1Wlm7LPSp795Fzg7cGLMSxCoNEvgvcH4zsIy4Ks5wjoi~3zy005GMj8YePr~QAVRZHnYAbV8rEG6c1HBK2v04RbS0uehyZtRA0u0UcR5IlJ7JNrvvR6igygAAqmxOA2xGRVUE1ntjONBfNBvJ~l9enAaALwyIZVnuIJ-N1kn51ACGLmEt-v7A7iKvy6fLQXgA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="국회방송.kr" tvg-name="NATV (국회방송)" tvg-logo="https://static.skylife.co.kr/upload/channel/201603/logo_natv.png" group-title="韩国频道-需对应地区代理",NATV (국회방송)
+https://tving-live-o2-skcdn.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjYwMDI3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=KNIJk16G2XdyCCvkaNxQHo8JplMV3rp98F5USlUMvbH8dYOoOYF5tcbgePD~oAYSY~8P7BrKunOuxWRNwXJXKwjQeeJeY~9LRLc0tI0kv915dSJlS9pRUTaPsnWfi39bWx~ORlRmydlZ4KxSFt1Z4ydLacgd0I86dNLnv-KsmYzVbXyMdA0amPqNiSPIpj9jPyh1Bb~DG3GHmd4galeMuQun2wDpwIzHlW7scelQima4fRfs4lbLNtiprm-FKk-QMBIGwmNM13eqbVdHhS6kylfUWelGonBPz1HBthbYQbCtt75z8ds6ciHyMpTTnA2mgi903fa1LjJxW1gHEhP8Gw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-name="News Today" tvg-logo="https://d2gpx7np84fwh1.cloudfront.net/media-io/2025/5/22/02NewsToday_logo.44f.9e6d94e2.png?width=384" group-title="韩国频道-需对应地区代理",News Today
+https://amg01923-amg01923c84-amgplt0187.playout.now3.amagi.tv/playlist/amg01923-amg01923c84-amgplt0187/playlist.m3u8
+#EXTINF:-1 tvg-id="YTN.kr" tvg-name="YTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/YTN_logo_2014.svg/960px-YTN_logo_2014.svg.png" group-title="韩国频道-需对应地区代理",YTN
+https://tving-live-o2-skcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzgzMjkzNjM5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=gY-kCkFCXcJGPf-robSTrzTso3JfsO4b1g2kGROesLsha9pOgI0gkEaKtusAmkfABJvJBDq9izd48Kf4gIKpy1-oUShCy5XIVCWCOXihw~ufo6BBMrPIaFraYThoDC9gqo8~64EhFOtIWVZoy~kbQhPy3DeS2xCgfIwccYx673j3~ltrX20yI7Z2WFHrlaERKhdPN8k90Di84NZBysdUYW--15Wv2WEeKdWFaePbbVN1DphLbIn2hbTG3jEo6OpFiAda5~dTQ651dDAQeeauPYnd4anLWzKe38b1eicS3R5SThyscCYnAtWCM2-fiAOR1gH35bl75u~~lMj~HBQYkw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
+#EXTINF:-1 tvg-id="ChannelA.kr@SD" tvg-logo="https://i.imgur.com/W9laHPD.png" group-title="韩国频道-需对应地区代理",Channel A [Geo-blocked]
+http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDGDTV.kr@SD" tvg-logo="https://i.imgur.com/gaBq1Lz.png" group-title="韩国频道-需对应地区代理",HLDG-DTV (1080p) [Not 24/7]
+https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
+#EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-logo="https://i.ibb.co/CwMZcpP/sky-main-event.png" group-title="英国频道-需对应地区代理",Sky Sports Main Event
+https://xemzi.short.gy/2000001
+#EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-logo="https://i.ibb.co/gwCk7Bc/sky-m-event-uhd.png" group-title="英国频道-需对应地区代理",Sky Sports Main Event UHD
+https://xemzi.short.gy/2000015
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-logo="https://i.ibb.co/rcSRMh9/sky-sports-pl.png" group-title="英国频道-需对应地区代理",Sky Sports Premier League
+https://xemzi.short.gy/2000002
+#EXTINF:-1 tvg-id="SkySp.Fball.HD.uk" tvg-logo="https://i.ibb.co/WcCrBqx/sky-football.png" group-title="英国频道-需对应地区代理",Sky Sports Football
+https://xemzi.short.gy/2000003
+#EXTINF:-1 tvg-id="SkySp.News.HD.uk" tvg-logo="https://i.ibb.co/7WMDvDP/sky-news.png" group-title="英国频道-需对应地区代理",Sky Sports News
+https://xemzi.short.gy/2000004
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-logo="https://i.ibb.co/h26bK2Q/sky-f1.png" group-title="英国频道-需对应地区代理",Sky Sports F1/Sky Sports Darts
+https://xemzi.short.gy/2000005
+#EXTINF:-1 tvg-id="SkySp.F1.uk" tvg-logo="https://i.imgur.com/aetKPNi.png" group-title="英国频道-需对应地区代理",Sky Sports F1/Sky Sports Darts UHD
+https://xemzi.short.gy/2000016
+#EXTINF:-1 tvg-id="SkySpCricket.HD.uk" tvg-logo="https://i.ibb.co/JyPnwvB/sky-cricket.png" group-title="英国频道-需对应地区代理",Sky Sports Cricket
+https://xemzi.short.gy/2000006
+#EXTINF:-1 tvg-id="SkySp.Mix.HD.uk" tvg-logo="https://i.ibb.co/7kYj5gc/sky-mix.png" group-title="英国频道-需对应地区代理",Sky Sports Mix
+https://xemzi.short.gy/2000008
+#EXTINF:-1 tvg-id="SkySp.Golf.HD.uk" tvg-logo="https://i.ibb.co/QvhY4tX/sky-golf.png" group-title="英国频道-需对应地区代理",Sky Sports Golf
+https://xemzi.short.gy/2000009
+#EXTINF:-1 tvg-id="SkySp.Racing.HD.uk" tvg-logo="https://i.ibb.co/Hnp1hBz/sky-racing.png" group-title="英国频道-需对应地区代理",Sky Sports Racing
+https://xemzi.short.gy/2000010
+#EXTINF:-1 tvg-id="SkySp.ActionHD.uk" tvg-logo="https://i.ibb.co/VqtQrDq/sky-action.png" group-title="英国频道-需对应地区代理",Sky Sports Action/Sky Sports NFL
+https://xemzi.short.gy/2000011
+#EXTINF:-1 tvg-id="SkySp+HD.uk" tvg-logo="https://i.ibb.co/ccNV9ppd/Sky-Sportsplus.png" group-title="英国频道-需对应地区代理",Sky Sports+
+https://xemzi.short.gy/2000012
+#EXTINF:-1 tvg-id="SkySp.Tennis.HD.uk" tvg-logo="https://i.imgur.com/ZNUDU1r.png" group-title="英国频道-需对应地区代理",Sky Sports Tennis
+https://xemzi.short.gy/2000013
+#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-logo="https://i.imgur.com/1EYnddH.png" group-title="英国频道-需对应地区代理",TNT Sports 1
+https://xemzi.short.gy/2000021
+#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-logo="https://i.imgur.com/YtGYRIB.png" group-title="英国频道-需对应地区代理",TNT Sports 2
+https://xemzi.short.gy/2000022
+#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-logo="https://i.imgur.com/z1d9M65.png" group-title="英国频道-需对应地区代理",TNT Sports 3
+https://xemzi.short.gy/2000023
+#EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" tvg-logo="https://i.imgur.com/K92UuvG.png" group-title="英国频道-需对应地区代理",TNT Sports 4
+https://xemzi.short.gy/2000024
+#EXTINF:-1 tvg-id="TNT.Sports.Ultimate.uk" tvg-logo="https://i.ibb.co/QqGdJnM/TNTSprts-U.png" group-title="英国频道-需对应地区代理",TNT Sports Ultimate
+https://xemzi.short.gy/2000031
+#EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two UK" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="英国频道-需对应地区代理",BBC Two UK
+https://xemzi.short.gy/1000002
+#EXTINF:-1 tvg-id="BBCOne.uk@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One East (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@EastMidlands" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One East Midlands (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@EastMidlandsHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One East Midlands HD [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthEastCumbria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One North East & Cumbria (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthEastCumbriaHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One North East & Cumbria HD [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthWest" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One North West (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthWestHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One North West HD [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthernIreland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Northern Ireland (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@NorthernIrelandHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Northern Ireland HD [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@Scotland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Scotland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="BBCOne.uk@ScotlandHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Scotland HD (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One South (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@SouthEast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One South East (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@SouthWest" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One South West (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@Wales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Wales (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One West (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@WestMidlands" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One West Midlands (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@Yorkshire" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Yorkshire (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCOne.uk@YorkshireHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC One Yorkshire HD (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_yorkshire/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="BBCParliament.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_Parliament_Logo.svg/960px-BBC_Parliament_Logo.svg.png" group-title="英国频道-需对应地区代理",BBC Parliament (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton2.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 2 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton3.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 3 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_003/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton4.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 4 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_004/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton5.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 5 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_005/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton6.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 6 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_006/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton7.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 7 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_007/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton8.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 8 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_008/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton9.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 9 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_009/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton10.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 10 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_010/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton11.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 11 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_011/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton12.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 12 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_012/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton13.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 13 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_013/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton14.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 14 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_014/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton15.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 15 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_015/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton16.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 16 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_016/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton17.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 17 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_017/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton18.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 18 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_018/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton19.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 19 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_019/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton20.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 20 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_020/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton21.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 21 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_021/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton22.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 22 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_022/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton23.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 23 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCRedButton24.uk@SD" tvg-logo="https://i.imgur.com/g2Aga13.png" group-title="英国频道-需对应地区代理",BBC Red Button 24 (720p) [Geo-blocked]
+https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCScotland.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/BBC_Scotland_2021_%28channel%29.svg/960px-BBC_Scotland_2021_%28channel%29.svg.png" group-title="英国频道-需对应地区代理",BBC Scotland (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCThree.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png" group-title="英国频道-需对应地区代理",BBC Three (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCTwo.uk@NorthernIreland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC Two Northern Ireland (540p) [Geo-blocked]
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="BBCTwo.uk@NorthernIrelandHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC Two Northern Ireland HD (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCTwo.uk@Wales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png" group-title="英国频道-需对应地区代理",BBC Two Wales (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_wales_digital/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="Blaze.uk@SD" tvg-logo="https://i.imgur.com/6UcPWP9.png" group-title="英国频道-需对应地区代理",Blaze (576p) [Geo-blocked]
+https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
+#EXTINF:-1 tvg-id="CBBC.uk@SD" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="英国频道-需对应地区代理",CBBC (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="英国频道-需对应地区代理",CBeebies (United Kingdom) (720p) [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="Foodxp.uk@SD" tvg-logo="https://i.imgur.com/zOWog5j.png" group-title="英国频道-需对应地区代理",Foodxp (1080p)
+https://techtraveleat.in/stream.m3u8?id=foodxp
+#EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="英国频道-需对应地区代理",KN Music TV (1080p)
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="PopUp.uk@SD" tvg-logo="https://i.imgur.com/GdSotmS.png" group-title="英国频道-需对应地区代理",Pop Up (1080p) [Geo-blocked]
+https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="英国频道-需对应地区代理",Sky Sports F1 (720p)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNews.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" group-title="英国频道-需对应地区代理",Sky Sports News (576p)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="英国频道-需对应地区代理",Sky Sports NFL (720p)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
+#EXTINF:-1 tvg-id="TogetherTV.uk@SD" tvg-logo="https://i.imgur.com/wf62HhM.png" group-title="英国频道-需对应地区代理",Together TV [Geo-blocked]
+https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
+#EXTINF:-1 tvg-id="TraceUK.uk@HD" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" group-title="英国频道-需对应地区代理",Trace UK (1080p)
+https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="英国频道-需对应地区代理",Zee One (1080p)
+https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8
+#EXTINF:-1 tvg-id="USAJ3400012FA" tvg-name="Game Show Central" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400012FA_20260421T141822SQUARE.png" group-title="美国频道-需对应地区代理",Game Show Central
+https://pb-bunear28tuvaw.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-bunear28tuvaw/ffedf9d2-4bba-4fbc-a4bd-4ad02664142c/2.m3u8
+#EXTINF:-1 tvg-id="9995100" tvg-name="iHeart90s" tvg-logo="https://image.xumo.com/v1/channels/channel/9995100/168x168.png?type=color_onBlack" group-title="美国频道-需对应地区代理",iHeart90s
+https://dbrb49pjoymg4.cloudfront.net/10001/9995100/hls/hls.m3u8?ads.xumo_channelId=9995100&ads._fw_ifa_type=&ads._fw_did=5be1a798-5f60-4c26-b180-b363e9a325f4&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeart90s&ads.csid=xumo_web_iHeart90s_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3525&ads.xumo_contentName=iHeart90s&ads.xumo_providerId=3525&ads.xumo_providerName=iHeart90s&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995100&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="9995102" tvg-name="iHeartCountry" tvg-logo="https://image.xumo.com/v1/channels/channel/9995102/168x168.png?type=color_onBlack" group-title="美国频道-需对应地区代理",iHeartCountry
+https://dbrb49pjoymg4.cloudfront.net/10001/9995102/hls/hls.m3u8?ads.xumo_channelId=9995102&ads._fw_ifa_type=&ads._fw_did=86fe7c49-96b9-4f78-9238-64db7a461dd7&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeartCountry&ads.csid=xumo_web_iHeartCountry_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3523&ads.xumo_contentName=iHeartCountry&ads.xumo_providerId=3523&ads.xumo_providerName=iHeartCountry&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995102&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="9995103" tvg-name="iHeart Hip Hop Beats" tvg-logo="https://image.xumo.com/v1/channels/channel/9995103/168x168.png?type=color_onBlack" group-title="美国频道-需对应地区代理",iHeart Hip Hop Beats
+https://dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103&ads._fw_ifa_type=&ads._fw_did=19b00711-8398-4d98-8670-0923ab8165b2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeartTheBeat&ads.csid=xumo_web_iHeartTheBeat_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3521&ads.xumo_contentName=iHeartTheBeat&ads.xumo_providerId=3521&ads.xumo_providerName=iHeartTheBeat&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995103&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="99951464" tvg-name="iHeartCountry Classics" tvg-logo="https://image.xumo.com/v1/channels/channel/99951464/168x168.png?type=color_onBlack" group-title="美国频道-需对应地区代理",iHeartCountry Classics
+https://dbrb49pjoymg4.cloudfront.net/10001/99951464/hls/hls.m3u8?ads.xumo_channelId=99951464&ads.xumo_streamId=99951464&ads.channelId=99951464&ads.channelName=iheartcountryclassics_us&ads.caid=iHeartCountryClassics&ads.csid=xumo_web_iHeartCountryClassics_ssai&ads._fw_coppa=0&ads.xumo_contentId=4298&ads.xumo_contentName=iHeartCountryClassics&ads.xumo_providerId=4298&ads.xumo_providerName=iHeartCountryClassics&ads._fw_ifa_type=&ads._fw_did=34238af8-f10d-4000-a003-793eeabc9306&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="美国频道-需对应地区代理",ABC (1080p)
+https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8
+#EXTINF:-1 tvg-id="AlabamaWeatherNetwork.us@SD" group-title="美国频道-需对应地区代理",Alabama Weather Network (720p)
+https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="美国频道-需对应地区代理",BabyTV Latin America (1080p)
+http://38.44.109.41:8003/play/a0eh
+#EXTINF:-1 tvg-id="BATV.us@SD" tvg-logo="https://i.imgur.com/nTeE4xu.png" group-title="美国频道-需对应地区代理",BATV (480p)
+https://reflect-batv.cablecast.tv/live-5/live/live.m3u8
+#EXTINF:-1 tvg-id="BATVGovernmentTV.us@SD" tvg-logo="https://i.imgur.com/VPGIfVh.png" group-title="美国频道-需对应地区代理",BATV Government TV (480p)
+https://reflect-batv.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="CBSNewsChicago.us@SD" tvg-logo="https://i.imgur.com/qGbVQir.png" group-title="美国频道-需对应地区代理",CBS News Chicago (720p)
+https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsPhilly.us@SD" tvg-logo="https://i.imgur.com/FmtTbNY.png" group-title="美国频道-需对应地区代理",CBS News Philly (720p)
+https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsPittsburgh.us@SD" tvg-logo="https://i.imgur.com/Un9IrUh.png" group-title="美国频道-需对应地区代理",CBS News Pittsburgh (720p)
+https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+#EXTINF:-1 tvg-id="CloudflareTV.us@SD" tvg-logo="https://i.imgur.com/l4m0is8.jpeg" group-title="美国频道-需对应地区代理",Cloudflare TV (720p)
+https://cloudflare.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="ContraCostaTV.us@SD" tvg-logo="https://i.imgur.com/3oYkwPc.png" group-title="美国频道-需对应地区代理",Contra Costa TV [Geo-blocked]
+https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8
+#EXTINF:-1 tvg-id="Docurama.us@SD" tvg-logo="https://i.imgur.com/2248nxX.png" group-title="美国频道-需对应地区代理",Docurama (1080p)
+https://docurama-plex-ingest.cinedigm.com/playlist.m3u8
+#EXTINF:-1 tvg-id="EstrellaGames.us@SD" tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="美国频道-需对应地区代理",Estrella Games (1080p)
+https://estrella-games-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-logo="https://i.imgur.com/vlKPZHR.png" group-title="美国频道-需对应地区代理",Fight Network (1080p)
+https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-id="GlendaleTV.us@SD" tvg-logo="https://i.imgur.com/akbtQ33.png" group-title="美国频道-需对应地区代理",Glendale TV (720p) [Geo-blocked]
+https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8
+#EXTINF:-1 tvg-id="History.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="美国频道-需对应地区代理",History (United States) (720p)
+http://212.5.144.156:8080/history/index.m3u8
+#EXTINF:-1 tvg-id="Hope4LifeTV.us@SD" tvg-logo="https://i.imgur.com/p24tAjs.jpg" group-title="美国频道-需对应地区代理",Hope4Life TV (720p)
+http://144.217.14.88/hls/hope4life.m3u8
+#EXTINF:-1 tvg-id="KBEV.us@SD" tvg-logo="https://i.imgur.com/YFVrphZ.png" group-title="美国频道-需对应地区代理",KBEV (1080p)
+https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8
+#EXTINF:-1 tvg-id="KFONTV.us@SD" tvg-logo="https://i.imgur.com/MQHYm3V.png" group-title="美国频道-需对应地区代理",KFON TV (720p) [Geo-blocked]
+https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="MCN6ArtsChannel.us@SD" tvg-logo="https://i.imgur.com/j6IiysJ.png" group-title="美国频道-需对应地区代理",MCN6 Arts Channel (1080p) [Not 24/7]
+https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_COMEDY.smil/Playlist.m3u8
+#EXTINF:-1 tvg-id="Movies.us@SD" tvg-logo="https://i.imgur.com/gAGn3mK.png" group-title="美国频道-需对应地区代理",Movies! (480p)
+https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="美国频道-需对应地区代理",National Geographic (United States) (720p)
+http://212.5.144.156:8080/natgeo/index.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WKYC" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="美国频道-需对应地区代理",NBC WKYC (1080p)
+https://video.tegnaone.com/wkyc/live/v1/manifest/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WKYC-Production/d39cf8a9-40a6-4cba-85f7-6c9d633843b3/2.m3u8
+#EXTINF:-1 tvg-id="Newsy.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Newsy_2021.svg/960px-Newsy_2021.svg.png" group-title="美国频道-需对应地区代理",Newsy (1080p)
+https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
+#EXTINF:-1 tvg-id="PTLTVNetwork.us@SD" tvg-logo="https://i.imgur.com/EhISpCd.png" group-title="美国频道-需对应地区代理",PTL TV Network (1080p)
+https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTelePuissance.us@SD" tvg-logo="https://i.imgur.com/ZLPwJug.png" group-title="美国频道-需对应地区代理",Radio Tele Puissance
+https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8
+#EXTINF:-1 tvg-id="TED.us@SD" tvg-logo="https://i.imgur.com/KeIhwNP.png" group-title="美国频道-需对应地区代理",TED (1080p)
+https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+#EXTINF:-1 tvg-id="TheDoctors.us@HD" tvg-logo="https://i.imgur.com/2sAz8dZ.png" group-title="美国频道-需对应地区代理",The Doctors (720p) [Geo-blocked]
+https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8
+#EXTINF:-1 tvg-id="TNTInternational.ru@SD" tvg-logo="https://i.imgur.com/l0RGbRI.png" group-title="美国频道-需对应地区代理",TNT International SD (480p)
+https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@SD" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="美国频道-需对应地区代理",TVE Internacional America (720p)
+https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
+#EXTINF:-1 tvg-id="UniversalComedy.us@SD" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="美国频道-需对应地区代理",Universal Comedy (1080p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+#EXTINF:-1 tvg-id="UniversalCrime.us@East" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="美国频道-需对应地区代理",Universal Crime (1080p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo2K.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg" group-title="美国频道-需对应地区代理",Vevo 2K (1080p)
+https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
+#EXTINF:-1 tvg-id="Vevo70s.us@SD" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg" group-title="美国频道-需对应地区代理",Vevo '70s (1080p)
+https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
+#EXTINF:-1 tvg-id="Vevo80s.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg" group-title="美国频道-需对应地区代理",Vevo '80s (1080p)
+https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+#EXTINF:-1 tvg-id="Vevo90s.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg" group-title="美国频道-需对应地区代理",Vevo '90s (1080p)
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+#EXTINF:-1 tvg-id="VevoHipHop.us@SD" tvg-logo="https://i.imgur.com/Lbc9cYw.png" group-title="美国频道-需对应地区代理",Vevo Hip Hop (1080p)
+https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8
+#EXTINF:-1 tvg-id="VevoRB.us@SD" tvg-logo="https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/featuredImage.jpg" group-title="美国频道-需对应地区代理",Vevo R&B (1080p)
+https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
+#EXTINF:-1 tvg-id="VevoRetroRock.us@SD" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="美国频道-需对应地区代理",Vevo Retro Rock (1080p)
+https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+#EXTINF:-1 tvg-id="VSCTV.us@SD" tvg-logo="https://i.imgur.com/cn6pAEZ.png" group-title="美国频道-需对应地区代理",VSCTV (1080p)
+https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="法国频道-需对应地区代理",TiVi5 Monde
+https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="法国频道-需对应地区代理",Trace Urban
+https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="法国频道-需对应地区代理",TV5Monde Europe
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="法国频道-需对应地区代理",TV5Monde France Belgique Suisse Monaco
+https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="法国频道-需对应地区代理",Trace Gospel
+https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8
+#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="法国频道-需对应地区代理",ILTV (720p)
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="法国频道-需对应地区代理",MCM Pop
+http://176.65.153.78:8201/play/a070/index.m3u8
+#EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="法国频道-需对应地区代理",Mezzo
+http://92.180.26.103/stream/62/index.m3u8
+#EXTINF:-1 tvg-id="MoselleTV.fr@SD" tvg-logo="https://i.imgur.com/hrm5QnU.png" group-title="法国频道-需对应地区代理",Moselle TV (720p) [Not 24/7]
+https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceAfrica.fr@SD" tvg-logo="https://i.imgur.com/kPUkoS7.png" group-title="法国频道-需对应地区代理",Trace Africa (1080p)
+https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAfrikora.fr@SD" tvg-logo="https://i.imgur.com/CQDdnhp.png" group-title="法国频道-需对应地区代理",Trace Afrikora (1080p)
+https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceAyiti.fr@SD" tvg-logo="https://i.imgur.com/KkJ6fet.png" group-title="法国频道-需对应地区代理",Trace Ayiti (1080p)
+https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@SD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="法国频道-需对应地区代理",Trace Brazuca (1090p)
+https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
+#EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="法国频道-需对应地区代理",Trace Caribbean (1080p)
+https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceGospel.fr@SD" tvg-logo="https://i.imgur.com/X0UmU3K.png" group-title="法国频道-需对应地区代理",Trace Gospel (1080p)
+https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceJama.fr@SD" tvg-logo="https://i.imgur.com/pthX34m.png" group-title="法国频道-需对应地区代理",Trace Jama (1080p)
+https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceKitoko.fr@SD" tvg-logo="https://i.imgur.com/q6vkMrU.png" group-title="法国频道-需对应地区代理",Trace Kitoko (1080p)
+https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceLatina.fr@SD" tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="法国频道-需对应地区代理",Trace Latina (1080p)
+https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceMboa.fr@SD" tvg-logo="https://i.imgur.com/cYwkCj2.png" group-title="法国频道-需对应地区代理",Trace Mboa (1080p)
+https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceMuzika.fr@SD" tvg-logo="https://i.imgur.com/xsEGIXO.png" group-title="法国频道-需对应地区代理",Trace Muzika (1080p)
+https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceMziki.fr@SD" tvg-logo="https://i.imgur.com/l3X9Gg4.png" group-title="法国频道-需对应地区代理",Trace Mziki (1080p)
+https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceNaija.fr@SD" tvg-logo="https://i.imgur.com/Rguekcp.png" group-title="法国频道-需对应地区代理",Trace Naija (1080p)
+https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="法国频道-需对应地区代理",Trace Urban HD (1080p)
+https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
+#EXTINF:-1 tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" group-title="法国频道-需对应地区代理",Trace Vanilla Islands (1080p)
+https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/明珠台.png" group-title="🌊港·澳·台-需对应地区代理",明珠台
+https://hls-gateway.vpstv.net/streams/476936.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="🌊港·澳·台-需对应地区代理",凤凰资讯
+https://hls-gateway.vpstv.net/streams/476958.m3u8
+#EXTINF:-1 tvg-id="纬来体育台" tvg-name="纬来体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来体育.png" group-title="🌊港·澳·台-需对应地区代理",纬来体育
+https://hls-gateway.vpstv.net/streams/477026.m3u8
+#EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来育乐.png" group-title="🌊港·澳·台-需对应地区代理",纬来育乐
+https://hls-gateway.vpstv.net/streams/477081.m3u8
+#EXTINF:-1 tvg-id="J2" tvg-name="J2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/J2.png" group-title="🌊港·澳·台-需对应地区代理",J2
+https://hls-gateway.vpstv.net/streams/476932.m3u8
+#EXTINF:-1 tvg-id="三立台湾台" tvg-name="三立台湾" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立台湾.png" group-title="🌊港·澳·台-需对应地区代理",三立台湾
+https://hls-gateway.vpstv.net/streams/477050.m3u8
+#EXTINF:-1 tvg-id="三立新闻" tvg-name="三立新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立新闻.png" group-title="🌊港·澳·台-需对应地区代理",三立新闻
+https://hls-gateway.vpstv.net/streams/492922.m3u8
+#EXTINF:-1 tvg-id="东森综合" tvg-name="东森综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森综合.png" group-title="🌊港·澳·台-需对应地区代理",东森综合
+https://hls-gateway.vpstv.net/streams/476987.m3u8
+#EXTINF:-1 tvg-id="东森电影" tvg-name="东森电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森电影.png" group-title="🌊港·澳·台-需对应地区代理",东森电影
+https://hls-gateway.vpstv.net/streams/476995.m3u8
+#EXTINF:-1 tvg-id="靖天资讯台" tvg-name="靖天资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天资讯.png" group-title="🌊港·澳·台-需对应地区代理",靖天资讯
+https://hls-gateway.vpstv.net/streams/476258.m3u8
+#EXTINF:-1 tvg-id="莲花卫视" tvg-name="莲花卫视" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Lotus.png" group-title="港澳台频道-需对应地区代理",莲花卫视
+http://live-hls.macaulotustv.com/lotustv/macaulotustv.m3u8
+#EXTINF:-1 tvg-id="TVB娱乐新闻" tvg-name="娱乐新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/logo/TVB娱乐新闻台.jpg" group-title="港澳台频道-需对应地区代理",TVB娱乐新闻
+http://ali.hlspull.yximgs.com/live/6425965d63a08c85ca806bfcc8c75cf4.flv
+#EXTINF:-1 tvg-id="星光影视" tvg-name="星光影视" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/星光综合台.png" group-title="港澳台频道-需对应地区代理",星光影视
+http://ali.hlspull.yximgs.com/live/zxcvbnm9852.flv
+#EXTINF:-1 tvg-id="美亚电影" tvg-name="美亚电影" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/meiyady.png" group-title="港澳台频道-需对应地区代理",美亚电影
+http://ali.hlspull.yximgs.com/live/awei_mydy.flv
+#EXTINF:-1 tvg-name="大爱1台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Daai1.png" group-title="港澳台频道-需对应地区代理",大爱1台
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-name="大爱2台" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Daai2.png" group-title="港澳台频道-需对应地区代理",大爱2台
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-id="BBC" tvg-name="BBC" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/BBCNEWS.png" group-title="国际频道-需对应地区代理",BBC
+http://fl2.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8
+#EXTINF:-1 group-title="国际频道-需对应地区代理",Fight Network
+https://d12a2vxqkkh1bo.cloudfront.net/hls/1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHKTV35.hk@HD" tvg-logo="https://i.imgur.com/FQmNKDS.png" group-title="香港频道①-需对应地区代理",RTHK TV 35 (1080p) [Geo-blocked]
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="湾湾频道①-需对应地区代理",Indigenous TV (720p)
+http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBATDT" tvg-logo="https://i.imgur.com/xflShTG.png" group-title="加拿大频道-需对应地区代理",CBC Television CBAT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBCTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png" group-title="加拿大频道-需对应地区代理",CBC Television CBCT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBETDT" tvg-logo="https://i.imgur.com/NFts1uU.png" group-title="加拿大频道-需对应地区代理",CBC Television CBET-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBHTDT" tvg-logo="https://i.imgur.com/jdlYY4t.png" group-title="加拿大频道-需对应地区代理",CBC Television CBHT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBKTDT" tvg-logo="https://i.imgur.com/PWGVjsg.png" group-title="加拿大频道-需对应地区代理",CBC Television CBKT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBLTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="加拿大频道-需对应地区代理",CBC Television CBLT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBMTDT" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="加拿大频道-需对应地区代理",CBC Television CBMT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBNTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png" group-title="加拿大频道-需对应地区代理",CBC Television CBNT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-logo="https://i.imgur.com/v3DJUa8.png" group-title="加拿大频道-需对应地区代理",CBC Television CBOT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBRTDT" tvg-logo="https://i.imgur.com/ocq1x2B.png" group-title="加拿大频道-需对应地区代理",CBC Television CBRT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBUTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png" group-title="加拿大频道-需对应地区代理",CBC Television CBUT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBWTDT" tvg-logo="https://i.imgur.com/aWNHg5z.png" group-title="加拿大频道-需对应地区代理",CBC Television CBWT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBXTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="加拿大频道-需对应地区代理",CBC Television CBXT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CFYKDT" tvg-logo="https://i.imgur.com/EHGOQhj.png" group-title="加拿大频道-需对应地区代理",CBC Television CFYK-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+#EXTINF:-1 tvg-id="HardKnocks.ca@SD" tvg-logo="https://i.imgur.com/nt9B6jx.png" group-title="加拿大频道-需对应地区代理",Hard Knocks (1080p) [Not 24/7]
+https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-logo="https://i.imgur.com/1f798e8.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBOFTDT" tvg-logo="https://i.imgur.com/373Y8Py.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBUFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBVT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-logo="https://i.imgur.com/xN4Valg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CJBRDT" tvg-logo="https://i.imgur.com/1B3d8Jc.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CJBR-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKSHDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CKSH-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTMDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CKTM-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="加拿大频道-需对应地区代理",Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
+#EXTINF:-1 tvg-id="IciRDI.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png" group-title="加拿大频道-需对应地区代理",Ici RDI (720p)
+https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
+#EXTINF:-1 tvg-id="KidoodleTV.ca@SD" tvg-logo="https://i.imgur.com/MaFtbM5.png" group-title="加拿大频道-需对应地区代理",Kidoodle.TV (1080p)
+https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LCN.ca@SD" tvg-logo="https://i.imgur.com/iKDLgOG.png" group-title="加拿大频道-需对应地区代理",LCN [Geo-blocked]
+https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+#EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png" group-title="加拿大频道-需对应地区代理",TVA (Canada) CFTM-DT [Geo-blocked]
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+#EXTINF:-1 tvg-id="UvagutTV.ca@SD" tvg-logo="https://i.imgur.com/RR7ATr2.png" group-title="加拿大频道-需对应地区代理",Uvagut TV (1080p)
+https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonitoAsia.sg@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="新加坡频道-需对应地区代理",Cartoonito Asia HD (720p)
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
