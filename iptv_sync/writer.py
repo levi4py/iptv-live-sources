@@ -19,9 +19,10 @@ def _escape_attr(value: str) -> str:
     return value.replace('"', "'").replace("\n", " ").replace("\r", " ").strip()
 
 
-def _format_extinf(res: CheckResult) -> str:
+def _format_extinf(res: CheckResult, group_title_override: str | None = None) -> str:
     ch = res.channel
     display_name = format_display_name(res)
+    group_label = group_title_override if group_title_override is not None else ch.group
     attrs: list[str] = []
     if ch.tvg_id:
         attrs.append(f'tvg-id="{_escape_attr(ch.tvg_id)}"')
@@ -29,7 +30,7 @@ def _format_extinf(res: CheckResult) -> str:
         attrs.append(f'tvg-name="{_escape_attr(ch.tvg_name)}"')
     if ch.tvg_logo:
         attrs.append(f'tvg-logo="{_escape_attr(ch.tvg_logo)}"')
-    attrs.append(f'group-title="{_escape_attr(ch.group)}"')
+    attrs.append(f'group-title="{_escape_attr(group_label)}"')
     return f"#EXTINF:-1 {' '.join(attrs)},{display_name}"
 
 
@@ -64,7 +65,7 @@ def _limit_per_channel_global(
     return kept, trimmed
 
 
-def _write_m3u(path: Path, epg_urls: list[str], items: list[CheckResult]) -> None:
+def _write_m3u(path: Path, epg_urls: list[str], items: list[CheckResult], updated_at: str) -> None:
     lines: list[str] = []
     if epg_urls:
         lines.append(f'#EXTM3U x-tvg-url="{",".join(epg_urls)}"')
@@ -75,11 +76,25 @@ def _write_m3u(path: Path, epg_urls: list[str], items: list[CheckResult]) -> Non
     for item in items:
         grouped[item.channel.group].append(item)
 
-    for group_name in sorted(grouped.keys(), key=group_sort_rank):
+    sorted_group_names = sorted(grouped.keys(), key=group_sort_rank)
+    if sorted_group_names:
+        total_links = len(items)
+        total_groups = len(sorted_group_names)
+        unique_total = len({dedup_key(it.channel) for it in items})
+        first_group_items = sorted(grouped[sorted_group_names[0]], key=channel_in_group_sort_key)
+        fallback_url = first_group_items[0].channel.url
+        short_date = updated_at[5:10] if len(updated_at) >= 10 else updated_at
+        summary_group = f"📊 合计 {total_links} 条 / {total_groups} 组"
+        summary_name = f"共 {unique_total} 台 · {total_links} 条可看 · 更新 {short_date}"
+        lines.append(f'#EXTINF:-1 tvg-name="合计统计" group-title="{summary_group}",{summary_name}')
+        lines.append(fallback_url)
+
+    for group_name in sorted_group_names:
         group_items = grouped[group_name]
         group_items.sort(key=channel_in_group_sort_key)
+        group_label_with_count = f"{group_name} ({len(group_items)})"
         for item in group_items:
-            lines.append(_format_extinf(item))
+            lines.append(_format_extinf(item, group_title_override=group_label_with_count))
             lines.append(item.channel.url)
 
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -116,18 +131,33 @@ def _write_report(
     for r in kept_valid:
         source_stats.setdefault(r.channel.source, {"checked": 0, "valid": 0, "kept": 0})["kept"] += 1
 
-    group_stats: dict[str, dict[str, float]] = {}
+    group_stats: dict[str, dict[str, object]] = {}
     for r in kept_valid:
         g = r.channel.group
-        st = group_stats.setdefault(g, {"valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0})
-        st["valid"] += 1
+        st = group_stats.setdefault(
+            g,
+            {"unique": set(), "valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0},
+        )
+        st["unique"].add(dedup_key(r.channel))  # type: ignore[union-attr]
+        st["valid"] = int(st["valid"]) + 1
         if r.latency_ms is not None:
-            st["lat_sum"] += r.latency_ms
-            st["lat_cnt"] += 1
+            st["lat_sum"] = float(st["lat_sum"]) + r.latency_ms
+            st["lat_cnt"] = int(st["lat_cnt"]) + 1
     for r in failed:
         g = r.channel.group
-        st = group_stats.setdefault(g, {"valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0})
-        st["failed"] += 1
+        st = group_stats.setdefault(
+            g,
+            {"unique": set(), "valid": 0, "failed": 0, "lat_sum": 0.0, "lat_cnt": 0},
+        )
+        st["failed"] = int(st["failed"]) + 1
+
+    sorted_groups = sorted(group_stats.keys(), key=group_sort_rank)
+    total_unique = len({dedup_key(r.channel) for r in kept_valid})
+    total_valid = len(kept_valid)
+    total_failed = len(failed)
+    total_lat_sum = sum(float(st["lat_sum"]) for st in group_stats.values())
+    total_lat_cnt = sum(int(st["lat_cnt"]) for st in group_stats.values())
+    total_avg_lat = f"{total_lat_sum / total_lat_cnt:.0f}" if total_lat_cnt > 0 else "-"
 
     lines = [
         "# 直播源更新报告",
@@ -153,27 +183,30 @@ def _write_report(
         f"| 跨环境缓存补回有效数 | {cache_restored} |",
         f"| 有效/保留频道数（去重前） | {raw_valid_count} |",
         f"| 全局同名频道去重裁剪 | {trimmed_count} |",
-        f"| **最终输出有效频道数** | **{len(kept_valid)}** |",
+        f"| **最终输出有效频道数** | **{total_valid}** |",
+        f"| ├ 独立频道数（去重台数） | {total_unique} |",
         f"| ├ 国内及常规有效 | {len(domestic)} |",
         f"| ├ 大陆外直连有效 | {len(overseas_direct)} |",
         f"| ├ 大陆外代理有效 | {len(overseas_proxy)} |",
         f"| ├ 大陆外需地区代理（保留） | {len(overseas_geo)} |",
         f"| └ 来自 GitHub/网络精选 | {len(community_valid)} |",
-        f"| 明确死链剔除数 | {len(failed)} |",
+        f"| 明确死链剔除数 | {total_failed} |",
         "",
         "## 分组明细（按国家/地区优先排序）",
         "",
-        "| 分组 | 最终保留 | 死链 | 平均延迟 (ms) |",
-        "| :--- | ---: | ---: | ---: |",
+        "| 分组 | 独立频道数 | 可看总线路 | 死链 | 平均延迟 (ms) |",
+        "| :--- | ---: | ---: | ---: | ---: |",
+        f"| **合计（{len(sorted_groups)} 组）** | **{total_unique}** | **{total_valid}** | **{total_failed}** | **{total_avg_lat}** |",
     ]
 
-    for g in sorted(group_stats.keys(), key=group_sort_rank):
+    for g in sorted_groups:
         st = group_stats[g]
+        unique_cnt = len(st["unique"])  # type: ignore[arg-type]
         valid_cnt = int(st["valid"])
         failed_cnt = int(st["failed"])
         lat_cnt = int(st["lat_cnt"])
-        avg_lat = f"{st['lat_sum'] / lat_cnt:.0f}" if lat_cnt > 0 else "-"
-        lines.append(f"| {g} | {valid_cnt} | {failed_cnt} | {avg_lat} |")
+        avg_lat = f"{float(st['lat_sum']) / lat_cnt:.0f}" if lat_cnt > 0 else "-"
+        lines.append(f"| {g} | {unique_cnt} | {valid_cnt} | {failed_cnt} | {avg_lat} |")
 
     lines.extend(
         [
@@ -231,12 +264,12 @@ def write_outputs(
         "report": output_dir / "report.md",
     }
 
-    _write_m3u(paths["live"], epg_urls, kept_valid)
-    _write_m3u(paths["domestic"], epg_urls, domestic)
-    _write_m3u(paths["overseas_direct"], epg_urls, overseas_direct)
-    _write_m3u(paths["overseas_proxy"], epg_urls, overseas_proxy)
-    _write_m3u(paths["overseas_geo"], epg_urls, overseas_geo)
-    _write_m3u(paths["community"], epg_urls, community_only)
+    _write_m3u(paths["live"], epg_urls, kept_valid, updated_at)
+    _write_m3u(paths["domestic"], epg_urls, domestic, updated_at)
+    _write_m3u(paths["overseas_direct"], epg_urls, overseas_direct, updated_at)
+    _write_m3u(paths["overseas_proxy"], epg_urls, overseas_proxy, updated_at)
+    _write_m3u(paths["overseas_geo"], epg_urls, overseas_geo, updated_at)
+    _write_m3u(paths["community"], epg_urls, community_only, updated_at)
     _write_report(
         paths["report"],
         source_label=source_url,

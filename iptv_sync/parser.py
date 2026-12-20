@@ -144,7 +144,12 @@ def _filter_and_build_channel(
         return None
 
     raw_group = (default_group if default_group else group).strip() or "未分组"
-    clean_group = re.sub(r"-(?:直连|代理|需对应地区代理)$", "", raw_group) or raw_group
+    # Skip synthetic playlist summary info entries so re-parsing stays idempotent
+    if raw_group.startswith("📊 合计"):
+        stats.total_raw -= 1
+        return None
+    clean_group = re.sub(r"\s*\(\d+\)\s*$", "", raw_group).strip() or raw_group
+    clean_group = re.sub(r"-(?:直连|代理|需对应地区代理)$", "", clean_group) or clean_group
     logo = attrs.get("tvg-logo", "").strip()
     tvg_name = attrs.get("tvg-name", "").strip()
     tvg_id = attrs.get("tvg-id", "").strip()

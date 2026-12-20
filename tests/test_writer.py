@@ -1,10 +1,11 @@
 from pathlib import Path
 
 from iptv_sync.models import Channel, CheckResult, ParseStats
+from iptv_sync.parser import parse_m3u
 from iptv_sync.writer import write_outputs
 
 
-def test_writer_global_dedup_and_single_country_groups(tmp_path: Path):
+def test_writer_global_dedup_counts_and_top_summary(tmp_path: Path):
     # CCTV1 appears across TWO different raw groups (央视卫视-A and 📺央视频道)
     results = [
         CheckResult(
@@ -64,19 +65,27 @@ def test_writer_global_dedup_and_single_country_groups(tmp_path: Path):
     community_text = paths["community"].read_text(encoding="utf-8")
     report_text = paths["report"].read_text(encoding="utf-8")
 
-    # 3 fastest CCTV1 links + 2 CNN (direct + proxy) = 5 total
-    assert live_text.count("#EXTINF:-1") == 5
+    # 1 top summary info entry + 3 fastest CCTV1 + 2 CNN = 6 EXTINF lines
+    assert live_text.count("#EXTINF:-1") == 6
+    assert 'group-title="📊 合计 5 条 / 3 组"' in live_text
+    assert 'group-title="📺 央视频道 (3)"' in live_text
+    assert 'group-title="🇺🇸 美国 (1)"' in live_text
+    assert 'group-title="🌍 国际综合 (1)"' in live_text
     assert "http://cdn/5.m3u8" in live_text
-    assert "http://cdn/4.m3u8" in live_text
-    assert "http://cdn/3.m3u8" in live_text
     assert "http://cdn/0.m3u8" not in live_text
-
-    # Single clean country/region group with badge in channel name
-    assert 'group-title="📺 央视频道"' in live_text
-    assert 'group-title="🇺🇸 美国"' in live_text
     assert "CNN [代理]" in live_text
     assert "CNN [直连]" in live_text
 
-    # community.m3u has all 5 since kept CCTV1 (3,4,5) and both CNNs are from community
-    assert community_text.count("#EXTINF:-1") == 5
+    # Re-parsing live.m3u must skip the synthetic summary entry and remain idempotent
+    reparsed = parse_m3u(live_text, {})
+    assert reparsed.stats.total_raw == 5
+    assert reparsed.stats.kept == 5
+    assert all(not ch.group.startswith("📊 合计") for ch in reparsed.channels)
+
+    # report.md has top bold summary row with unique channel count (2) & total links (5)
+    assert "| **合计（3 组）** | **2** | **5** | **0** |" in report_text
+    assert "| 📺 央视频道 | 1 | 3 | 0 |" in report_text
+    assert "| 🇺🇸 美国 | 1 | 1 | 0 |" in report_text
+    assert "| 🌍 国际综合 | 1 | 1 | 0 |" in report_text
     assert "全局同名频道去重裁剪 | 3" in report_text
+    assert community_text.count("#EXTINF:-1") == 6

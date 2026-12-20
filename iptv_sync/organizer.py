@@ -7,9 +7,15 @@ from .models import Channel, CheckMode, CheckResult
 from .parser import normalize_channel_name
 
 _RES_BRACKET_RE = re.compile(r"\s*[\[\(]\s*\d{3,4}\s*[*x×]\s*\d{3,4}\s*[\]\)]", re.IGNORECASE)
+_GROUP_COUNT_SUFFIX_RE = re.compile(r"\s*\(\d+\)\s*$")
 _MODE_GROUP_SUFFIX_RE = re.compile(r"-(?:直连|代理|需对应地区代理)$")
 _MODE_NAME_SUFFIX_RE = re.compile(r"\s*\[(?:直连|代理|需地区代理|需对应地区代理)\]\s*$")
-_LEADING_EMOJI_RE = re.compile(r"^[\s📺💰📡☘️🌊🎬🏀🪁🎵🏛💎🏙️⚽🧸📰🎮📻📦🇭🇰🇹🇼🇯🇵🇰🇷🇸🇬🇺🇸🇬🇧🇨🇦🇫🇷🎞️🌍]+")
+_LEADING_EMOJI_RE = re.compile(r"^[\s📺💰📡☘️🌊🎬🏀🪁🎵🏛💎🏙️⚽🧸📰🎮📻📦🇭🇰🇹🇼🇯🇵🇰🇷🇸🇬🇺🇸🇬🇧🇨🇦🇫🇷🎞️🌍📊]+")
+
+
+def is_summary_entry(group: str, name: str) -> bool:
+    """Return True if this entry is a synthetic playlist summary header item."""
+    return group.strip().startswith("📊 合计") or name.strip().startswith("共 ") and "可看" in name
 
 _CCTV_TITLES: dict[str, str] = {
     "1": "CCTV-1 综合",
@@ -162,7 +168,8 @@ def format_display_name(res: CheckResult) -> str:
 
 
 def _strip_group_decorations(group: str) -> str:
-    base = _MODE_GROUP_SUFFIX_RE.sub("", group.strip())
+    base = _GROUP_COUNT_SUFFIX_RE.sub("", group.strip())
+    base = _MODE_GROUP_SUFFIX_RE.sub("", base).strip()
     base = _LEADING_EMOJI_RE.sub("", base).strip()
     return base
 

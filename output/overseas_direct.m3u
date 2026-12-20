@@ -1,309 +1,311 @@
 #EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://epg.112114.xyz/logo/ASTROAEC.png" group-title="🇭🇰 香港",Astro AEC [直连]
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 154 条 / 10 组",共 151 台 · 154 条可看 · 更新 12-20
 http://cdn5.163189.xyz/163189/aec
-#EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="https://epg.112114.xyz/logo/ASTROAOD.png" group-title="🇭🇰 香港",Astro AOD [直连]
+#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://epg.112114.xyz/logo/ASTROAEC.png" group-title="🇭🇰 香港 (21)",Astro AEC [直连]
+http://cdn5.163189.xyz/163189/aec
+#EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="https://epg.112114.xyz/logo/ASTROAOD.png" group-title="🇭🇰 香港 (21)",Astro AOD [直连]
 http://cdn5.163189.xyz/163189/aod
-#EXTINF:-1 tvg-id="Astro欢喜台" tvg-name="Astro欢喜台" tvg-logo="https://epg.112114.xyz/logo/ASTRO欢喜台.png" group-title="🇭🇰 香港",Astro欢喜台 [直连]
+#EXTINF:-1 tvg-id="Astro欢喜台" tvg-name="Astro欢喜台" tvg-logo="https://epg.112114.xyz/logo/ASTRO欢喜台.png" group-title="🇭🇰 香港 (21)",Astro欢喜台 [直连]
 http://cdn5.163189.xyz/163189/hxt
-#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://epg.112114.xyz/logo/HOY78.png" group-title="🇭🇰 香港",HOY 78 [直连]
+#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78" tvg-logo="https://epg.112114.xyz/logo/HOY78.png" group-title="🇭🇰 香港 (21)",HOY 78 [直连]
 https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-#EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://epg.112114.xyz/logo/HOYTV.png" group-title="🇭🇰 香港",HOY TV [直连]
+#EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" tvg-logo="https://epg.112114.xyz/logo/HOYTV.png" group-title="🇭🇰 香港 (21)",HOY TV [直连]
 http://cdn5.163189.xyz/163189/hoy
-#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="https://epg.112114.xyz/logo/HOY资讯台.png" group-title="🇭🇰 香港",HOY资讯台 [直连]
+#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="https://epg.112114.xyz/logo/HOY资讯台.png" group-title="🇭🇰 香港 (21)",HOY资讯台 [直连]
 http://cdn5.163189.xyz/163189/hoy78
-#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://epg.112114.xyz/logo/RTHK32.png" group-title="🇭🇰 香港",RTHK32 [直连]
+#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://epg.112114.xyz/logo/RTHK32.png" group-title="🇭🇰 香港 (21)",RTHK32 [直连]
 http://cdn5.163189.xyz/163189/rthk32
-#EXTINF:-1 tvg-id="TVB新闻台" tvg-name="TVB新闻台" tvg-logo="https://epg.112114.xyz/logo/TVB新闻台.png" group-title="🇭🇰 香港",TVB新闻台 [直连]
+#EXTINF:-1 tvg-id="TVB新闻台" tvg-name="TVB新闻台" tvg-logo="https://epg.112114.xyz/logo/TVB新闻台.png" group-title="🇭🇰 香港 (21)",TVB新闻台 [直连]
 https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
-#EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" tvg-logo="https://epg.112114.xyz/logo/TVB星河.png" group-title="🇭🇰 香港",TVB星河 [直连]
+#EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" tvg-logo="https://epg.112114.xyz/logo/TVB星河.png" group-title="🇭🇰 香港 (21)",TVB星河 [直连]
 http://cdn5.163189.xyz/163189/tvbxh2
-#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="🇭🇰 香港",VIUTV6 [直连]
+#EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://epg.112114.xyz/logo/VIUTV.png" group-title="🇭🇰 香港 (21)",VIUTV6 [直连]
 https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
-#EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧经典台" tvg-logo="https://epg.112114.xyz/logo/千禧经典台.png" group-title="🇭🇰 香港",千禧经典台 [直连]
+#EXTINF:-1 tvg-id="千禧经典台" tvg-name="千禧经典台" tvg-logo="https://epg.112114.xyz/logo/千禧经典台.png" group-title="🇭🇰 香港 (21)",千禧经典台 [直连]
 http://cdn5.163189.xyz/163189/tvbc
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://epg.112114.xyz/logo/翡翠台.png" group-title="🇭🇰 香港",华丽翡翠台 [直连]
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://epg.112114.xyz/logo/翡翠台.png" group-title="🇭🇰 香港 (21)",华丽翡翠台 [直连]
 http://cdn5.163189.xyz/163189/hlt
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",埋堆堆 𝟙𝟛 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",埋堆堆 𝟙𝟛 [直连]
 http://222.186.39.21:35466/huya/23728674
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",埋堆堆 𝟚𝟞 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",埋堆堆 𝟚𝟞 [直连]
 http://222.186.39.21:35466/huya/23749083
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://epg.112114.xyz/logo/天映经典.png" group-title="🇭🇰 香港",天映经典 [直连]
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://epg.112114.xyz/logo/天映经典.png" group-title="🇭🇰 香港 (21)",天映经典 [直连]
 http://cdn5.163189.xyz/163189/ccm2
-#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://epg.112114.xyz/logo/天映经典.png" group-title="🇭🇰 香港",天映频道 [直连]
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://epg.112114.xyz/logo/天映经典.png" group-title="🇭🇰 香港 (21)",天映频道 [直连]
 http://cdn5.163189.xyz/163189/typd2
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",港版西游记 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",港版西游记 [直连]
 https://huyazhibo.de5.net/?id=29465860
-#EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" tvg-logo="https://epg.112114.xyz/logo/爱奇艺.png" group-title="🇭🇰 香港",爱奇艺 [直连]
+#EXTINF:-1 tvg-id="爱奇艺" tvg-name="爱奇艺" tvg-logo="https://epg.112114.xyz/logo/爱奇艺.png" group-title="🇭🇰 香港 (21)",爱奇艺 [直连]
 http://cdn5.163189.xyz/163189/iqiyi
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",笑看风云 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",笑看风云 [直连]
 https://huyazhibo.de5.net/?id=29465858
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",雪山飞狐 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",雪山飞狐 [直连]
 https://huyazhibo.de5.net/?id=23734176
-#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港",韦小宝 [直连]
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="🇭🇰 香港 (21)",韦小宝 [直连]
 https://huyazhibo.de5.net/?id=23650774
-#EXTINF:-1 tvg-id="Mnews" tvg-name="Mnews" tvg-logo="https://epg.112114.xyz/logo/MNEWS.png" group-title="🇹🇼 台湾",Mnews [直连]
+#EXTINF:-1 tvg-id="Mnews" tvg-name="Mnews" tvg-logo="https://epg.112114.xyz/logo/MNEWS.png" group-title="🇹🇼 台湾 (16)",Mnews [直连]
 https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
-#EXTINF:-1 tvg-id="三立综合台" tvg-name="三立综合台" tvg-logo="https://epg.112114.xyz/logo/三立综合台.png" group-title="🇹🇼 台湾",三立综合 [直连]
+#EXTINF:-1 tvg-id="三立综合台" tvg-name="三立综合台" tvg-logo="https://epg.112114.xyz/logo/三立综合台.png" group-title="🇹🇼 台湾 (16)",三立综合 [直连]
 https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
-#EXTINF:-1 tvg-id="八大娱乐台" tvg-name="八大娱乐台" tvg-logo="https://epg.112114.xyz/logo/八大娱乐台.png" group-title="🇹🇼 台湾",八大娱乐 [直连]
+#EXTINF:-1 tvg-id="八大娱乐台" tvg-name="八大娱乐台" tvg-logo="https://epg.112114.xyz/logo/八大娱乐台.png" group-title="🇹🇼 台湾 (16)",八大娱乐 [直连]
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
-#EXTINF:-1 tvg-id="八大综合台" tvg-name="八大综合台" tvg-logo="https://epg.112114.xyz/logo/八大综合台.png" group-title="🇹🇼 台湾",八大综合 [直连]
+#EXTINF:-1 tvg-id="八大综合台" tvg-name="八大综合台" tvg-logo="https://epg.112114.xyz/logo/八大综合台.png" group-title="🇹🇼 台湾 (16)",八大综合 [直连]
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
-#EXTINF:-1 tvg-id="公视" tvg-name="公视" tvg-logo="https://epg.112114.xyz/logo/公视.png" group-title="🇹🇼 台湾",公视 [直连]
+#EXTINF:-1 tvg-id="公视" tvg-name="公视" tvg-logo="https://epg.112114.xyz/logo/公视.png" group-title="🇹🇼 台湾 (16)",公视 [直连]
 https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
-#EXTINF:-1 tvg-id="华视" tvg-name="华视" tvg-logo="https://epg.112114.xyz/logo/华视.png" group-title="🇹🇼 台湾",华视 [直连]
+#EXTINF:-1 tvg-id="华视" tvg-name="华视" tvg-logo="https://epg.112114.xyz/logo/华视.png" group-title="🇹🇼 台湾 (16)",华视 [直连]
 https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
-#EXTINF:-1 tvg-id="台视" tvg-name="台视" tvg-logo="https://epg.112114.xyz/logo/台视.png" group-title="🇹🇼 台湾",台视 [直连]
+#EXTINF:-1 tvg-id="台视" tvg-name="台视" tvg-logo="https://epg.112114.xyz/logo/台视.png" group-title="🇹🇼 台湾 (16)",台视 [直连]
 https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
-#EXTINF:-1 tvg-id="台视财经台" tvg-name="台视财经台" tvg-logo="https://epg.112114.xyz/logo/台视财经台.png" group-title="🇹🇼 台湾",台视财经 [直连]
+#EXTINF:-1 tvg-id="台视财经台" tvg-name="台视财经台" tvg-logo="https://epg.112114.xyz/logo/台视财经台.png" group-title="🇹🇼 台湾 (16)",台视财经 [直连]
 https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
-#EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://epg.112114.xyz/logo/寰宇新闻.png" group-title="🇹🇼 台湾",寰宇新闻台湾 [直连]
+#EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://epg.112114.xyz/logo/寰宇新闻.png" group-title="🇹🇼 台湾 (16)",寰宇新闻台湾 [直连]
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
-#EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://epg.112114.xyz/logo/民视.png" group-title="🇹🇼 台湾",民视 [直连]
+#EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://epg.112114.xyz/logo/民视.png" group-title="🇹🇼 台湾 (16)",民视 [直连]
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 tvg-id="民视综艺台" tvg-name="民视综艺台" tvg-logo="https://epg.112114.xyz/logo/民视综艺台.png" group-title="🇹🇼 台湾",民视综艺 [直连]
+#EXTINF:-1 tvg-id="民视综艺台" tvg-name="民视综艺台" tvg-logo="https://epg.112114.xyz/logo/民视综艺台.png" group-title="🇹🇼 台湾 (16)",民视综艺 [直连]
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
-#EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://epg.112114.xyz/logo/美食星球.png" group-title="🇹🇼 台湾",美食星球 [直连]
+#EXTINF:-1 tvg-id="美食星球" tvg-name="美食星球" tvg-logo="https://epg.112114.xyz/logo/美食星球.png" group-title="🇹🇼 台湾 (16)",美食星球 [直连]
 https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
-#EXTINF:-1 tvg-id="靖天娱乐" tvg-name="靖天娱乐" tvg-logo="https://epg.112114.xyz/logo/靖天娱乐.png" group-title="🇹🇼 台湾",靖天娱乐 [直连]
+#EXTINF:-1 tvg-id="靖天娱乐" tvg-name="靖天娱乐" tvg-logo="https://epg.112114.xyz/logo/靖天娱乐.png" group-title="🇹🇼 台湾 (16)",靖天娱乐 [直连]
 https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
-#EXTINF:-1 tvg-id="靖天综合台" tvg-name="靖天综合台" tvg-logo="https://epg.112114.xyz/logo/靖天综合台.png" group-title="🇹🇼 台湾",靖天综合 [直连]
+#EXTINF:-1 tvg-id="靖天综合台" tvg-name="靖天综合台" tvg-logo="https://epg.112114.xyz/logo/靖天综合台.png" group-title="🇹🇼 台湾 (16)",靖天综合 [直连]
 https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
-#EXTINF:-1 tvg-id="龙华卡通" tvg-name="龙华卡通" tvg-logo="https://epg.112114.xyz/logo/龙华卡通.png" group-title="🇹🇼 台湾",龙华卡通 [直连]
+#EXTINF:-1 tvg-id="龙华卡通" tvg-name="龙华卡通" tvg-logo="https://epg.112114.xyz/logo/龙华卡通.png" group-title="🇹🇼 台湾 (16)",龙华卡通 [直连]
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
-#EXTINF:-1 tvg-id="龙华日韩台" tvg-name="龙华日韩台" tvg-logo="https://epg.112114.xyz/logo/龙华日韩台.png" group-title="🇹🇼 台湾",龙华日韩 [直连]
+#EXTINF:-1 tvg-id="龙华日韩台" tvg-name="龙华日韩台" tvg-logo="https://epg.112114.xyz/logo/龙华日韩台.png" group-title="🇹🇼 台湾 (16)",龙华日韩 [直连]
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰中文台.png" group-title="🌊 港澳台",凤凰中文 [直连]
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰中文台.png" group-title="🌊 港澳台 (8)",凤凰中文 [直连]
 http://r.jdshipin.com/cCCzW
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="🌊 港澳台",凤凰中文 [直连]
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视中文台.png" group-title="🌊 港澳台 (8)",凤凰中文 [直连]
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="🌊 港澳台",凤凰香港 [直连]
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="🌊 港澳台 (8)",凤凰香港 [直连]
 https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广州综合.png" group-title="🌊 港澳台",广州综合 [直连]
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广州综合.png" group-title="🌊 港澳台 (8)",广州综合 [直连]
 http://r.jdshipin.com/snhya
-#EXTINF:-1 tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊 港澳台",明珠台 [直连]
+#EXTINF:-1 tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="🌊 港澳台 (8)",明珠台 [直连]
 http://r.jdshipin.com/ZQ4kN
-#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视卫星.png" group-title="🌊 港澳台",澳视卫星 [直连]
+#EXTINF:-1 tvg-name="澳视卫星" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视卫星.png" group-title="🌊 港澳台 (8)",澳视卫星 [直连]
 http://r.jdshipin.com/QFhCq
-#EXTINF:-1 tvg-name="澳视澳门" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视澳门.png" group-title="🌊 港澳台",澳视澳门 [直连]
+#EXTINF:-1 tvg-name="澳视澳门" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/澳视澳门.png" group-title="🌊 港澳台 (8)",澳视澳门 [直连]
 http://r.jdshipin.com/n2YZI
-#EXTINF:-1 tvg-id="纬来体育台" tvg-name="纬来体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来体育.png" group-title="🌊 港澳台",纬来体育 [直连]
+#EXTINF:-1 tvg-id="纬来体育台" tvg-name="纬来体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来体育.png" group-title="🌊 港澳台 (8)",纬来体育 [直连]
 https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本",NHK World-Japan [直连]
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本 (3)",NHK World-Japan [直连]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="🇯🇵 日本",テレビX5 [直连]
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="🇯🇵 日本 (3)",テレビX5 [直连]
 http://main5.mov3.co/hls/main.m3u8
-#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" group-title="🇯🇵 日本",手塚プロダクションTV [直连]
+#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" group-title="🇯🇵 日本 (3)",手塚プロダクションTV [直连]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",ANTV [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",ANTV [直连]
 http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
-#EXTINF:-1 tvg-id="arirang.kr" tvg-name="Arirang Korea" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Arirang.svg/960px-Arirang.svg.png" group-title="🇰🇷 韩国",Arirang Korea [直连]
+#EXTINF:-1 tvg-id="arirang.kr" tvg-name="Arirang Korea" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Arirang.svg/960px-Arirang.svg.png" group-title="🇰🇷 韩国 (53)",Arirang Korea [直连]
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",Arirang 阿里郎 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",Arirang 阿里郎 [直连]
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",BBS 불교 방송 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",BBS 불교 방송 [直连]
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
-#EXTINF:-1 tvg-id="브레인TV.kr" tvg-name="Brain TV" tvg-logo="https://i.imgur.com/uF5jZbl.png" group-title="🇰🇷 韩国",Brain TV [直连]
+#EXTINF:-1 tvg-id="브레인TV.kr" tvg-name="Brain TV" tvg-logo="https://i.imgur.com/uF5jZbl.png" group-title="🇰🇷 韩国 (53)",Brain TV [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=brain_tv#.m3u8
-#EXTINF:-1 tvg-id="BTNTV.kr" tvg-name="BTN TV" tvg-logo="http://www.btn.co.kr/images/main/fs_05.jpg" group-title="🇰🇷 韩国",BTN TV [直连]
+#EXTINF:-1 tvg-id="BTNTV.kr" tvg-name="BTN TV" tvg-logo="http://www.btn.co.kr/images/main/fs_05.jpg" group-title="🇰🇷 韩国 (53)",BTN TV [直连]
 https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
-#EXTINF:-1 tvg-id="CJ온스타일.kr" tvg-name="CJ OnStyle" tvg-logo="https://company.cjonstyle.com/images/cjonstyle/imgIntroLogoSystem.png" group-title="🇰🇷 韩国",CJ OnStyle [直连]
+#EXTINF:-1 tvg-id="CJ온스타일.kr" tvg-name="CJ OnStyle" tvg-logo="https://company.cjonstyle.com/images/cjonstyle/imgIntroLogoSystem.png" group-title="🇰🇷 韩国 (53)",CJ OnStyle [直连]
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
-#EXTINF:-1 tvg-id="CJ온스타일플러스.kr" tvg-name="CJ OnStyle Plus" tvg-logo="https://company.cjonstyle.com/images/cjonstyle/imgIntroLogoSystem.png" group-title="🇰🇷 韩国",CJ OnStyle Plus [直连]
+#EXTINF:-1 tvg-id="CJ온스타일플러스.kr" tvg-name="CJ OnStyle Plus" tvg-logo="https://company.cjonstyle.com/images/cjonstyle/imgIntroLogoSystem.png" group-title="🇰🇷 韩国 (53)",CJ OnStyle Plus [直连]
 https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
-#EXTINF:-1 tvg-id="코미디TV.kr" tvg-name="Comedy TV" tvg-logo="https://ihq.co.kr/channel/wp-content/uploads/sites/9/2024/01/comedytv_logo.png" group-title="🇰🇷 韩国",Comedy TV [直连]
+#EXTINF:-1 tvg-id="코미디TV.kr" tvg-name="Comedy TV" tvg-logo="https://ihq.co.kr/channel/wp-content/uploads/sites/9/2024/01/comedytv_logo.png" group-title="🇰🇷 韩国 (53)",Comedy TV [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=ihq#.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",EBS+ 1 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",EBS+ 1 [直连]
 http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",EBS+ 2 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",EBS+ 2 [直连]
 http://ebsonairios.ebs.co.kr/plus2tablet500k/tablet500k/plus2tablet500k.index.m3u8
-#EXTINF:-1 tvg-id="EBS플러스2.kr" tvg-name="EBS+ 2" tvg-logo="https://global.ebs.co.kr/global/img/sub/Channels_IPTV_02.png" group-title="🇰🇷 韩国",EBS+ 2 [直连]
+#EXTINF:-1 tvg-id="EBS플러스2.kr" tvg-name="EBS+ 2" tvg-logo="https://global.ebs.co.kr/global/img/sub/Channels_IPTV_02.png" group-title="🇰🇷 韩国 (53)",EBS+ 2 [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=ebs2#.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",EBS 1 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",EBS 1 [直连]
 http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",EBS 2 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",EBS 2 [直连]
 http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",EBS 키즈 [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",EBS 키즈 [直连]
 http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshijd
-#EXTINF:-1 tvg-id="ENA.kr" tvg-name="ENA" tvg-logo="https://i.imgur.com/RwMmbtD.png" group-title="🇰🇷 韩国",ENA [直连]
+#EXTINF:-1 tvg-id="ENA.kr" tvg-name="ENA" tvg-logo="https://i.imgur.com/RwMmbtD.png" group-title="🇰🇷 韩国 (53)",ENA [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=ena#.m3u8
-#EXTINF:-1 tvg-id="FGTV.kr" tvg-name="FGTV" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="🇰🇷 韩国",FGTV [直连]
+#EXTINF:-1 tvg-id="FGTV.kr" tvg-name="FGTV" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="🇰🇷 韩国 (53)",FGTV [直连]
 https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="GCN24.kr" tvg-name="GCN24" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo5K_umNA-IxqT2dM_vnkkTDoxsJlnQcxpbQ&s" group-title="🇰🇷 韩国",GCN24 [直连]
+#EXTINF:-1 tvg-id="GCN24.kr" tvg-name="GCN24" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo5K_umNA-IxqT2dM_vnkkTDoxsJlnQcxpbQ&s" group-title="🇰🇷 韩国 (53)",GCN24 [直连]
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/chunklist.m3u8
-#EXTINF:-1 tvg-id="GongyoungShopping.kr" tvg-name="Gongyoung Shopping" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/ca/72/d6ca72b6-fa61-5563-3197-7640c84056a0/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/1200x630wa.png" group-title="🇰🇷 韩国",Gongyoung Shopping [直连]
+#EXTINF:-1 tvg-id="GongyoungShopping.kr" tvg-name="Gongyoung Shopping" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/ca/72/d6ca72b6-fa61-5563-3197-7640c84056a0/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/1200x630wa.png" group-title="🇰🇷 韩国 (53)",Gongyoung Shopping [直连]
 https://etv.publichs.com/live5.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GSMyShop.kr" tvg-name="GS MY Shop" tvg-logo="https://needl.co/app/sites/all/custom/resources/company/300/39511/gs-shop.jpg" group-title="🇰🇷 韩国",GS MY Shop [直连]
+#EXTINF:-1 tvg-id="GSMyShop.kr" tvg-name="GS MY Shop" tvg-logo="https://needl.co/app/sites/all/custom/resources/company/300/39511/gs-shop.jpg" group-title="🇰🇷 韩国 (53)",GS MY Shop [直连]
 https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GSShop.kr" tvg-name="GS Shop" tvg-logo="https://needl.co/app/sites/all/custom/resources/company/300/39511/gs-shop.jpg" group-title="🇰🇷 韩国",GS Shop [直连]
+#EXTINF:-1 tvg-id="GSShop.kr" tvg-name="GS Shop" tvg-logo="https://needl.co/app/sites/all/custom/resources/company/300/39511/gs-shop.jpg" group-title="🇰🇷 韩国 (53)",GS Shop [直连]
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",Gugak TV [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",Gugak TV [直连]
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="국악방송.kr" tvg-name="Gugak TV" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="🇰🇷 韩国",Gugak TV [直连]
+#EXTINF:-1 tvg-id="국악방송.kr" tvg-name="Gugak TV" tvg-logo="https://i.imgur.com/Ey7Htm8.png" group-title="🇰🇷 韩国 (53)",Gugak TV [直连]
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="한국경제TV.kr" tvg-name="Hankyung TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvQ0oBXoVE6ssiuMxSECpEk6lwvyH4GgkoVg&s" group-title="🇰🇷 韩国",Hankyung TV [直连]
+#EXTINF:-1 tvg-id="한국경제TV.kr" tvg-name="Hankyung TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvQ0oBXoVE6ssiuMxSECpEk6lwvyH4GgkoVg&s" group-title="🇰🇷 韩国 (53)",Hankyung TV [直连]
 http://cdnmlive.wowtv.co.kr/wowmo/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="HomeandShopping.kr" tvg-name="Home & Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpztwJv4QsOLU4RPp6ZRhnSMz8cLi4pNZ--A&s" group-title="🇰🇷 韩国",Home & Shopping [直连]
+#EXTINF:-1 tvg-id="HomeandShopping.kr" tvg-name="Home & Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpztwJv4QsOLU4RPp6ZRhnSMz8cLi4pNZ--A&s" group-title="🇰🇷 韩国 (53)",Home & Shopping [直连]
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
-#EXTINF:-1 tvg-id="KBS KIDS.kr" tvg-name="KBS Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/KBS_kids.svg/960px-KBS_kids.svg.png" group-title="🇰🇷 韩国",KBS Kids [直连]
+#EXTINF:-1 tvg-id="KBS KIDS.kr" tvg-name="KBS Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/KBS_kids.svg/960px-KBS_kids.svg.png" group-title="🇰🇷 韩国 (53)",KBS Kids [直连]
 http://koreatv.dothome.co.kr/kbskids.php#.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",KBS LiveCam DokDo [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",KBS LiveCam DokDo [直连]
 http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-name="Lotte Home Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-5fG5XkmCn6Br31e26zLPBBxoLursqsAiTA&s" group-title="🇰🇷 韩国",Lotte Home Shopping [直连]
+#EXTINF:-1 tvg-id="롯데홈쇼핑.kr" tvg-name="Lotte Home Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-5fG5XkmCn6Br31e26zLPBBxoLursqsAiTA&s" group-title="🇰🇷 韩国 (53)",Lotte Home Shopping [直连]
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
-#EXTINF:-1 tvg-id="LotteOne.kr" tvg-name="Lotte One" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwgBAVka6t6HSTjs_1nHPeQ35u8o7RLEToQ&s" group-title="🇰🇷 韩国",Lotte One [直连]
+#EXTINF:-1 tvg-id="LotteOne.kr" tvg-name="Lotte One" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwgBAVka6t6HSTjs_1nHPeQ35u8o7RLEToQ&s" group-title="🇰🇷 韩国 (53)",Lotte One [直连]
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
-#EXTINF:-1 tvg-id="MBCAmerica.us" tvg-name="MBC America" tvg-logo="https://i.imgur.com/RRc23ra.png" group-title="🇰🇷 韩国",MBC America [直连]
+#EXTINF:-1 tvg-id="MBCAmerica.us" tvg-name="MBC America" tvg-logo="https://i.imgur.com/RRc23ra.png" group-title="🇰🇷 韩国 (53)",MBC America [直连]
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
-#EXTINF:-1 tvg-id="MBCChuncheon.kr" tvg-name="MBC Chuncheon" tvg-logo="https://i.imgur.com/lthyx2P.png" group-title="🇰🇷 韩国",MBC Chuncheon (춘천) [直连]
+#EXTINF:-1 tvg-id="MBCChuncheon.kr" tvg-name="MBC Chuncheon" tvg-logo="https://i.imgur.com/lthyx2P.png" group-title="🇰🇷 韩国 (53)",MBC Chuncheon (춘천) [直连]
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="대전 MBC.kr" tvg-name="MBC Daejeon" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="🇰🇷 韩国",MBC Daejeon (대전) [直连]
+#EXTINF:-1 tvg-id="대전 MBC.kr" tvg-name="MBC Daejeon" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="🇰🇷 韩国 (53)",MBC Daejeon (대전) [直连]
 https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HLAMDTV.kr" tvg-name="MBC Mokpo" tvg-logo="https://i.imgur.com/5oraHc0.png" group-title="🇰🇷 韩国",MBC Mokpo (목포) [直连]
+#EXTINF:-1 tvg-id="HLAMDTV.kr" tvg-name="MBC Mokpo" tvg-logo="https://i.imgur.com/5oraHc0.png" group-title="🇰🇷 韩国 (53)",MBC Mokpo (목포) [直连]
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MBC스포츠 플러스.kr" tvg-name="MBC Sports+" tvg-logo="https://static.skylife.co.kr/upload/channel/202504/MBC_스포츠플러스_white.jpg" group-title="🇰🇷 韩国",MBC Sports+ [直连]
+#EXTINF:-1 tvg-id="MBC스포츠 플러스.kr" tvg-name="MBC Sports+" tvg-logo="https://static.skylife.co.kr/upload/channel/202504/MBC_스포츠플러스_white.jpg" group-title="🇰🇷 韩国 (53)",MBC Sports+ [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=mbc_sports#.m3u8
-#EXTINF:-1 tvg-id="여수 MBC.kr" tvg-name="MBC Yeosu" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="🇰🇷 韩国",MBC Yeosu (여수) [直连]
+#EXTINF:-1 tvg-id="여수 MBC.kr" tvg-name="MBC Yeosu" tvg-logo="https://i.imgur.com/3VSuYsn.png" group-title="🇰🇷 韩国 (53)",MBC Yeosu (여수) [直连]
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="매일경제TV.kr" tvg-name="MBN Money TV" tvg-logo="https://i.ytimg.com/vi/s9xL1DpBsfQ/hq720.jpg" group-title="🇰🇷 韩国",MBN Money TV [直连]
+#EXTINF:-1 tvg-id="매일경제TV.kr" tvg-name="MBN Money TV" tvg-logo="https://i.ytimg.com/vi/s9xL1DpBsfQ/hq720.jpg" group-title="🇰🇷 韩国 (53)",MBN Money TV [直连]
 http://mmoney.flive.skcdn.com/mmoneymobile/smil:money.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",NBS [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",NBS [直连]
 https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="NBS한국농업방송.kr" tvg-name="NBS Korea Agricultural Broadcasting" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="🇰🇷 韩国",NBS Korea Agricultural Broadcasting [直连]
+#EXTINF:-1 tvg-id="NBS한국농업방송.kr" tvg-name="NBS Korea Agricultural Broadcasting" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="🇰🇷 韩国 (53)",NBS Korea Agricultural Broadcasting [直连]
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NHK WORLD-JAPAN.kr" tvg-name="NHK World" tvg-logo="https://devmedia.discovernikkei.org/articles/6844/NHK.jpg" group-title="🇰🇷 韩国",NHK World [直连]
+#EXTINF:-1 tvg-id="NHK WORLD-JAPAN.kr" tvg-name="NHK World" tvg-logo="https://devmedia.discovernikkei.org/articles/6844/NHK.jpg" group-title="🇰🇷 韩国 (53)",NHK World [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=nhk_world#.m3u8
-#EXTINF:-1 tvg-id="OBS 경인TV.kr" tvg-name="OBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/OBS_Kyung-In_TV_2007.svg/960px-OBS_Kyung-In_TV_2007.svg.png" group-title="🇰🇷 韩国",OBS [直连]
+#EXTINF:-1 tvg-id="OBS 경인TV.kr" tvg-name="OBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/OBS_Kyung-In_TV_2007.svg/960px-OBS_Kyung-In_TV_2007.svg.png" group-title="🇰🇷 韩国 (53)",OBS [直连]
 https://vod3.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="OCN Movies2.kr" tvg-name="OCN Movies 2" tvg-logo="https://iptv-epg.org/images/f_WettiaHXupK6lpHdzmouu1E8KXzrDMRIayFCSP0ovgvGgRoubovr0y2VocvfiMzAcBbXsmQVANa12kb6h9pXF9yOmgd-zwYPejj7XlL0-jdw" group-title="🇰🇷 韩国",OCN Movies 2 [直连]
+#EXTINF:-1 tvg-id="OCN Movies2.kr" tvg-name="OCN Movies 2" tvg-logo="https://iptv-epg.org/images/f_WettiaHXupK6lpHdzmouu1E8KXzrDMRIayFCSP0ovgvGgRoubovr0y2VocvfiMzAcBbXsmQVANa12kb6h9pXF9yOmgd-zwYPejj7XlL0-jdw" group-title="🇰🇷 韩国 (53)",OCN Movies 2 [直连]
 http://124.222.153.240/kakaotv/get_channel.php?channel=ocn_movies2#.m3u8
-#EXTINF:-1 tvg-id="OUN.kr" tvg-name="OUN" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="🇰🇷 韩国",OUN [直连]
+#EXTINF:-1 tvg-id="OUN.kr" tvg-name="OUN" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="🇰🇷 韩国 (53)",OUN [直连]
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
-#EXTINF:-1 tvg-name="RNA TV" tvg-logo="https://i.ytimg.com/vi/g_AuNnv8Pow/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAkE7ca0NT6Cr1OnZs5KqOnWL7Wnw" group-title="🇰🇷 韩国",RNA TV [直连]
+#EXTINF:-1 tvg-name="RNA TV" tvg-logo="https://i.ytimg.com/vi/g_AuNnv8Pow/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAkE7ca0NT6Cr1OnZs5KqOnWL7Wnw" group-title="🇰🇷 韩国 (53)",RNA TV [直连]
 http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
-#EXTINF:-1 tvg-id="RUTCTV.kr" tvg-name="RUTC TV" tvg-logo="https://yt3.googleusercontent.com/0kdhQmQiR_TeEkRU0kZwnrM2xr4DZ_Jzs8sS9WRP-akBQvmORcowT03gPWRDdCROgalXJg_KeA=s900-c-k-c0x00ffffff-no-rj" group-title="🇰🇷 韩国",RUTC TV [直连]
+#EXTINF:-1 tvg-id="RUTCTV.kr" tvg-name="RUTC TV" tvg-logo="https://yt3.googleusercontent.com/0kdhQmQiR_TeEkRU0kZwnrM2xr4DZ_Jzs8sS9WRP-akBQvmORcowT03gPWRDdCROgalXJg_KeA=s900-c-k-c0x00ffffff-no-rj" group-title="🇰🇷 韩国 (53)",RUTC TV [直连]
 http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SCSTV.kr" tvg-name="SCS TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mtqgXVzNO58ODd3vO9Y0zyBohQ9E3raNRsbmeDOc7DxuA=s900-c-k-c0x00ffffff-no-rj" group-title="🇰🇷 韩国",SCS TV [直连]
+#EXTINF:-1 tvg-id="SCSTV.kr" tvg-name="SCS TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mtqgXVzNO58ODd3vO9Y0zyBohQ9E3raNRsbmeDOc7DxuA=s900-c-k-c0x00ffffff-no-rj" group-title="🇰🇷 韩国 (53)",SCS TV [直连]
 http://live.iscs.co.kr:1935/m_live/480p.stream/chunklist_w1805076787.m3u8
-#EXTINF:-1 tvg-id="ShinsegaeShopping.kr" tvg-name="Shinsegae Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvSwiQ3q4fDKfosmZv-uMGGHdL7uOHck0DXw&s" group-title="🇰🇷 韩国",Shinsegae Shopping [直连]
+#EXTINF:-1 tvg-id="ShinsegaeShopping.kr" tvg-name="Shinsegae Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvSwiQ3q4fDKfosmZv-uMGGHdL7uOHck0DXw&s" group-title="🇰🇷 韩国 (53)",Shinsegae Shopping [直连]
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="ShoppingNTMall.kr" tvg-name="Shopping NT Mall" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNA6yTr51-ONjAqqfDhbSOeIJTXU0vHEacA&s" group-title="🇰🇷 韩国",Shopping NT Mall [直连]
+#EXTINF:-1 tvg-id="ShoppingNTMall.kr" tvg-name="Shopping NT Mall" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNA6yTr51-ONjAqqfDhbSOeIJTXU0vHEacA&s" group-title="🇰🇷 韩国 (53)",Shopping NT Mall [直连]
 https://live.shoppingntmall.com/live/10011.m3u8
-#EXTINF:-1 tvg-id="실버아이TV.kr" tvg-name="Silver iTV" tvg-logo="https://i.imgur.com/aSaJqrR.png" group-title="🇰🇷 韩国",Silver iTV [直连]
+#EXTINF:-1 tvg-id="실버아이TV.kr" tvg-name="Silver iTV" tvg-logo="https://i.imgur.com/aSaJqrR.png" group-title="🇰🇷 韩国 (53)",Silver iTV [直连]
 http://10st.vcast.im/MYASIATV/SC79222439/playlist.m3u8
-#EXTINF:-1 tvg-id="SK stoa.kr" tvg-name="SK Stoa" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsASwS8eFTtOYLh2NJPvdU6SxGgY7xBngOFQ&s" group-title="🇰🇷 韩国",SK Stoa [直连]
+#EXTINF:-1 tvg-id="SK stoa.kr" tvg-name="SK Stoa" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsASwS8eFTtOYLh2NJPvdU6SxGgY7xBngOFQ&s" group-title="🇰🇷 韩国 (53)",SK Stoa [直连]
 http://cast.skstoa.com:8080/live/SKSTOA.daml/playlist.m3u8
-#EXTINF:-1 tvg-id="tbsTV.kr" tvg-name="TBS" tvg-logo="https://i.imgur.com/iOnWS6V.png" group-title="🇰🇷 韩国",TBS [直连]
+#EXTINF:-1 tvg-id="tbsTV.kr" tvg-name="TBS" tvg-logo="https://i.imgur.com/iOnWS6V.png" group-title="🇰🇷 韩国 (53)",TBS [直连]
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="WBS.kr" tvg-name="WBS Buddhist TV" tvg-logo="https://lh6.googleusercontent.com/proxy/vw3BdeSLBdgb1I_b1j7P454KSAXywRTF-TNQ0mVy6UC_lutUJXKI_gNBjkeZRBUuRe9fEhssYTn4Cg" group-title="🇰🇷 韩国",WBS Buddhist TV [直连]
+#EXTINF:-1 tvg-id="WBS.kr" tvg-name="WBS Buddhist TV" tvg-logo="https://lh6.googleusercontent.com/proxy/vw3BdeSLBdgb1I_b1j7P454KSAXywRTF-TNQ0mVy6UC_lutUJXKI_gNBjkeZRBUuRe9fEhssYTn4Cg" group-title="🇰🇷 韩国 (53)",WBS Buddhist TV [直连]
 http://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_409.m3u8
-#EXTINF:-1 tvg-id="WShopping.kr" tvg-name="W Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ZtS13PHU4I97_26UFjTuAKMST15QYvT7Lw&s" group-title="🇰🇷 韩国",W Shopping [直连]
+#EXTINF:-1 tvg-id="WShopping.kr" tvg-name="W Shopping" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ZtS13PHU4I97_26UFjTuAKMST15QYvT7Lw&s" group-title="🇰🇷 韩国 (53)",W Shopping [直连]
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
-#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国",국방国防TV [直连]
+#EXTINF:-1 tvg-name="订阅" tvg-logo="https://chuxinya.top/f/NLv7cj/KR.png" group-title="🇰🇷 韩国 (53)",국방国防TV [直连]
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="24HourFreeMovies.us@SD" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="🇺🇸 美国",24 Hour Free Movies (720p) [直连]
+#EXTINF:-1 tvg-id="24HourFreeMovies.us@SD" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="🇺🇸 美国 (28)",24 Hour Free Movies (720p) [直连]
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
-#EXTINF:-1 tvg-id="60DaysInbyAE.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg" group-title="🇺🇸 美国",60 Days In by A&E (1080p) [直连]
+#EXTINF:-1 tvg-id="60DaysInbyAE.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg" group-title="🇺🇸 美国 (28)",60 Days In by A&E (1080p) [直连]
 https://jmp2.uk/stvp-USBD42000073E
-#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="🇺🇸 美国",American Horrors (480p) [直连]
+#EXTINF:-1 tvg-id="AmericanHorrors.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="🇺🇸 美国 (28)",American Horrors (480p) [直连]
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
-#EXTINF:-1 tvg-id="Armenia1.am@America" tvg-logo="https://i.imgur.com/HIwJ4lc.png" group-title="🇺🇸 美国",Armenia 1 America (1080p) [直连]
+#EXTINF:-1 tvg-id="Armenia1.am@America" tvg-logo="https://i.imgur.com/HIwJ4lc.png" group-title="🇺🇸 美国 (28)",Armenia 1 America (1080p) [直连]
 https://amtvusdvr.tulix.tv/am4abr/index.m3u8
-#EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🇺🇸 美国",Botflix News Network (1080p) [直连]
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🇺🇸 美国 (28)",Botflix News Network (1080p) [直连]
 https://hls.botflix.tv/bnn/index.m3u8
-#EXTINF:-1 tvg-id="BPXTVRadio.us@SD" tvg-logo="https://i.imgur.com/86VXni8.jpeg" group-title="🇺🇸 美国",BPX TV Radio (720p) [直连]
+#EXTINF:-1 tvg-id="BPXTVRadio.us@SD" tvg-logo="https://i.imgur.com/86VXni8.jpeg" group-title="🇺🇸 美国 (28)",BPX TV Radio (720p) [直连]
 https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
-#EXTINF:-1 tvg-id="CameraSmileTV.us@SD" tvg-logo="https://i.imgur.com/V5h4R83.png" group-title="🇺🇸 美国",Camera Smile TV (480p) [直连]
+#EXTINF:-1 tvg-id="CameraSmileTV.us@SD" tvg-logo="https://i.imgur.com/V5h4R83.png" group-title="🇺🇸 美国 (28)",Camera Smile TV (480p) [直连]
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
-#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="🇺🇸 美国",FITE 24/7 (1080p) [直连]
+#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="🇺🇸 美国 (28)",FITE 24/7 (1080p) [直连]
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-#EXTINF:-1 tvg-id="Freeform.us@East" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="🇺🇸 美国",Freeform (720p) [直连]
+#EXTINF:-1 tvg-id="Freeform.us@East" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="🇺🇸 美国 (28)",Freeform (720p) [直连]
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
-#EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us@SD" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="🇺🇸 美国",Harmony Gospel Music TV (1080p) [直连]
+#EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us@SD" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="🇺🇸 美国 (28)",Harmony Gospel Music TV (1080p) [直连]
 https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
-#EXTINF:-1 tvg-id="KajouTV.us@SD" tvg-logo="https://i.imgur.com/2XzghdT.png" group-title="🇺🇸 美国",Kajou TV (720p) [Not 24/7] [直连]
+#EXTINF:-1 tvg-id="KajouTV.us@SD" tvg-logo="https://i.imgur.com/2XzghdT.png" group-title="🇺🇸 美国 (28)",Kajou TV (720p) [Not 24/7] [直连]
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
-#EXTINF:-1 tvg-id="LaVozdeJesusHD.do@HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" group-title="🇺🇸 美国",La Voz de Jesus HD (720p) [Not 24/7] [直连]
+#EXTINF:-1 tvg-id="LaVozdeJesusHD.do@HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" group-title="🇺🇸 美国 (28)",La Voz de Jesus HD (720p) [Not 24/7] [直连]
 https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
-#EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-logo="https://i.imgur.com/BWmqYTO.png" group-title="🇺🇸 美国",Lifetime Movies (1080p) [直连]
+#EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-logo="https://i.imgur.com/BWmqYTO.png" group-title="🇺🇸 美国 (28)",Lifetime Movies (1080p) [直连]
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
-#EXTINF:-1 tvg-id="Maxcine.us@HD" tvg-logo="https://gia.tv/streams/pptv/208138.png" group-title="🇺🇸 美国",Maxcine (720p) [直连]
+#EXTINF:-1 tvg-id="Maxcine.us@HD" tvg-logo="https://gia.tv/streams/pptv/208138.png" group-title="🇺🇸 美国 (28)",Maxcine (720p) [直连]
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
-#EXTINF:-1 tvg-id="MaxcineKids.us@HD" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="🇺🇸 美国",Maxcine Kids (720p) [直连]
+#EXTINF:-1 tvg-id="MaxcineKids.us@HD" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="🇺🇸 美国 (28)",Maxcine Kids (720p) [直连]
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
-#EXTINF:-1 tvg-id="NewsoftheWorld.us@Arabic" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="🇺🇸 美国",News of the World Arabic (720p) [直连]
+#EXTINF:-1 tvg-id="NewsoftheWorld.us@Arabic" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="🇺🇸 美国 (28)",News of the World Arabic (720p) [直连]
 https://live.nowtelly.com/now_arabic/live/playlist.m3u8
-#EXTINF:-1 tvg-id="NewsoftheWorld.us@Spanish" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="🇺🇸 美国",News of the World Spanish (1080p) [直连]
+#EXTINF:-1 tvg-id="NewsoftheWorld.us@Spanish" tvg-logo="https://i.imgur.com/MfyRQCs.png" group-title="🇺🇸 美国 (28)",News of the World Spanish (1080p) [直连]
 https://live.nowtelly.com/now_spanish/live/playlist.m3u8
-#EXTINF:-1 tvg-id="NTDTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" group-title="🇺🇸 美国",NTD TV (1080p) [直连]
+#EXTINF:-1 tvg-id="NTDTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" group-title="🇺🇸 美国 (28)",NTD TV (1080p) [直连]
 https://ntd02.akamaized.net/HD-NY/index.m3u8
-#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🇺🇸 美国",Pleasant Programming (1080p) [直连]
+#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🇺🇸 美国 (28)",Pleasant Programming (1080p) [直连]
 https://hls.botflix.tv/pleasant-programming/index.m3u8
-#EXTINF:-1 tvg-id="SGTN49.us@SD" tvg-logo="https://i.imgur.com/4fbJRWW.png" group-title="🇺🇸 美国",SGTN-49 (720p) [直连]
+#EXTINF:-1 tvg-id="SGTN49.us@SD" tvg-logo="https://i.imgur.com/4fbJRWW.png" group-title="🇺🇸 美国 (28)",SGTN-49 (720p) [直连]
 https://rpn.bozztv.com/gusa/gusa-stgn/index.m3u8
-#EXTINF:-1 tvg-id="theDoveTV.us@SD" tvg-logo="https://i.imgur.com/ULtuRsj.png" group-title="🇺🇸 美国",theDove TV (720p) [直连]
+#EXTINF:-1 tvg-id="theDoveTV.us@SD" tvg-logo="https://i.imgur.com/ULtuRsj.png" group-title="🇺🇸 美国 (28)",theDove TV (720p) [直连]
 https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8
-#EXTINF:-1 tvg-id="TurismoHD.do@HD" tvg-logo="https://gia.tv/streams/pptv/208343.jpg" group-title="🇺🇸 美国",Turismo HD (720p) [Not 24/7] [直连]
+#EXTINF:-1 tvg-id="TurismoHD.do@HD" tvg-logo="https://gia.tv/streams/pptv/208343.jpg" group-title="🇺🇸 美国 (28)",Turismo HD (720p) [Not 24/7] [直连]
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSPetParadeNetwork.us@SD" tvg-logo="https://i.imgur.com/oGE1MOP.png" group-title="🇺🇸 美国",TVS Pet Parade Network (360p) [直连]
+#EXTINF:-1 tvg-id="TVSPetParadeNetwork.us@SD" tvg-logo="https://i.imgur.com/oGE1MOP.png" group-title="🇺🇸 美国 (28)",TVS Pet Parade Network (360p) [直连]
 https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8
-#EXTINF:-1 tvg-id="TVSTavern.us@SD" tvg-logo="https://i.imgur.com/3GTIs4j.png" group-title="🇺🇸 美国",TVS Tavern (480p) [直连]
+#EXTINF:-1 tvg-id="TVSTavern.us@SD" tvg-logo="https://i.imgur.com/3GTIs4j.png" group-title="🇺🇸 美国 (28)",TVS Tavern (480p) [直连]
 https://rpn.bozztv.com/gusa/gusa-tavern/index.m3u8
-#EXTINF:-1 tvg-id="TVSTelevisionNetwork.us@SD" group-title="🇺🇸 美国",TVS Television Network (480p) [直连]
+#EXTINF:-1 tvg-id="TVSTelevisionNetwork.us@SD" group-title="🇺🇸 美国 (28)",TVS Television Network (480p) [直连]
 https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8
-#EXTINF:-1 tvg-id="WineWatchesWhiskey.us@HD" tvg-logo="https://i.imgur.com/MN89dfS.png" group-title="🇺🇸 美国",Wine Watches & Whiskey (1080p) [直连]
+#EXTINF:-1 tvg-id="WineWatchesWhiskey.us@HD" tvg-logo="https://i.imgur.com/MN89dfS.png" group-title="🇺🇸 美国 (28)",Wine Watches & Whiskey (1080p) [直连]
 https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8
-#EXTINF:-1 tvg-id="WLMB.us@SD" tvg-logo="https://i.imgur.com/KeELZ1Y.png" group-title="🇺🇸 美国",WLMB (1080p) [直连]
+#EXTINF:-1 tvg-id="WLMB.us@SD" tvg-logo="https://i.imgur.com/KeELZ1Y.png" group-title="🇺🇸 美国 (28)",WLMB (1080p) [直连]
 https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
-#EXTINF:-1 tvg-id="WOXTV.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png" group-title="🇺🇸 美国",WOX TV (1080p) [直连]
+#EXTINF:-1 tvg-id="WOXTV.us@SD" tvg-logo="https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png" group-title="🇺🇸 美国 (28)",WOX TV (1080p) [直连]
 https://www.woxtv.net/senal/woxtv.m3u8
-#EXTINF:-1 tvg-id="ATNBanglaUK.uk@SD" tvg-logo="https://i.imgur.com/vFpjggf.png" group-title="🇬🇧 英国",ATN Bangla UK (576p) [直连]
+#EXTINF:-1 tvg-id="ATNBanglaUK.uk@SD" tvg-logo="https://i.imgur.com/vFpjggf.png" group-title="🇬🇧 英国 (3)",ATN Bangla UK (576p) [直连]
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="IBCBakthi.uk@SD" tvg-logo="https://i.imgur.com/ZNEz5Wx.png" group-title="🇬🇧 英国",IBC Bakthi (1080p) [直连]
+#EXTINF:-1 tvg-id="IBCBakthi.uk@SD" tvg-logo="https://i.imgur.com/ZNEz5Wx.png" group-title="🇬🇧 英国 (3)",IBC Bakthi (1080p) [直连]
 https://ibc.massstream.net/IBC2/index.m3u8
-#EXTINF:-1 tvg-id="SangatTV.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c3/Sangat_TV_logo.png" group-title="🇬🇧 英国",Sangat TV (576p) [直连]
+#EXTINF:-1 tvg-id="SangatTV.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c3/Sangat_TV_logo.png" group-title="🇬🇧 英国 (3)",Sangat TV (576p) [直连]
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
-#EXTINF:-1 tvg-id="BFMAlsace.fr@SD" tvg-logo="https://i.imgur.com/iRsbEpg.png" group-title="🇫🇷 法国",BFM Alsace (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMAlsace.fr@SD" tvg-logo="https://i.imgur.com/iRsbEpg.png" group-title="🇫🇷 法国 (19)",BFM Alsace (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-logo="https://i.imgur.com/psqIHn4.png" group-title="🇫🇷 法国",BFM Business (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-logo="https://i.imgur.com/psqIHn4.png" group-title="🇫🇷 法国 (19)",BFM Business (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMCotedAzur.fr@SD" tvg-logo="https://i.imgur.com/iiVFvIw.png" group-title="🇫🇷 法国",BFM Cote d'Azur (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMCotedAzur.fr@SD" tvg-logo="https://i.imgur.com/iiVFvIw.png" group-title="🇫🇷 法国 (19)",BFM Cote d'Azur (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMDICIAlpesduSud.fr@SD" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="🇫🇷 法国",BFM DICI Alpes du Sud (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMDICIAlpesduSud.fr@SD" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="🇫🇷 法国 (19)",BFM DICI Alpes du Sud (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMDICIHauteProvence.fr@SD" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="🇫🇷 法国",BFM DICI Haute-Provence (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMDICIHauteProvence.fr@SD" tvg-logo="https://i.imgur.com/bV77l68.png" group-title="🇫🇷 法国 (19)",BFM DICI Haute-Provence (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMGrandLille.fr@SD" tvg-logo="https://i.imgur.com/HE5xP0r.png" group-title="🇫🇷 法国",BFM Grand Lille (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMGrandLille.fr@SD" tvg-logo="https://i.imgur.com/HE5xP0r.png" group-title="🇫🇷 法国 (19)",BFM Grand Lille (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMGrandLittoral.fr@SD" tvg-logo="https://i.imgur.com/j7F9MwH.png" group-title="🇫🇷 法国",BFM Grand Littoral (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMGrandLittoral.fr@SD" tvg-logo="https://i.imgur.com/j7F9MwH.png" group-title="🇫🇷 法国 (19)",BFM Grand Littoral (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMLyon.fr@SD" tvg-logo="https://i.imgur.com/0uiiZRo.png" group-title="🇫🇷 法国",BFM Lyon (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMLyon.fr@SD" tvg-logo="https://i.imgur.com/0uiiZRo.png" group-title="🇫🇷 法国 (19)",BFM Lyon (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMMarseille.fr@SD" tvg-logo="https://i.imgur.com/h7t0l6q.png" group-title="🇫🇷 法国",BFM Marseille (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMMarseille.fr@SD" tvg-logo="https://i.imgur.com/h7t0l6q.png" group-title="🇫🇷 法国 (19)",BFM Marseille (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMNormandie.fr@SD" tvg-logo="https://i.imgur.com/WWWQ44G.png" group-title="🇫🇷 法国",BFM Normandie (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMNormandie.fr@SD" tvg-logo="https://i.imgur.com/WWWQ44G.png" group-title="🇫🇷 法国 (19)",BFM Normandie (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/FQ0FpXV.png" group-title="🇫🇷 法国",BFM Tech & Co (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMTechCo.fr@SD" tvg-logo="https://i.imgur.com/FQ0FpXV.png" group-title="🇫🇷 法国 (19)",BFM Tech & Co (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="BFMVar.fr@SD" tvg-logo="https://i.imgur.com/vp1oVj3.png" group-title="🇫🇷 法国",BFM Var (1080p) [直连]
+#EXTINF:-1 tvg-id="BFMVar.fr@SD" tvg-logo="https://i.imgur.com/vp1oVj3.png" group-title="🇫🇷 法国 (19)",BFM Var (1080p) [直连]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="🇫🇷 法国",Canal+ Box Office (720p) [直连]
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="🇫🇷 法国 (19)",Canal+ Box Office (720p) [直连]
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国",DBM TV [直连]
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国 (19)",DBM TV [直连]
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
-#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国",TV5 Monde Asia (Asie) [直连]
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国 (19)",TV5 Monde Asia (Asie) [直连]
 https://ott.tv5monde.com/Content/HLS/Live/channel(seasie)/variant.m3u8
-#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国",TV5Monde Info [直连]
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国 (19)",TV5Monde Info [直连]
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
-#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国",TV5Monde Pacifique [直连]
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国 (19)",TV5Monde Pacifique [直连]
 https://ott.tv5monde.com/Content/HLS/Live/channel(pacifique)/variant.m3u8
-#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国",TV5Monde Style [直连]
+#EXTINF:-1 tvg-id="FR" tvg-logo="https://chuxinya.top/f/MwrEtz/FR.png" group-title="🇫🇷 法国 (19)",TV5Monde Style [直连]
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
-#EXTINF:-1 tvg-id="viaTelePaese.fr@SD" tvg-logo="https://i.imgur.com/TLZsAKK.png" group-title="🇫🇷 法国",viaTelePaese (720p) [直连]
+#EXTINF:-1 tvg-id="viaTelePaese.fr@SD" tvg-logo="https://i.imgur.com/TLZsAKK.png" group-title="🇫🇷 法国 (19)",viaTelePaese (720p) [直连]
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/luoluowoaini/666-@iill-logo-mytvsuper/广东体育.png" group-title="🏀 海外赛事",广东体育 [直连]
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/luoluowoaini/666-@iill-logo-mytvsuper/广东体育.png" group-title="🏀 海外赛事 (1)",广东体育 [直连]
 http://r.jdshipin.com/LiYdg
-#EXTINF:-1 tvg-id="RT05" tvg-name="RT DE" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT德国.png" group-title="🌍 国际综合",RT DE（德语） [直连]
+#EXTINF:-1 tvg-id="RT05" tvg-name="RT DE" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT德国.png" group-title="🌍 国际综合 (2)",RT DE（德语） [直连]
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="RT03" tvg-name="RT Français" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="🌍 国际综合",RT Français（法语） [直连]
+#EXTINF:-1 tvg-id="RT03" tvg-name="RT Français" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RT.png" group-title="🌍 国际综合 (2)",RT Français（法语） [直连]
 https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
