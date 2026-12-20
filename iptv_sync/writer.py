@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from collections import defaultdict
 from dataclasses import replace
 from datetime import datetime
@@ -13,6 +14,15 @@ from .organizer import (
     group_sort_rank,
     organize_channel,
 )
+
+_CLASSIC_CN_GROUPS = (
+    "📺 央视频道",
+    "📡 卫视频道",
+    "🏙️ 地方频道",
+    "🎬 影视剧场",
+    "⚽ 体育赛事",
+)
+_CLASSIC_CN_EXCLUDE_RE = re.compile(r"91\s*康|康先生", re.IGNORECASE)
 
 
 def _escape_attr(value: str) -> str:
@@ -249,6 +259,12 @@ def write_outputs(
     kept_valid, trimmed_count = _limit_per_channel_global(raw_valid, max_per_channel)
 
     domestic = [r for r in kept_valid if not r.channel.is_overseas]
+    classic_cn = [
+        r
+        for r in domestic
+        if r.channel.group in _CLASSIC_CN_GROUPS
+        and not _CLASSIC_CN_EXCLUDE_RE.search(f"{r.channel.name} {r.channel.tvg_name} {r.channel.url}")
+    ]
     overseas_direct = [r for r in kept_valid if r.channel.is_overseas and r.mode == "direct"]
     overseas_proxy = [r for r in kept_valid if r.channel.is_overseas and r.mode == "proxy"]
     overseas_geo = [r for r in kept_valid if r.channel.is_overseas and r.mode == "geo_proxy"]
@@ -257,6 +273,7 @@ def write_outputs(
     paths = {
         "live": output_dir / "live.m3u",
         "domestic": output_dir / "domestic.m3u",
+        "classic_cn": output_dir / "大陆经典.m3u",
         "overseas_direct": output_dir / "overseas_direct.m3u",
         "overseas_proxy": output_dir / "overseas_proxy.m3u",
         "overseas_geo": output_dir / "overseas_geo.m3u",
@@ -266,6 +283,7 @@ def write_outputs(
 
     _write_m3u(paths["live"], epg_urls, kept_valid, updated_at)
     _write_m3u(paths["domestic"], epg_urls, domestic, updated_at)
+    _write_m3u(paths["classic_cn"], epg_urls, classic_cn, updated_at)
     _write_m3u(paths["overseas_direct"], epg_urls, overseas_direct, updated_at)
     _write_m3u(paths["overseas_proxy"], epg_urls, overseas_proxy, updated_at)
     _write_m3u(paths["overseas_geo"], epg_urls, overseas_geo, updated_at)

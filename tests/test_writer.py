@@ -89,3 +89,39 @@ def test_writer_global_dedup_counts_and_top_summary(tmp_path: Path):
     assert "| 🌍 国际综合 | 1 | 1 | 0 |" in report_text
     assert "全局同名频道去重裁剪 | 3" in report_text
     assert community_text.count("#EXTINF:-1") == 6
+
+
+def test_writer_classic_cn_playlist_filters_groups_and_spam(tmp_path: Path):
+    results = [
+        CheckResult(channel=Channel(name="CCTV-1", group="📺 央视频道", url="http://cn/1.m3u8"), ok=True, mode="direct", latency_ms=100.0),
+        CheckResult(channel=Channel(name="湖南卫视", group="📡 卫视频道", url="http://cn/2.m3u8"), ok=True, mode="direct", latency_ms=110.0),
+        CheckResult(channel=Channel(name="北京文艺", group="🏙️ 地方频道", url="http://cn/3.m3u8"), ok=True, mode="direct", latency_ms=120.0),
+        CheckResult(channel=Channel(name="91康先生-测试", group="🏙️ 地方频道", url="http://bad/4.m3u8"), ok=True, mode="direct", latency_ms=130.0),
+        CheckResult(channel=Channel(name="电影台", group="🎬 影视剧场", url="http://cn/5.m3u8"), ok=True, mode="direct", latency_ms=140.0),
+        CheckResult(channel=Channel(name="体育台", group="⚽ 体育赛事", url="http://cn/6.m3u8"), ok=True, mode="direct", latency_ms=150.0),
+        CheckResult(channel=Channel(name="少儿台", group="🧸 少儿动画", url="http://cn/7.m3u8"), ok=True, mode="direct", latency_ms=160.0),
+        CheckResult(channel=Channel(name="CNN", group="🇺🇸 美国", url="http://us/8.m3u8", is_overseas=True), ok=True, mode="proxy", latency_ms=200.0),
+    ]
+
+    paths = write_outputs(
+        output_dir=tmp_path,
+        epg_urls=["https://epg.test/e.xml"],
+        source_url="test",
+        stats=ParseStats(total_raw=8, kept=8),
+        results=results,
+        proxy_used=None,
+        elapsed_seconds=1.0,
+        max_per_channel=3,
+    )
+
+    classic_text = paths["classic_cn"].read_text(encoding="utf-8")
+    assert paths["classic_cn"].name == "大陆经典.m3u"
+    assert 'group-title="📊 合计 5 条 / 5 组"' in classic_text
+    assert "91康先生" not in classic_text
+    assert "少儿台" not in classic_text
+    assert "CNN" not in classic_text
+    assert "CCTV-1 综合" in classic_text
+    assert "湖南卫视" in classic_text
+    assert "北京文艺" in classic_text
+    assert "电影台" in classic_text
+    assert "体育台" in classic_text
