@@ -1,887 +1,957 @@
 #EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz,https://epgshare01.online/epgshare01/locomotiontv.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 442 条 / 1 组",共 304 台 · 442 条可看 · 更新 12-20
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 477 条 / 1 组",共 338 台 · 477 条可看 · 更新 12-20
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" group-title="🧸 少儿动画 (442)",4Kids TV
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" group-title="🧸 少儿动画 (477)",4Kids TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-#EXTINF:-1 tvg-id="5.minute.craft" tvg-name="5-Minute Craft" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/5_minute_crafts.png" group-title="🧸 少儿动画 (442)",5-Minute Crafts
+#EXTINF:-1 tvg-id="5.minute.craft" tvg-name="5-Minute Craft" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/5_minute_crafts.png" group-title="🧸 少儿动画 (477)",5-Minute Crafts
 https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="[BD]浙江少儿" group-title="🧸 少儿动画 (442)",[BD]浙江少儿
+#EXTINF:-1 tvg-name="[BD]浙江少儿" group-title="🧸 少儿动画 (477)",[BD]浙江少儿
 https://epg.pw/stream/61763493836696939da31f5856221e08038a6e814dc1fe983cd0d335b284104e.m3u8
-#EXTINF:-1 tvg-name="[地灵曲] 动画版鬼吹灯" group-title="🧸 少儿动画 (442)",[地灵曲] 动画版鬼吹灯
+#EXTINF:-1 tvg-name="[地灵曲] 动画版鬼吹灯" group-title="🧸 少儿动画 (477)",[地灵曲] 动画版鬼吹灯
 https://live.metshop.top/huya/30080216
-#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="🧸 少儿动画 (442)",Afarin TV (720p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="🧸 少儿动画 (477)",Afarin TV (720p) [Not 24/7]
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AkiliKids.ke@SD" tvg-logo="https://i.imgur.com/xFm2co6.png" group-title="🧸 少儿动画 (442)",Akili Kids! (720p) [代理]
+#EXTINF:-1 tvg-id="AkiliKids.ke@SD" tvg-logo="https://i.imgur.com/xFm2co6.png" group-title="🧸 少儿动画 (477)",Akili Kids! (720p)
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="amgtv.us" tvg-name="AMG TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amg-tv-4656f416cc2805b30c1a.png" group-title="🧸 少儿动画 (442)",AMGTV
+#EXTINF:-1 tvg-id="amgtv.us" tvg-name="AMG TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amg-tv-4656f416cc2805b30c1a.png" group-title="🧸 少儿动画 (477)",AMGTV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="AMGTV.us@SD" tvg-name="AMG TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amg-tv-4656f416cc2805b30c1a.png" group-title="🧸 少儿动画 (442)",AMG TV
+#EXTINF:-1 tvg-id="AMGTV.us@SD" tvg-name="AMG TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amg-tv-4656f416cc2805b30c1a.png" group-title="🧸 少儿动画 (477)",AMG TV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimaxAsia.sg@India" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png" group-title="🧸 少儿动画 (442)",Animax Asia India (1080p) [Geo-blocked] [代理]
+#EXTINF:-1 tvg-id="AnimaxAsia.sg@India" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png" group-title="🧸 少儿动画 (477)",Animax Asia India (1080p) [Geo-blocked]
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="AniplusAsia.sg@SD" tvg-logo="https://i.imgur.com/Im3MePy.png" group-title="🧸 少儿动画 (442)",Aniplus Asia (720p) [Geo-blocked] [代理]
+#EXTINF:-1 tvg-id="AniplusAsia.sg@SD" tvg-logo="https://i.imgur.com/Im3MePy.png" group-title="🧸 少儿动画 (477)",Aniplus Asia (720p) [Geo-blocked]
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="🧸 少儿动画 (442)",ANTENNA Anime [代理]
+#EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="🧸 少儿动画 (477)",ANTENNA Anime
 https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="🧸 少儿动画 (442)",ANTENNA Cartoons [代理]
+#EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="🧸 少儿动画 (477)",ANTENNA Cartoons
 https://live.antenna-tv.com/multfilmy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="🧸 少儿动画 (442)",ANTENNA Kids [代理]
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="🧸 少儿动画 (477)",ANTENNA Kids
 https://live.antenna-tv.com/detskoe/index.m3u8
-#EXTINF:-1 tvg-id="ArutzHaKochavim.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="🧸 少儿动画 (442)",Arutz HaKochavim [代理]
+#EXTINF:-1 tvg-id="ArutzHaKochavim.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="🧸 少儿动画 (477)",Arutz HaKochavim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" group-title="🧸 少儿动画 (442)",Atfal & Mawaheb TV
+#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" group-title="🧸 少儿动画 (477)",Atfal & Mawaheb TV
 https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" group-title="🧸 少儿动画 (442)",Atfal & Mawaheb TV
+#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" group-title="🧸 少儿动画 (477)",Atfal & Mawaheb TV
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" group-title="🧸 少儿动画 (442)",BabyFirst
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst" group-title="🧸 少儿动画 (477)",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-name="Baby Shark TV" group-title="🧸 少儿动画 (442)",Baby Shark TV
+#EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-name="Baby Shark TV" group-title="🧸 少儿动画 (477)",Baby Shark TV
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-logo="https://i.imgur.com/lW3WIBD.png" group-title="🧸 少儿动画 (442)",Baby Time (576p) [代理]
+#EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-logo="https://i.imgur.com/lW3WIBD.png" group-title="🧸 少儿动画 (477)",Baby Time (576p)
 http://178.134.1.158:8081/babytime/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV Latin America" group-title="🧸 少儿动画 (442)",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV Latin America" group-title="🧸 少儿动画 (477)",BabyTV
 https://cdnbarinas.tvzamora.com/babytv/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-name="BabyTV MENA" group-title="🧸 少儿动画 (442)",BabyTV MENA
+#EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-name="BabyTV MENA" group-title="🧸 少儿动画 (477)",BabyTV MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-#EXTINF:-1 tvg-id="Balapan.kz@SD" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" group-title="🧸 少儿动画 (442)",Balapan (576p) [需地区代理]
+#EXTINF:-1 tvg-id="Balapan.kz@SD" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" group-title="🧸 少儿动画 (477)",Balapan (576p)
 https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" group-title="🧸 少儿动画 (442)",Balapan International (1080p) [代理]
+#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" group-title="🧸 少儿动画 (477)",Balapan International (1080p)
 https://live-3.otcnet.ru/Balapan/index.m3u8
-#EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://i.imgur.com/lpS2PpS.png" group-title="🧸 少儿动画 (442)",Bang Bang (576p) [代理]
+#EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://i.imgur.com/lpS2PpS.png" group-title="🧸 少儿动画 (477)",Bang Bang (576p)
 http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
-#EXTINF:-1 tvg-id="190" tvg-name="Beep Beep" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_165_1722074360.png" group-title="🧸 少儿动画 (442)",Beep Beep
+#EXTINF:-1 tvg-id="190" tvg-name="Beep Beep" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_165_1722074360.png" group-title="🧸 少儿动画 (477)",Beep Beep
 https://mumbai-edge.smartplaytv.in/BeepBeep/index.m3u8
-#EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-logo="https://i.imgur.com/bWxjtuJ.png" group-title="🧸 少儿动画 (442)",Benin TV Junior (720p) [代理]
+#EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-logo="https://i.imgur.com/bWxjtuJ.png" group-title="🧸 少儿动画 (477)",Benin TV Junior (720p)
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
-#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (442)",BesTV4K动画
+#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (477)",BesTV4K动画
 http://rongrong.synology.me:14022/rtp/233.18.204.171:5140
-#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (442)",BesTV4K动画
+#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (477)",BesTV4K动画
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.171:5140
-#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (442)",BesTV4K动画
+#EXTINF:-1 tvg-name="BesTV4K动画" group-title="🧸 少儿动画 (477)",BesTV4K动画
 http://yyf1991.top:9999/rtp/233.18.204.171:5140
-#EXTINF:-1 tvg-id="Boing.it@HD" tvg-name="Boing" group-title="🧸 少儿动画 (442)",Boing (Italy)
+#EXTINF:-1 tvg-id="Boing.it@HD" tvg-name="Boing" group-title="🧸 少儿动画 (477)",Boing (Italy)
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="Boomerang.uk@SD" tvg-name="Boomerang (United Kingdom)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="🧸 少儿动画 (442)",Boomerang (United Kingdom)
+#EXTINF:-1 tvg-id="Boomerang.uk@SD" tvg-name="Boomerang (United Kingdom)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="🧸 少儿动画 (477)",Boomerang (United Kingdom)
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
-#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" group-title="🧸 少儿动画 (442)",Botflix Kids
+#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" group-title="🧸 少儿动画 (477)",Botflix Kids
 https://hls.botflix.tv/kids/index.m3u8
-#EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🧸 少儿动画 (442)",Botflix TV
+#EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="🧸 少儿动画 (477)",Botflix TV
 https://hls.botflix.tv/tv/index.m3u8
-#EXTINF:-1 tvg-id="BratTV.us@SD" tvg-name="Brat TV" group-title="🧸 少儿动画 (442)",Brat TV
+#EXTINF:-1 tvg-id="BratTV.us@SD" tvg-name="Brat TV" group-title="🧸 少儿动画 (477)",Brat TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
-#EXTINF:-1 tvg-id="BratTV.us@SD" tvg-name="Brat TV" group-title="🧸 少儿动画 (442)",Brat TV
+#EXTINF:-1 tvg-id="BratTV.us@SD" tvg-name="Brat TV" group-title="🧸 少儿动画 (477)",Brat TV
 https://brat-samsung-us.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-name="BRTV Kaku Childrens Channel" group-title="🧸 少儿动画 (442)",BRTV Kaku Childrens Channel
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-name="BRTV Kaku Childrens Channel" group-title="🧸 少儿动画 (477)",BRTV Kaku Childrens Channel
 http://221.120.140.115:8000/play/a01f
-#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (442)",BRTV卡酷少儿
+#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (477)",BRTV卡酷少儿
 http://171.83.46.66:4022/rtp/239.69.1.193:10800
-#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (442)",BRTV卡酷少儿
+#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (477)",BRTV卡酷少儿
 http://59.173.123.164:8001/rtp/239.69.1.193:10800
-#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (442)",BRTV卡酷少儿
+#EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="🧸 少儿动画 (477)",BRTV卡酷少儿
 http://58.48.104.57:4022/rtp/239.69.1.193:10800
-#EXTINF:-1 tvg-id="BTV卡酷" tvg-name="BTV卡酷" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/BTV卡酷.png" group-title="🧸 少儿动画 (442)",BTV卡酷
+#EXTINF:-1 tvg-id="BTV卡酷" tvg-name="BTV卡酷" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/BTV卡酷.png" group-title="🧸 少儿动画 (477)",BTV卡酷
 http://113.25.252.226:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="BTV卡酷少儿" group-title="🧸 少儿动画 (442)",BTV卡酷少儿
+#EXTINF:-1 tvg-name="BTV卡酷少儿" group-title="🧸 少儿动画 (477)",BTV卡酷少儿
 http://1.203.174.137:8180/rtp/225.1.0.151:1025
-#EXTINF:-1 tvg-id="CampSpoopy.us@SD" tvg-name="Camp Spoopy" tvg-logo="https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg" group-title="🧸 少儿动画 (442)",Camp Spoopy
+#EXTINF:-1 tvg-id="CampSpoopy.us@SD" tvg-name="Camp Spoopy" tvg-logo="https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg" group-title="🧸 少儿动画 (477)",Camp Spoopy
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
-#EXTINF:-1 tvg-name="Camp Spoopy「少儿」" group-title="🧸 少儿动画 (442)",Camp Spoopy「少儿」
+#EXTINF:-1 tvg-name="Camp Spoopy「少儿」" group-title="🧸 少儿动画 (477)",Camp Spoopy「少儿」
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=269&livestream=1&live=1&app_bundle=com.plexapp.desktop&did=df8e1a36-847d-5096-86a7-3803ed330ede&app_domain=app.plex.tv&app_name=plex&h=691&w=1224&content_title=MorUy57ijWhGe4ixZb_T&content_series=5f77a99416621400402b3dc1&custom4=plex&gdpr=1&device_make=Windows&device_model=Firefox&coppa=1&us_privacy=1---&checkedby:iptvcat.com
-#EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="🧸 少儿动画 (442)",Carousel +4 (720p) [代理]
+#EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="🧸 少儿动画 (477)",Carousel +4 (720p)
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:-1 tvg-id="CarouselInternational.ru@SD" tvg-logo="https://i.imgur.com/DnlngRZ.png" group-title="🧸 少儿动画 (442)",Carousel International (576p) [需地区代理]
+#EXTINF:-1 tvg-id="CarouselInternational.ru@SD" tvg-logo="https://i.imgur.com/DnlngRZ.png" group-title="🧸 少儿动画 (477)",Carousel International (576p)
 https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="🧸 少儿动画 (442)",Cartoon Cartoons
+#EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="🧸 少儿动画 (477)",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="CartoonCartoons.us" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="🧸 少儿动画 (442)",Cartoon Cartoons
+#EXTINF:-1 tvg-id="CartoonCartoons.us" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="🧸 少儿动画 (477)",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="CartoonClassics.ru@SD" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="🧸 少儿动画 (442)",Cartoon Classics (Russia) [代理]
+#EXTINF:-1 tvg-id="CartoonClassics.ru@SD" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="🧸 少儿动画 (477)",Cartoon Classics (Russia)
 http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (442)",Cartoonito Latin America
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (477)",Cartoonito Latin America
 http://200.50.155.180:8010/play/cartoonito/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@SD" tvg-name="Cartoonito Latin America" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoonito Latin America
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@SD" tvg-name="Cartoonito Latin America" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoonito Latin America
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (442)",Cartoonito Latin America Brazil (720p) [需地区代理]
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (477)",Cartoonito Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (442)",Cartoonito Latin America Mexico (720p) [代理]
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (477)",Cartoonito Latin America Mexico (720p)
 https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (442)",Cartoonito MENA
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="🧸 少儿动画 (477)",Cartoonito MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network (Pakistan) [代理]
+#EXTINF:-1 tvg-id="CartoonNetwork.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network (Pakistan)
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network Asia HD (720p) [需地区代理]
+#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network Asia HD (720p)
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network CEE Czech Republic [代理]
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network CEE Czech Republic
 http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network CEE Ukraine (576p) [代理]
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network Latin America
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network Latin America
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network Latin America [需地区代理]
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network Latin America
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network Latin America Brazil (720p) [需地区代理]
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network Latin America South Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network Latin America South Pacific
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network Latin America South Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network Latin America South Pacific
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network Latin America South Pacific" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cartoon-network-latin-america-south-pacific-3440860bc2a91fb4b4c7.png" group-title="🧸 少儿动画 (442)",Cartoon Network Latin America South Pacific
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network Latin America South Pacific" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cartoon-network-latin-america-south-pacific-3440860bc2a91fb4b4c7.png" group-title="🧸 少儿动画 (477)",Cartoon Network Latin America South Pacific
 http://45.167.1.138:8000/play/a00w
-#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (442)",Cartoon Network MENA
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="🧸 少儿动画 (477)",Cartoon Network MENA
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="ChinolaTV.do@SD" tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="🧸 少儿动画 (442)",Chinola TV (1080p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="ChinolaTV.do@SD" tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="🧸 少儿动画 (477)",Chinola TV (1080p) [Not 24/7]
 https://streamtv.wnetwork.app/chinolatv.m3u8
-#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel (CYC)" group-title="🧸 少儿动画 (442)",Christian Youth Channel (CYC)
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel (CYC)" group-title="🧸 少儿动画 (477)",Christian Youth Channel (CYC)
 http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
-#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel CYC" group-title="🧸 少儿动画 (442)",Christian Youth Channel CYC
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel CYC" group-title="🧸 少儿动画 (477)",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel CYC" group-title="🧸 少儿动画 (442)",Christian Youth Channel CYC
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel CYC" group-title="🧸 少儿动画 (477)",Christian Youth Channel CYC
 https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
-#EXTINF:-1 tvg-id="ClanInternacional.es@SD" tvg-name="Clan Internacional Americas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/960px-Clan_2026.svg.png" group-title="🧸 少儿动画 (442)",Clan Internacional
+#EXTINF:-1 tvg-id="ClanInternacional.es@SD" tvg-name="Clan Internacional Americas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/960px-Clan_2026.svg.png" group-title="🧸 少儿动画 (477)",Clan Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
-#EXTINF:-1 tvg-id="456522" tvg-name="CN卡通频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CN%E5%8D%A1%E9%80%9A%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (442)",CN卡通頻道
+#EXTINF:-1 tvg-id="456522" tvg-name="CN卡通频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CN%E5%8D%A1%E9%80%9A%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (477)",CN卡通頻道
 http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=md272f875bb6916787346&ct=17874&tsum=0c38bae20c6db7e76ad1418654c8ccd4
-#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (442)",CQTV少儿
+#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (477)",CQTV少儿
 http://27.10.88.111:4022/udp/225.0.4.71:7980
-#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (442)",CQTV少儿
+#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (477)",CQTV少儿
 http://113.205.165.104:8005/udp/225.0.4.71:7980
-#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (442)",CQTV少儿
+#EXTINF:-1 tvg-name="CQTV少儿" group-title="🧸 少儿动画 (477)",CQTV少儿
 http://27.10.115.17:4022/udp/225.0.4.71:7980
-#EXTINF:-1 tvg-id="Crunchyroll.us@SD" tvg-name="Crunchyroll" group-title="🧸 少儿动画 (442)",Crunchyroll
+#EXTINF:-1 tvg-id="Crunchyroll.us@SD" tvg-name="Crunchyroll" group-title="🧸 少儿动画 (477)",Crunchyroll
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
-#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="🧸 少儿动画 (442)",Cufo (576p) [代理]
+#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="🧸 少儿动画 (477)",Cufo (576p)
 http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
-#EXTINF:-1 tvg-id="Cula4.ie@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png" group-title="🧸 少儿动画 (442)",Cula4 (576p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="Cula4.ie@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png" group-title="🧸 少儿动画 (477)",Cula4 (576p) [Not 24/7]
 http://41.180.140.146:4200/bysid/2106
-#EXTINF:-1 tvg-id="DeParintiro.ro@SD" tvg-logo="https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png" group-title="🧸 少儿动画 (442)",DeParinti.ro (576p) [代理]
+#EXTINF:-1 tvg-id="DeParintiro.ro@SD" tvg-logo="https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png" group-title="🧸 少儿动画 (477)",DeParinti.ro (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🧸 少儿动画 (442)",Discovery Kids Latin America Brazil (720p) [需地区代理]
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🧸 少儿动画 (477)",Discovery Kids Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🧸 少儿动画 (442)",Discovery Kids Latin America Chile (1080p) [代理]
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🧸 少儿动画 (477)",Discovery Kids Latin America Chile (1080p)
 http://38.224.231.176:8000/play/a01j/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-name="Disney Channel (Bulgaria)" group-title="🧸 少儿动画 (442)",Disney Channel (Bulgaria)
+#EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-name="Disney Channel (Bulgaria)" group-title="🧸 少儿动画 (477)",Disney Channel (Bulgaria)
 http://87.120.179.187:8000/play/a010
-#EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel (Czech Republic) [代理]
+#EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel (Czech Republic)
 http://88.212.15.50/live/test_disney/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.hu@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="🧸 少儿动画 (442)",Disney Channel (Hungary) [代理]
+#EXTINF:-1 tvg-id="DisneyChannel.hu@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="🧸 少儿动画 (477)",Disney Channel (Hungary)
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel (Poland)
+#EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel (Poland)
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel EMEA (576p) [代理]
+#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_disney_channel_latin_america.svg" group-title="🧸 少儿动画 (442)",Disney Channel Latin America
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_disney_channel_latin_america.svg" group-title="🧸 少儿动画 (477)",Disney Channel Latin America
 http://15.204.246.24:8080/DisneyHD/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel Latin America
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel Latin America
 http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel Latin America
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel Latin America
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel Latin America Mexico (720p) [代理]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel Latin America Mexico (720p)
 http://45.166.93.156:9999/play/a0f3/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (442)",Disney Channel Latin America South [需地区代理]
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="🧸 少儿动画 (477)",Disney Channel Latin America South
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (442)",Disney Jr. Latin America
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (477)",Disney Jr. Latin America
 https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="Disney Jr. Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (442)",Disney Jr. Latin America
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="Disney Jr. Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (477)",Disney Jr. Latin America
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@SouthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (442)",Disney Jr. Latin America South HD (1080p) [需地区代理]
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@SouthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (477)",Disney Jr. Latin America South HD (1080p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (442)",Disney Junior (Czech Republic) [代理]
+#EXTINF:-1 tvg-id="DisneyJunior.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="🧸 少儿动画 (477)",Disney Junior (Czech Republic)
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="🧸 少儿动画 (442)",DreamWorks Channel Latin America (1080p) [需地区代理]
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="🧸 少儿动画 (477)",DreamWorks Channel Latin America (1080p)
 https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8
-#EXTINF:-1 tvg-id="DreikoTV.pa@SD" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="🧸 少儿动画 (442)",Dreiko TV (720p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="DreikoTV.pa@SD" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="🧸 少儿动画 (477)",Dreiko TV (720p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
-#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" group-title="🧸 少儿动画 (442)",DR Ramasjang (720p) [Geo-blocked] [需地区代理]
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" group-title="🧸 少儿动画 (477)",DR Ramasjang (720p) [Geo-blocked]
 https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8
-#EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="🧸 少儿动画 (442)",EnerGeek (1080p) [Geo-blocked] [代理]
+#EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="🧸 少儿动画 (477)",EnerGeek (1080p) [Geo-blocked]
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
-#EXTINF:-1 tvg-id="EnerGeekFAN.cl@SD" tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" group-title="🧸 少儿动画 (442)",EnerGeek FAN (720p) [Geo-blocked] [代理]
+#EXTINF:-1 tvg-id="EnerGeekFAN.cl@SD" tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" group-title="🧸 少儿动画 (477)",EnerGeek FAN (720p) [Geo-blocked]
 https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
-#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-logo="https://i.imgur.com/fUjGHDa.png" group-title="🧸 少儿动画 (442)",ETV 2 (720p) [代理]
+#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-logo="https://i.imgur.com/fUjGHDa.png" group-title="🧸 少儿动画 (477)",ETV 2 (720p)
 https://sb.err.ee/live/etv2.m3u8
-#EXTINF:-1 tvg-id="Eureka.co@SD" tvg-logo="https://i.imgur.com/WgnZPol.png" group-title="🧸 少儿动画 (442)",Eureka (1080p) [Geo-blocked] [需地区代理]
+#EXTINF:-1 tvg-id="Eureka.co@SD" tvg-logo="https://i.imgur.com/WgnZPol.png" group-title="🧸 少儿动画 (477)",Eureka (1080p) [Geo-blocked]
 https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
-#EXTINF:-1 tvg-id="ExtremaKidsTV.cr@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="🧸 少儿动画 (442)",Extrema Kids TV (1080p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="ExtremaKidsTV.cr@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="🧸 少儿动画 (477)",Extrema Kids TV (1080p) [Not 24/7]
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-#EXTINF:-1 tvg-id="FilmRiseAnime.us@SD" tvg-name="FilmRise Anime" group-title="🧸 少儿动画 (442)",FilmRise Anime
+#EXTINF:-1 tvg-id="FilmRiseAnime.us@SD" tvg-name="FilmRise Anime" group-title="🧸 少儿动画 (477)",FilmRise Anime
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="Geekdot.br@SD" tvg-logo="https://i.imgur.com/jML1u4O.png" group-title="🧸 少儿动画 (442)",Geekdot (720p) [代理]
+#EXTINF:-1 tvg-id="Geekdot.br@SD" tvg-logo="https://i.imgur.com/jML1u4O.png" group-title="🧸 少儿动画 (477)",Geekdot (720p)
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="🧸 少儿动画 (442)",GikTVMX (720p) [代理]
+#EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="🧸 少儿动画 (477)",GikTVMX (720p)
 https://pistream.ddns.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_152_1722073886.png" group-title="🧸 少儿动画 (442)",HappyKids
+#EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_152_1722073886.png" group-title="🧸 少儿动画 (477)",HappyKids
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_152_1722073886.png" group-title="🧸 少儿动画 (442)",HappyKids
+#EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_152_1722073886.png" group-title="🧸 少儿动画 (477)",HappyKids
 https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
-#EXTINF:-1 tvg-id="HodHodFarsiTV.ir@SD" tvg-logo="https://i.imgur.com/l8XMKTT.png" group-title="🧸 少儿动画 (442)",HodHod Farsi TV (1080p) [需地区代理]
+#EXTINF:-1 tvg-id="HodHodFarsiTV.ir@SD" tvg-logo="https://i.imgur.com/l8XMKTT.png" group-title="🧸 少儿动画 (477)",HodHod Farsi TV (1080p)
 https://northtelecom.b-cdn.net/hodhodtv.m3u8
-#EXTINF:-1 tvg-name="iHOT爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",iHOT爱动漫
+#EXTINF:-1 tvg-name="iHOT爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",iHOT爱动漫
 http://171.213.211.39:8188/udp/239.94.1.141:5140
-#EXTINF:-1 tvg-name="iHOT 爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",iHOT 爱动漫
+#EXTINF:-1 tvg-name="iHOT 爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",iHOT 爱动漫
 http://xmzj.f3322.net:8188/udp/239.94.1.141:5140
-#EXTINF:-1 tvg-name="iHOT爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",iHOT爱动漫
+#EXTINF:-1 tvg-name="iHOT爱动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",iHOT爱动漫
 http://171.213.147.128:4022/udp/239.94.1.141:5140
-#EXTINF:-1 tvg-name="IPTV少儿" group-title="🧸 少儿动画 (442)",IPTV少儿
+#EXTINF:-1 tvg-name="IPTV少儿" group-title="🧸 少儿动画 (477)",IPTV少儿
 http://www.wpfhome.cn:5555/rtp/235.254.199.15:7980
-#EXTINF:-1 tvg-name="IPTV少儿动画" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IPTV%E5%B0%91%E5%84%BF%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (442)",IPTV少儿动画
+#EXTINF:-1 tvg-name="IPTV少儿动画" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IPTV%E5%B0%91%E5%84%BF%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (477)",IPTV少儿动画
 http://111.113.88.183:2000/rtp/239.121.4.87:8496
-#EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" group-title="🧸 少儿动画 (442)",IRIB Omid (1082p) [代理]
+#EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" group-title="🧸 少儿动画 (477)",IRIB Omid (1082p)
 http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
-#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-name="Iunior TV" group-title="🧸 少儿动画 (442)",Iunior TV
+#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-name="Iunior TV" group-title="🧸 少儿动画 (477)",Iunior TV
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🧸 少儿动画 (442)",JimJam [代理]
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🧸 少儿动画 (477)",JimJam
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
-#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🧸 少儿动画 (442)",JimJam Europe (720p) [代理]
+#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🧸 少儿动画 (477)",JimJam Europe (720p)
 http://212.5.144.156:8080/jimjam/index.m3u8
-#EXTINF:-1 tvg-id="Junior.il@SD" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="🧸 少儿动画 (442)",Junior (720p) [代理]
+#EXTINF:-1 tvg-id="Junior.il@SD" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="🧸 少儿动画 (477)",Junior (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",KAKU少儿
+#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",KAKU少儿
 http://171.213.211.39:8188/udp/239.94.1.29:5140
-#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",KAKU少儿
+#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",KAKU少儿
 http://171.213.136.47:4022/udp/239.94.1.29:5140
-#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",KAKU少儿
+#EXTINF:-1 tvg-name="KAKU少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",KAKU少儿
 http://180.165.56.206:4022/rtp/233.18.204.109:5140
-#EXTINF:-1 tvg-id="KidZoneMax.ee@SD" tvg-logo="https://i.imgur.com/qJSvxE2.png" group-title="🧸 少儿动画 (442)",KidZone Max SD (1080p) [Geo-blocked] [需地区代理]
+#EXTINF:-1 tvg-id="KidZoneMax.ee@SD" tvg-logo="https://i.imgur.com/qJSvxE2.png" group-title="🧸 少儿动画 (477)",KidZone Max SD (1080p) [Geo-blocked]
 https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd
-#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-name="KiKA" group-title="🧸 少儿动画 (442)",KiKA
+#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-name="KiKA" group-title="🧸 少儿动画 (477)",KiKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" group-title="🧸 少儿动画 (442)",Kolyokklub [代理]
+#EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" group-title="🧸 少儿动画 (477)",Kolyokklub
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
-#EXTINF:-1 tvg-id="Lale.ua@SD" tvg-logo="https://i.imgur.com/CNhqVHd.png" group-title="🧸 少儿动画 (442)",Lale [代理]
+#EXTINF:-1 tvg-id="Lale.ua@SD" tvg-logo="https://i.imgur.com/CNhqVHd.png" group-title="🧸 少儿动画 (477)",Lale
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
-#EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" group-title="🧸 少儿动画 (442)",LAMIL35 TV (720p) [代理]
+#EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" group-title="🧸 少儿动画 (477)",LAMIL35 TV (720p)
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
-#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="The LEGO Channel" group-title="🧸 少儿动画 (442)",Lego Channel
+#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="The LEGO Channel" group-title="🧸 少儿动画 (477)",Lego Channel
 https://dh18i7whff86v.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="Lego Channel" group-title="🧸 少儿动画 (442)",Lego Channel
+#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="Lego Channel" group-title="🧸 少儿动画 (477)",Lego Channel
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="Logi.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png" group-title="🧸 少儿动画 (442)",Logi [代理]
+#EXTINF:-1 tvg-id="Logi.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png" group-title="🧸 少儿动画 (477)",Logi
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.looloo-kids-tv" tvg-name="LooLoo Kids TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" group-title="🧸 少儿动画 (442)",LooLoo Kids TV
+#EXTINF:-1 tvg-id="custom.looloo-kids-tv" tvg-name="LooLoo Kids TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" group-title="🧸 少儿动画 (477)",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
-#EXTINF:-1 tvg-id="MiMiTV.uz@SD" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="🧸 少儿动画 (442)",MiMi TV (720p) [需地区代理]
+#EXTINF:-1 tvg-id="MiMiTV.uz@SD" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="🧸 少儿动画 (477)",MiMi TV (720p)
 https://fl.biztv.media/MiMiTV_720/playlist.m3u8
-#EXTINF:-1 tvg-id="MiniDisco.ru@SD" tvg-logo="https://bridgemusic.ru/s/img/channels/mini-disco-logo.png" group-title="🧸 少儿动画 (442)",Mini Disco (720p) [Geo-blocked] [需地区代理]
+#EXTINF:-1 tvg-id="MiniDisco.ru@SD" tvg-logo="https://bridgemusic.ru/s/img/channels/mini-disco-logo.png" group-title="🧸 少儿动画 (477)",Mini Disco (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
-#EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="🧸 少儿动画 (442)",Minika Cocuk (720p) [代理]
+#EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="🧸 少儿动画 (477)",Minika Cocuk (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="🧸 少儿动画 (442)",Minika Go (720p) [代理]
+#EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="🧸 少儿动画 (477)",Minika Go (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-logo="https://i.imgur.com/WWOlm1x.png" group-title="🧸 少儿动画 (442)",Minimax (Hungary) [代理]
+#EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-logo="https://i.imgur.com/WWOlm1x.png" group-title="🧸 少儿动画 (477)",Minimax (Hungary)
 http://88.212.7.14/live/minimax_hun/index.m3u8
-#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="🧸 少儿动画 (442)",Minimax (Pakistan) (360p) [代理]
+#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="🧸 少儿动画 (477)",Minimax (Pakistan) (360p)
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
-#EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-logo="https://i.imgur.com/WWOlm1x.png" group-title="🧸 少儿动画 (442)",Minimax CEE (576p) [代理]
+#EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-logo="https://i.imgur.com/WWOlm1x.png" group-title="🧸 少儿动画 (477)",Minimax CEE (576p)
 http://88.212.15.50/live/test_minimax/playlist.m3u8
-#EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-logo="https://i.imgur.com/ccwijY0.png" group-title="🧸 少儿动画 (442)",Multilandia (576p) [需地区代理]
+#EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-logo="https://i.imgur.com/ccwijY0.png" group-title="🧸 少儿动画 (477)",Multilandia (576p)
 https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Mult.ru@International" tvg-logo="https://i.imgur.com/xi351Fx.png" group-title="🧸 少儿动画 (442)",Mult International (576p) [需地区代理]
+#EXTINF:-1 tvg-id="Mult.ru@International" tvg-logo="https://i.imgur.com/xi351Fx.png" group-title="🧸 少儿动画 (477)",Mult International (576p)
 https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="MyKidz.id@SD" tvg-logo="https://i.imgur.com/qzZFU6d.png" group-title="🧸 少儿动画 (442)",My Kidz (720p) [需地区代理]
+#EXTINF:-1 tvg-id="MyKidz.id@SD" tvg-logo="https://i.imgur.com/qzZFU6d.png" group-title="🧸 少儿动画 (477)",My Kidz (720p)
 https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
-#EXTINF:-1 tvg-id="Naruto.us@US" tvg-name="Naruto" group-title="🧸 少儿动画 (442)",Naruto
+#EXTINF:-1 tvg-id="Naruto.us@US" tvg-name="Naruto" group-title="🧸 少儿动画 (477)",Naruto
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="naruto.germany" tvg-name="Naruto Germany" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/naruto_germany.png" group-title="🧸 少儿动画 (442)",Naruto Germany
+#EXTINF:-1 tvg-id="naruto.germany" tvg-name="Naruto Germany" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/naruto_germany.png" group-title="🧸 少儿动画 (477)",Naruto Germany
 https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.cz@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🧸 少儿动画 (442)",Nickelodeon (Czech Republic) [代理]
+#EXTINF:-1 tvg-id="Nickelodeon.cz@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🧸 少儿动画 (477)",Nickelodeon (Czech Republic)
 http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.hu@SD" tvg-logo="https://i.imgur.com/fXs8f6a.png" group-title="🧸 少儿动画 (442)",Nickelodeon (Hungary) [代理]
+#EXTINF:-1 tvg-id="Nickelodeon.hu@SD" tvg-logo="https://i.imgur.com/fXs8f6a.png" group-title="🧸 少儿动画 (477)",Nickelodeon (Hungary)
 http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🧸 少儿动画 (442)",Nickelodeon (Netherlands) HD (1080i) [需地区代理]
+#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🧸 少儿动画 (477)",Nickelodeon (Netherlands) HD (1080i)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-#EXTINF:-1 tvg-id="Nickelodeon.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318" group-title="🧸 少儿动画 (442)",Nickelodeon (Romania) (576i) [代理]
+#EXTINF:-1 tvg-id="Nickelodeon.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318" group-title="🧸 少儿动画 (477)",Nickelodeon (Romania) (576i)
 http://91.235.165.117:8001/play/a05z/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us@East" tvg-name="Nickelodeon (United States)" group-title="🧸 少儿动画 (442)",Nickelodeon (United States)
+#EXTINF:-1 tvg-id="Nickelodeon.us@East" tvg-name="Nickelodeon (United States)" group-title="🧸 少儿动画 (477)",Nickelodeon (United States)
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-name="Nickelodeon Arabia" group-title="🧸 少儿动画 (442)",Nickelodeon Arabia
+#EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-name="Nickelodeon Arabia" group-title="🧸 少儿动画 (477)",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
-#EXTINF:-1 tvg-id="NickelodeonAsia.sg@HD" tvg-name="Nickelodeon Asia" group-title="🧸 少儿动画 (442)",Nickelodeon Asia
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg@HD" tvg-name="Nickelodeon Asia" group-title="🧸 少儿动画 (477)",Nickelodeon Asia
 http://62.210.114.45:4321/stream/nickth/master.m3u8
-#EXTINF:-1 tvg-id="NickelodeonGlobal.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="🧸 少儿动画 (442)",Nickelodeon Global (576p) [代理]
+#EXTINF:-1 tvg-id="NickelodeonGlobal.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="🧸 少儿动画 (477)",Nickelodeon Global (576p)
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
-#EXTINF:-1 tvg-id="NickJr.cz@SD" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="🧸 少儿动画 (442)",Nick Jr. (Czech Republic) [代理]
+#EXTINF:-1 tvg-id="NickJr.cz@SD" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="🧸 少儿动画 (477)",Nick Jr. (Czech Republic)
 http://88.212.15.50/live/test_nick_jr/playlist.m3u8
-#EXTINF:-1 tvg-id="NickJr.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (442)",Nick Jr. (Hungary) [代理]
+#EXTINF:-1 tvg-id="NickJr.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (477)",Nick Jr. (Hungary)
 http://88.212.7.14/live/nick_junior_hun/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (442)",Nick Jr. (Romania) (576i) [代理]
+#EXTINF:-1 tvg-id="NickJr.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (477)",Nick Jr. (Romania) (576i)
 http://91.235.165.117:8001/play/a038/index.m3u8
-#EXTINF:-1 tvg-id="NickJrArabia.ae@SD" tvg-name="Nick Jr. Arabia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (442)",Nick Jr. Arabia
+#EXTINF:-1 tvg-id="NickJrArabia.ae@SD" tvg-name="Nick Jr. Arabia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="🧸 少儿动画 (477)",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
-#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="🧸 少儿动画 (442)",Nick Jr. Latin America (1080p) [代理]
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="🧸 少儿动画 (477)",Nick Jr. Latin America (1080p)
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="NickSchweiz.ch@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NickSchweiz.png/960px-NickSchweiz.png" group-title="🧸 少儿动画 (442)",Nick Schweiz [需地区代理]
+#EXTINF:-1 tvg-id="NickSchweiz.ch@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NickSchweiz.png/960px-NickSchweiz.png" group-title="🧸 少儿动画 (477)",Nick Schweiz
 https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="🧸 少儿动画 (442)",Nicktoons (Czech Republic) [代理]
+#EXTINF:-1 tvg-id="Nicktoons.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="🧸 少儿动画 (477)",Nicktoons (Czech Republic)
 http://88.212.15.50/live/test_nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-name="Nicktoons (United States)" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" group-title="🧸 少儿动画 (442)",Nicktoons (United States)
+#EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-name="Nicktoons (United States)" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" group-title="🧸 少儿动画 (477)",Nicktoons (United States)
 http://41.205.93.154/NICKTOONS/index.m3u8
-#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" tvg-name="Nicktoons Arabia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="🧸 少儿动画 (442)",Nicktoons Arabia
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" tvg-name="Nicktoons Arabia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="🧸 少儿动画 (477)",Nicktoons Arabia
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (442)",Ninja Kidz TV
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (477)",Ninja Kidz TV
 https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (442)",Ninja Kidz TV
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (477)",Ninja Kidz TV
 https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (442)",Ninja Kidz TV
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ninja-kidz-tv-de42a39fa0.png" group-title="🧸 少儿动画 (477)",Ninja Kidz TV
 https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" group-title="🧸 少儿动画 (442)",OSN Family
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" group-title="🧸 少儿动画 (477)",OSN Family
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-#EXTINF:-1 tvg-id="Pele.il@SD" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="🧸 少儿动画 (442)",Pele [代理]
+#EXTINF:-1 tvg-id="Pele.il@SD" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="🧸 少儿动画 (477)",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="PersianaJunior.fr@SD" tvg-logo="https://i.imgur.com/zeKHZYG.png" group-title="🧸 少儿动画 (442)",Persiana Junior [代理]
+#EXTINF:-1 tvg-id="PersianaJunior.fr@SD" tvg-logo="https://i.imgur.com/zeKHZYG.png" group-title="🧸 少儿动画 (477)",Persiana Junior
 https://junhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PLUSPLUS.ua@SD" tvg-logo="https://i.imgur.com/9bPhStm.png" group-title="🧸 少儿动画 (442)",PLUSPLUS [代理]
+#EXTINF:-1 tvg-id="PLUSPLUS.ua@SD" tvg-logo="https://i.imgur.com/9bPhStm.png" group-title="🧸 少儿动画 (477)",PLUSPLUS
 http://194.213.121.1:4321/udp/228.0.3.61:1234
-#EXTINF:-1 tvg-id="pocketwatch.us@SD" tvg-name="pocket.watch" group-title="🧸 少儿动画 (442)",pocket.watch
+#EXTINF:-1 tvg-id="pocketwatch.us@SD" tvg-name="pocket.watch" group-title="🧸 少儿动画 (477)",pocket.watch
 https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
-#EXTINF:-1 tvg-id="PositivTV.us@SD" tvg-name="Positiv TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VIzSua00Fkp3YfEiAsIKjZ6qSysSCEp8Ng&s" group-title="🧸 少儿动画 (442)",Positiv TV
+#EXTINF:-1 tvg-id="PositivTV.us@SD" tvg-name="Positiv TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VIzSua00Fkp3YfEiAsIKjZ6qSysSCEp8Ng&s" group-title="🧸 少儿动画 (477)",Positiv TV
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
-#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo" group-title="🧸 少儿动画 (442)",Rai Yoyo
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo" group-title="🧸 少儿动画 (477)",Rai Yoyo
 http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
-#EXTINF:-1 tvg-id="RUTVKids.ru@SD" tvg-logo="https://rutvkids.ru/brand/logo-kids.png" group-title="🧸 少儿动画 (442)",RU.TV Kids (720p) [需地区代理]
+#EXTINF:-1 tvg-id="RUTVKids.ru@SD" tvg-logo="https://rutvkids.ru/brand/logo-kids.png" group-title="🧸 少儿动画 (477)",RU.TV Kids (720p)
 https://rutvkids.ru/live/efir/index.m3u8
-#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (442)",Ryan and Friends
+#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (477)",Ryan and Friends
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (442)",Ryan and Friends
+#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (477)",Ryan and Friends
 https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8
-#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (442)",Ryan and Friends
+#EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" group-title="🧸 少儿动画 (477)",Ryan and Friends
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00286-pocketwatch-ryanandfriends-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="SkwadPlay.us@SD" tvg-name="Skwad Play" group-title="🧸 少儿动画 (442)",Skwad Play
+#EXTINF:-1 tvg-id="SkwadPlay.us@SD" tvg-name="Skwad Play" group-title="🧸 少儿动画 (477)",Skwad Play
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smotrim-100-detskoe-f85665aeba.png" group-title="🧸 少儿动画 (442)",Smotrim 100% Detskoe
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smotrim-100-detskoe-f85665aeba.png" group-title="🧸 少儿动画 (477)",Smotrim 100% Detskoe
 https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smotrim-100-detskoe-f85665aeba.png" group-title="🧸 少儿动画 (442)",Smotrim 100% Detskoe
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smotrim-100-detskoe-f85665aeba.png" group-title="🧸 少儿动画 (477)",Smotrim 100% Detskoe
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="🧸 少儿动画 (442)",Smurf TV
+#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="🧸 少儿动画 (477)",Smurf TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
-#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="🧸 少儿动画 (442)",Smurf TV
+#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="🧸 少儿动画 (477)",Smurf TV
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
-#EXTINF:-1 tvg-id="SouthParkButtersCollection.se@NO" tvg-name="South Park: Butters Collection (Sweden) NO" tvg-logo="https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png" group-title="🧸 少儿动画 (442)",South Park: Butters Collection (Sweden) NO
+#EXTINF:-1 tvg-id="SouthParkButtersCollection.se@NO" tvg-name="South Park: Butters Collection (Sweden) NO" tvg-logo="https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png" group-title="🧸 少儿动画 (477)",South Park: Butters Collection (Sweden) NO
 https://jmp2.uk/plu-65d87fcb66eec8000887f4aa.m3u8
-#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" group-title="🧸 少儿动画 (442)",Spacetoon Arabic (576p) [代理]
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" group-title="🧸 少儿动画 (477)",Spacetoon Arabic (576p)
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="🧸 少儿动画 (442)",Spacetoon Turkey (720p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="🧸 少儿动画 (477)",Spacetoon Turkey (720p) [Not 24/7]
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-id="SpongeBobSquarePants.us@CA" tvg-name="SpongeBob SquarePants" tvg-logo="https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png" group-title="🧸 少儿动画 (442)",SpongeBob SquarePants
+#EXTINF:-1 tvg-id="SpongeBobSquarePants.us@CA" tvg-name="SpongeBob SquarePants" tvg-logo="https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png" group-title="🧸 少儿动画 (477)",SpongeBob SquarePants
 https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
-#EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" group-title="🧸 少儿动画 (442)",Super!
+#EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" group-title="🧸 少儿动画 (477)",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperGeroi.ru@SD" tvg-name="SuperGeroi" group-title="🧸 少儿动画 (442)",SuperGeroi
+#EXTINF:-1 tvg-id="SuperGeroi.ru@SD" tvg-name="SuperGeroi" group-title="🧸 少儿动画 (477)",SuperGeroi
 http://109.94.1.3:8080/132/index.m3u8
-#EXTINF:-1 tvg-id="SuperSimpleSongs.us@SD" tvg-name="Super Simple Songs" group-title="🧸 少儿动画 (442)",Super Simple Songs
+#EXTINF:-1 tvg-id="SuperSimpleSongs.us@SD" tvg-name="Super Simple Songs" group-title="🧸 少儿动画 (477)",Super Simple Songs
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-logo="https://i.imgur.com/hdsrxvX.png" group-title="🧸 少儿动画 (442)",Taha TV (576p) [代理]
+#EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-logo="https://i.imgur.com/hdsrxvX.png" group-title="🧸 少儿动画 (477)",Taha TV (576p)
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
-#EXTINF:-1 tvg-id="192" tvg-name="The LEGO" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_167_1722074469.png" group-title="🧸 少儿动画 (442)",The LEGO
+#EXTINF:-1 tvg-id="192" tvg-name="The LEGO" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_167_1722074469.png" group-title="🧸 少儿动画 (477)",The LEGO
 https://mumbai-edge.smartplaytv.in/TheLego/index.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.us@US" tvg-name="The Pet Collective" group-title="🧸 少儿动画 (442)",The Pet Collective
+#EXTINF:-1 tvg-id="ThePetCollective.us@US" tvg-name="The Pet Collective" group-title="🧸 少儿动画 (477)",The Pet Collective
 https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="🧸 少儿动画 (442)",Tiguerito TV (720p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="🧸 少儿动画 (477)",Tiguerito TV (720p) [Not 24/7]
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
-#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny Pop" group-title="🧸 少儿动画 (442)",Tiny Pop
+#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny Pop" group-title="🧸 少儿动画 (477)",Tiny Pop
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny POP" group-title="🧸 少儿动画 (442)",Tiny POP
+#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny POP" group-title="🧸 少儿动画 (477)",Tiny POP
 https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny Pop" group-title="🧸 少儿动画 (442)",Tiny Pop
+#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny Pop" group-title="🧸 少儿动画 (477)",Tiny Pop
 https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-rakutenuk/cb7d3e4f7b726f8c9999376cd9f547f3d1006681563ad7316cad5e9420c91853d7b9f7c0e74feb690dbd7ba33e40340d0136d41cc07c11dfa32bfb086a384837c293a20287dd4755a2a55e793acc190e39ee0f15ce24562999fb0c52d468e137555aa82e6b553982f25bad7752c5810a8a6f5fd2ef88376635455e9a5943e5b24aa0ade75a44df64a9ac14489c2f58e68314c8c915ee84dc469745d722f247999aa482db16888cab43f803f10b1a4c3078988d709dce62bfdee82f53d8227a431a04b5a696b3186ad6450e08fafbcef267f942cbc470d13064ec549e1fd136df3af071cd8e4fa4be84db475730a7c164753eb0e0d2ef915624b864a1ea83af72788ac913794af66ed730393d9cfcdf1b96b167fcc672d3e23c456f99c211cbc9e5d2b6e7df10e64fbac6f08b025242621d079462b59369cf21af1ec2aa42780e1d1ed8f03bc582ca613467598f835beb1f16ada9e8e9be5f61b80a715bec73e656047ec731780e81479b8f3736f54c7884312ec44a21967dffb722e1a2d5f13932b1aca1289b3ab8ed5288b668d16c384a3da1e63a60464373c4eb68190f75c24be3c6cbe6727b648695c8f09a125276381341338af2f74f889acf3b1829d4412a12187a7d8405dd7ccb05474e3adf44afc6667581151e29e3b1365e5f539bc9ba84f5bfa023b376c1cafb3637611909cb32013551d0b9834df8365f41795c940a634caf0e5f5198f3a381b0a14c9fc636c050631070fae007480d2035094ecdc23b840db1c745f4cd9d0f95a2d943118771fa07479b9d8a39febf8493185bc6fd064f3deab957c4773ef813d13d81d175e7bd5a0219303221a8e973da719cedb3e471e346c24e076dd57cbe8aeab0d3594fe290584155633146260526767dd2bdd4601344e9b231943b8c8f45bb4d50697b2db283044db9f87818a3216770a0d2bfe1dfda0f11d36be665c86706995a042af3c334e6d9c89997866b473fcca5ae5e84b59191c9a4a34c191d652392d550472d9d4c9e8d03f2921c6cffb689f0d46a9b709046d1f5b521e972b2cab71bba9593eaed39005b580d6ea39d8a15dfaf3542bf6bc9722e179299e1fa718967de6dc2887ed18b3e3dbe394f53f0f8eb03e92899c41b0fc9a4677fd25513e0c1de073de9058429035cd0ecb7363cece22ec76cbc94d5386daf1e19c5667f408d32c3a69e484ec09d322170cc2a49a55a87dbeb447a27ada651032108383f58e06c4f09e1075b9d4ba1c5e5b66301af20ab2c1e96708ee074838329c7d1f5d2fefc1d448ed63f37d02ec6289801e7f8a6da1a8672508b63b23b6583fef9dfe9cdee96eefc3f7817bf65b828df54bbef80b057272b58fb2d1a6b0add3ee22a0072b5e574eb866e45a7d9dc35e2277164093511ea3898b730696002a8c75cbcfe4369486b11c9e227963295642aa57e569f3b4e3b2e267b6083b1ec3ad920db5690c57821e2a4968307c68d1effae81cf9f6803e373076f69b894aea0f16032ddb5abb0044da0ca449431543e0aa0fb836618e3e42301d987ac559a9d528e39172b4ef3a98f13ee5ea313cb7e7efb1af0de6c4cecac3d151aa41eb7ec526087079970759616fd0d7eda126a534a39b87ac769146c5b8917e7f7ae5228019600d40f1246dadde98a983d5e1c01531119617d12db4832a26b4321f55761f99099c29f859e1d1131e35db3db838b4a498386a499875db2d787fce6b7011d1aad370a1ff20e409172cb1815d2b252bd78869297865f07ba8275a03f85e655767210e98b316b192c68938740c15624de0dffda8af0c46ac3cdf237306e7e770a42d36f866463460de97dbec4193cf4ff9e6b0ad08ff2a3e4cfb38553e2a0f2509a9a446ad5fab530f0ebb436f55d0655850b571607b9b0505b39cc20a9ebd7e94303a22e954d582dece7fd3bb1b7147e539661b460ab772f53856e0168710b8bc55d8adcc55a7a2515490cedd4638a5e08a5742301c093438adf8f06c10090c0afff406a1c7134f87436233582496c5105fcb9f2c31c3be406f02b65a6d9b99e1a54698a9b58959d3e748194b800c871ec75ef72ff2c461c7dc7777d719d3e240a2d7b2018a94921e59aa6ecb4348c2dfc7b4cc800a57d37ba92021b82df7d8e7d7d539fd21441af67a13fa6998850e6786ee58eebcc0a/27/1920x1080_5903040/index.m3u8
-#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" group-title="🧸 少儿动画 (442)",TL+ Santa Ana (1080p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" group-title="🧸 少儿动画 (477)",TL+ Santa Ana (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" group-title="🧸 少儿动画 (442)",Tooncast
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" group-title="🧸 少儿动画 (477)",Tooncast
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" group-title="🧸 少儿动画 (442)",Tooncast Brasil [代理]
+#EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" group-title="🧸 少儿动画 (477)",Tooncast Brasil
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="🧸 少儿动画 (442)",Tooncast Brazil (720p) [代理]
+#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="🧸 少儿动画 (477)",Tooncast Brazil (720p)
 http://170.83.16.50/TOONCAST/index.m3u8
-#EXTINF:-1 tvg-id="ToonTime.us@SD" tvg-name="Toon Time" tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" group-title="🧸 少儿动画 (442)",Toon Time
+#EXTINF:-1 tvg-id="ToonTime.us@SD" tvg-name="Toon Time" tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" group-title="🧸 少儿动画 (477)",Toon Time
 https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
-#EXTINF:-1 tvg-id="TringTring.al@SD" tvg-logo="https://i.imgur.com/VrXyMt5.png" group-title="🧸 少儿动画 (442)",Tring Tring (720p) [代理]
+#EXTINF:-1 tvg-id="TringTring.al@SD" tvg-logo="https://i.imgur.com/VrXyMt5.png" group-title="🧸 少儿动画 (477)",Tring Tring (720p)
 http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
-#EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-logo="https://i.imgur.com/Zltlezm.png" group-title="🧸 少儿动画 (442)",TV2 Kids [代理]
+#EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-logo="https://i.imgur.com/Zltlezm.png" group-title="🧸 少儿动画 (477)",TV2 Kids
 http://88.212.7.14/live/tv2_kids/index.m3u8
-#EXTINF:-1 tvg-id="TVCARiBKidsTeens.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="🧸 少儿动画 (442)",TVCARiB Kids & Teens (720p) [Not 24/7] [代理]
+#EXTINF:-1 tvg-id="TVCARiBKidsTeens.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="🧸 少儿动画 (477)",TVCARiB Kids & Teens (720p) [Not 24/7]
 https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
-#EXTINF:-1 tvg-id="TVSFamilyChannel.us@SD" tvg-name="TVS Family Channel" group-title="🧸 少儿动画 (442)",TVS Family Channel
+#EXTINF:-1 tvg-id="TVSFamilyChannel.us@SD" tvg-name="TVS Family Channel" group-title="🧸 少儿动画 (477)",TVS Family Channel
 https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
-#EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-name="TVS Hi Tops" group-title="🧸 少儿动画 (442)",TVS Hi Tops
+#EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-name="TVS Hi Tops" group-title="🧸 少儿动画 (477)",TVS Hi Tops
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
-#EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="🧸 少儿动画 (442)",Unique TV (576p) [代理]
+#EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="🧸 少儿动画 (477)",Unique TV (576p)
 https://fta.ektv.in/live/688/master.m3u8
-#EXTINF:-1 tvg-id="UpinIpinChannel.my@HD" tvg-logo="https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800" group-title="🧸 少儿动画 (442)",Upin & Ipin Channel (360p) [代理]
+#EXTINF:-1 tvg-id="UpinIpinChannel.my@HD" tvg-logo="https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800" group-title="🧸 少儿动画 (477)",Upin & Ipin Channel (360p)
 https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
-#EXTINF:-1 tvg-id="UrbanKids.br@SD" tvg-logo="https://i.imgur.com/bDIeiIH.png" group-title="🧸 少儿动画 (442)",Urban Kids (720p) [需地区代理]
+#EXTINF:-1 tvg-id="UrbanKids.br@SD" tvg-logo="https://i.imgur.com/bDIeiIH.png" group-title="🧸 少儿动画 (477)",Urban Kids (720p)
 https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
-#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-logo="https://i.imgur.com/jNJkLHl.png" group-title="🧸 少儿动画 (442)",V gostyakh u skazki (576p) [需地区代理]
+#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-logo="https://i.imgur.com/jNJkLHl.png" group-title="🧸 少儿动画 (477)",V gostyakh u skazki (576p)
 https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="🧸 少儿动画 (442)",Xtrema Cartoons [代理]
+#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="🧸 少儿动画 (477)",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-id="Yalduti.il@SD" tvg-logo="https://i.imgur.com/gzEiHXT.png" group-title="🧸 少儿动画 (442)",Yalduti [代理]
+#EXTINF:-1 tvg-id="Yalduti.il@SD" tvg-logo="https://i.imgur.com/gzEiHXT.png" group-title="🧸 少儿动画 (477)",Yalduti
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Yoyo.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png" group-title="🧸 少儿动画 (442)",Yoyo [代理]
+#EXTINF:-1 tvg-id="Yoyo.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png" group-title="🧸 少儿动画 (477)",Yoyo
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png" group-title="🧸 少儿动画 (442)",Yu-Gi-Oh!
+#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png" group-title="🧸 少儿动画 (477)",Yu-Gi-Oh!
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
-#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu Gi Oh" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png" group-title="🧸 少儿动画 (442)",Yu-Gi-Oh!
+#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu Gi Oh" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e10f9ed3-8112-4287-8355-cc00be4413a8/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png" group-title="🧸 少儿动画 (477)",Yu-Gi-Oh!
 https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/七龙珠.png" group-title="🧸 少儿动画 (442)",七龙珠
+#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/七龙珠.png" group-title="🧸 少儿动画 (477)",七龙珠
 https://live.ottiptv.cc/huya/11601966
-#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/七龙珠.png" group-title="🧸 少儿动画 (442)",七龙珠
+#EXTINF:-1 tvg-id="七龙珠" tvg-name="七龙珠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/七龙珠.png" group-title="🧸 少儿动画 (477)",七龙珠
 https://live.metshop.top/huya/11601966
-#EXTINF:-1 tvg-id="上海动漫秀场" tvg-name="上海动漫秀场" tvg-logo="https://live.fanmingming.cn/tv/上海动漫秀场.png" group-title="🧸 少儿动画 (442)",上海动漫秀场
+#EXTINF:-1 tvg-id="上海动漫秀场" tvg-name="上海动漫秀场" tvg-logo="https://live.fanmingming.cn/tv/上海动漫秀场.png" group-title="🧸 少儿动画 (477)",上海动漫秀场
 http://124.165.232.26:8084/rtp/226.0.2.183:9376
-#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/动漫秀场.png" group-title="🧸 少儿动画 (442)",上海动漫秀场
+#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/动漫秀场.png" group-title="🧸 少儿动画 (477)",上海动漫秀场
 http://223.8.183.65:8066/udp/239.1.1.80:8080
-#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/动漫秀场.png" group-title="🧸 少儿动画 (442)",上海动漫秀场
+#EXTINF:-1 tvg-name="上海动漫秀场" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/动漫秀场.png" group-title="🧸 少儿动画 (477)",上海动漫秀场
 http://223.10.160.169:8459/udp/239.1.1.80:8080
-#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (442)",上海哈哈炫动
+#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (477)",上海哈哈炫动
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.7:5140
-#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (442)",上海哈哈炫动
+#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (477)",上海哈哈炫动
 http://180.154.73.187:58888/rtp/233.18.204.7:5140
-#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (442)",上海哈哈炫动
+#EXTINF:-1 tvg-name="上海哈哈炫动" group-title="🧸 少儿动画 (477)",上海哈哈炫动
 http://rongrong.synology.me:14022/rtp/233.18.204.7:5140
-#EXTINF:-1 tvg-name="上海炫动卡通" group-title="🧸 少儿动画 (442)",上海炫动卡通
+#EXTINF:-1 tvg-name="上海炫动卡通" group-title="🧸 少儿动画 (477)",上海炫动卡通
 http://61.138.128.226:29901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="中华小当家" tvg-name="中华小当家" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中华小当家.png" group-title="🧸 少儿动画 (442)",中华小当家
+#EXTINF:-1 tvg-id="中华小当家" tvg-name="中华小当家" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中华小当家.png" group-title="🧸 少儿动画 (477)",中华小当家
 https://live.metshop.top/huya/11342413
-#EXTINF:-1 tvg-id="中华小当家" tvg-name="中华小当家" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中华小当家.png" group-title="🧸 少儿动画 (442)",中华小当家
+#EXTINF:-1 tvg-id="中华小当家" tvg-name="中华小当家" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中华小当家.png" group-title="🧸 少儿动画 (477)",中华小当家
 https://live.ottiptv.cc/huya/11342413
-#EXTINF:-1 tvg-name="乔我说动漫频道" tvg-logo="https://huyaimg.msstatic.com/avatar/1014/47/b19163136f58c226e6088bcfe72f9e_180_135.jpg?1551411726" group-title="🧸 少儿动画 (442)",乔我说动漫频道
+#EXTINF:-1 tvg-name="乔我说动漫频道" tvg-logo="https://huyaimg.msstatic.com/avatar/1014/47/b19163136f58c226e6088bcfe72f9e_180_135.jpg?1551411726" group-title="🧸 少儿动画 (477)",乔我说动漫频道
 https://lunbo.ottiptv.cc/huya/17941367
-#EXTINF:-1 tvg-name="二次元baby" tvg-logo="http://huyaimg.msstatic.com/avatar/1042/31/acbbe18041f7127171e91973b9a0a7_180_135.jpg?1470391302" group-title="🧸 少儿动画 (442)",二次元baby
+#EXTINF:-1 tvg-name="二次元baby" tvg-logo="http://huyaimg.msstatic.com/avatar/1042/31/acbbe18041f7127171e91973b9a0a7_180_135.jpg?1470391302" group-title="🧸 少儿动画 (477)",二次元baby
 https://lunbo.ottiptv.cc/huya/11601963
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",从前有座灵剑山
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",从前有座灵剑山
 https://mursor.ottiptv.cc/huya/11352896
-#EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="🧸 少儿动画 (442)",优优宝贝
+#EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="🧸 少儿动画 (477)",优优宝贝
 http://124.235.218.154:8800/rtp/239.37.0.107:5540
-#EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="🧸 少儿动画 (442)",优优宝贝
+#EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="🧸 少儿动画 (477)",优优宝贝
 http://124.88.73.78:8901/优优宝贝?cors
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",优漫卡通
 http://171.213.211.39:8188/udp/239.94.1.31:5140
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",优漫卡通
 http://171.213.214.157:8188/udp/239.94.1.31:5140
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",优漫卡通
 http://111.226.232.87:10010/rtp/239.254.201.203:7178
-#EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="🧸 少儿动画 (442)",内蒙少儿
+#EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="🧸 少儿动画 (477)",内蒙少儿
 http://61.138.99.166:10080/hls/36/index.m3u8
-#EXTINF:-1 tvg-id="内蒙古少儿频道" tvg-name="内蒙少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",内蒙少儿
+#EXTINF:-1 tvg-id="内蒙古少儿频道" tvg-name="内蒙少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",内蒙少儿
 http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
-#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="🧸 少儿动画 (442)",内蒙少儿
+#EXTINF:-1 tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="🧸 少儿动画 (477)",内蒙少儿
 http://8.138.7.223/so/tool/live/20261205082215_00013.m3u8
-#EXTINF:-1 tvg-name="动漫" tvg-logo="http://emyfs.bs2cdn.yy.com/individuationCover/2aBknMQqsjasBjPZHhyVT2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="🧸 少儿动画 (442)",动漫
+#EXTINF:-1 tvg-name="动漫" tvg-logo="http://emyfs.bs2cdn.yy.com/individuationCover/2aBknMQqsjasBjPZHhyVT2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="🧸 少儿动画 (477)",动漫
 https://lunbo.ottiptv.cc/yy/1354143938
-#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (442)",动漫秀场
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (477)",动漫秀场
 http://171.213.222.162:8188/udp/239.94.1.171:5140
-#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (442)",动漫秀场
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (477)",动漫秀场
 http://180.165.58.191:4022/rtp/233.18.204.46:5140
-#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (442)",动漫秀场
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="🧸 少儿动画 (477)",动漫秀场
 http://171.213.136.47:4022/udp/239.94.1.171:5140
-#EXTINF:-1 tvg-name="动画" group-title="🧸 少儿动画 (442)",动画
+#EXTINF:-1 tvg-name="动画" group-title="🧸 少儿动画 (477)",动画
 http://111.113.88.183:2000/rtp/239.121.4.166:8980
-#EXTINF:-1 tvg-name="动画妖神�?" group-title="🧸 少儿动画 (442)",动画妖神�?
+#EXTINF:-1 tvg-name="动画妖神�?" group-title="🧸 少儿动画 (477)",动画妖神�?
 https://live.metshop.top/yy/1382745173
-#EXTINF:-1 tvg-name="动画杂烩001" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画001.png" group-title="🧸 少儿动画 (442)",动画杂烩001
+#EXTINF:-1 tvg-name="动画杂烩001" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画001.png" group-title="🧸 少儿动画 (477)",动画杂烩001
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3823b0a397454309b1b9c6118a335f08/1200.m3u8
-#EXTINF:-1 tvg-name="动画杂烩013" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画013.png" group-title="🧸 少儿动画 (442)",动画杂烩013
+#EXTINF:-1 tvg-name="动画杂烩013" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画013.png" group-title="🧸 少儿动画 (477)",动画杂烩013
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/a231f707a36e4024bb1ccf6bc118108d/1200.m3u8
-#EXTINF:-1 tvg-name="动画杂烩035" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画035.png" group-title="🧸 少儿动画 (442)",动画杂烩035
+#EXTINF:-1 tvg-name="动画杂烩035" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画035.png" group-title="🧸 少儿动画 (477)",动画杂烩035
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/80004432036f4b80a48b01cf71938155/1200.m3u8
-#EXTINF:-1 tvg-name="动画杂烩283" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画283.png" group-title="🧸 少儿动画 (442)",动画杂烩283
+#EXTINF:-1 tvg-name="动画杂烩283" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿动画283.png" group-title="🧸 少儿动画 (477)",动画杂烩283
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/e0db2445002a4b67b57d12b4c33c1529/1200.m3u8
-#EXTINF:-1 tvg-name="动画电影放映厅" tvg-logo="http://huyaimg.msstatic.com/avatar/1096/d6/c177089e08964689b8e5cece7e08f8_180_135.jpg" group-title="🧸 少儿动画 (442)",动画电影放映厅
+#EXTINF:-1 tvg-name="动画电影放映厅" tvg-logo="http://huyaimg.msstatic.com/avatar/1096/d6/c177089e08964689b8e5cece7e08f8_180_135.jpg" group-title="🧸 少儿动画 (477)",动画电影放映厅
 https://lunbo.ottiptv.cc/huya/11352878
-#EXTINF:-1 tvg-name="动画电影轮播" group-title="🧸 少儿动画 (442)",动画电影轮播
+#EXTINF:-1 tvg-name="动画电影轮播" group-title="🧸 少儿动画 (477)",动画电影轮播
 https://live.metshop.top/huya/11352878
-#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京KAKU少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京KAKU少儿
 http://220.169.109.72:802/udp/239.76.254.81:9000
-#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京KAKU少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京KAKU少儿
 http://220.169.100.41:10087/udp/239.76.254.81:9000
-#EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="北京卡酷少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京卡酷少儿
+#EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="北京卡酷少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京卡酷少儿
 http://123.117.173.7:8118/rtp/239.3.1.189:8000
-#EXTINF:-1 tvg-name="北京卡酷少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京卡酷少儿
+#EXTINF:-1 tvg-name="北京卡酷少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京卡酷少儿
 http://114.254.34.229:18888/rtp/239.3.1.189:8000
-#EXTINF:-1 tvg-name="北京卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京卡酷少儿
+#EXTINF:-1 tvg-name="北京卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京卡酷少儿
 http://39.77.161.195:4002/rtp/239.253.254.66:8000
-#EXTINF:-1 tvg-name="北京少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京少儿
+#EXTINF:-1 tvg-name="北京少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京少儿
 http://112.92.129.96:9898/hls/70/index.m3u8
-#EXTINF:-1 tvg-name="北京少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (442)",北京少儿
+#EXTINF:-1 tvg-name="北京少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卡酷少儿.png" group-title="🧸 少儿动画 (477)",北京少儿
 http://103.72.172.253:8041/hls/385413834/index.m3u8
-#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (442)",华数动画
+#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (477)",华数动画
 http://1.203.174.137:8180/rtp/225.1.8.240:4120
-#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (442)",华数动画
+#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (477)",华数动画
 http://114.254.34.229:18888/rtp/239.3.1.80:4120
-#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (442)",华数动画
+#EXTINF:-1 tvg-name="华数动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数动画.png" group-title="🧸 少儿动画 (477)",华数动画
 http://106.120.39.86:4022/rtp/225.1.8.240:4120
-#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",华数少儿动画
+#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",华数少儿动画
 http://42.237.223.183:8899/rtp/225.1.4.189:1238
-#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",华数少儿动画
+#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",华数少儿动画
 http://111.196.133.116:20000/rtp/239.3.1.199:9000
-#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",华数少儿动画
+#EXTINF:-1 tvg-name="华数少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",华数少儿动画
 http://114.254.34.229:18888/rtp/239.3.1.199:9000
-#EXTINF:-1 tvg-name="南京少儿" group-title="🧸 少儿动画 (442)",南京少儿
+#EXTINF:-1 tvg-name="南京少儿" group-title="🧸 少儿动画 (477)",南京少儿
 http://ls.qingting.fm/live/3701149.m3u8
-#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8D%A1%E9%85%B7%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (442)",卡酷动画
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8D%A1%E9%85%B7%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (477)",卡酷动画
 http://61.138.128.226:29901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="卡酷动画" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8D%A1%E9%85%B7%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (442)",卡酷动画
+#EXTINF:-1 tvg-id="北京卡酷少儿" tvg-name="卡酷动画" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E5%8D%A1%E9%85%B7%E5%8A%A8%E7%94%BB.png" group-title="🧸 少儿动画 (477)",卡酷动画
 http://112.99.193.34:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",卡酷少儿
 http://111.226.232.87:10010/rtp/239.254.200.91:9248
-#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",卡酷少儿
 http://117.9.45.83:8188/rtp/225.1.1.58:5002
-#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",卡酷少儿
 http://223.8.183.65:8066/rtp/239.1.1.62:8062
-#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/名侦探柯南.png" group-title="🧸 少儿动画 (442)",名侦探柯南
+#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/名侦探柯南.png" group-title="🧸 少儿动画 (477)",名侦探柯南
 https://live.metshop.top/huya/30080236
-#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" group-title="🧸 少儿动画 (442)",哆啦A梦
+#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" group-title="🧸 少儿动画 (477)",哆啦A梦
 https://live.metshop.top/huya/11601963
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (442)",哈哈炫动
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (477)",哈哈炫动
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (442)",哈哈炫动
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (477)",哈哈炫动
 http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (442)",哈哈炫动
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (477)",哈哈炫动
 http://107.150.60.122/live/xdkthd.m3u8
-#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/喜羊羊灰太狼.png" group-title="🧸 少儿动画 (442)",喜羊羊与灰太狼
+#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/喜羊羊灰太狼.png" group-title="🧸 少儿动画 (477)",喜羊羊与灰太狼
 https://live.metshop.top/huya/23865080
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",嘉佳卡通
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",嘉佳卡通
 http://171.213.216.94:8188/udp/239.94.1.10:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",嘉佳卡通
 http://112.92.129.96:9898/hls/12/index.m3u8
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",嘉佳卡通
 http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="中国国际少儿电视台[720*480]" group-title="🧸 少儿动画 (442)",国际少儿
+#EXTINF:-1 tvg-name="中国国际少儿电视台[720*480]" group-title="🧸 少儿动画 (477)",国际少儿
 http://110.42.62.252:8080/live/sews.m3u8
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",圣斗士集解叁
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",圣斗士集解叁
 http://1.14.124.206:35455/douyu/10349501
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",圣斗士集解壹
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",圣斗士集解壹
 https://mursor.ottiptv.cc/huya/27817468
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",圣斗士集解贰
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",圣斗士集解贰
 https://mursor.ottiptv.cc/huya/11352904
-#EXTINF:-1 tvg-name="宁夏少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宁夏少儿.png" group-title="🧸 少儿动画 (442)",宁夏少儿
+#EXTINF:-1 tvg-name="宁夏少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宁夏少儿.png" group-title="🧸 少儿动画 (477)",宁夏少儿
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (442)",宝宝动画
+#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (477)",宝宝动画
 http://xmzj.f3322.net:8188/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (442)",宝宝动画
+#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (477)",宝宝动画
 http://pp.ydcb.top:40000/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (442)",宝宝动画
+#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/宝宝动画.png" group-title="🧸 少儿动画 (477)",宝宝动画
 http://ddns.55682750.xyz:18888/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="宝贝爱学" group-title="🧸 少儿动画 (442)",宝贝爱学
+#EXTINF:-1 tvg-name="宝贝爱学" group-title="🧸 少儿动画 (477)",宝贝爱学
 http://36.106.104.2:8118/rtp/239.5.1.152:5000
-#EXTINF:-1 tvg-name="宝贝爱学" group-title="🧸 少儿动画 (442)",宝贝爱学
+#EXTINF:-1 tvg-name="宝贝爱学" group-title="🧸 少儿动画 (477)",宝贝爱学
 http://168250.xyz:1111/rtp/239.5.1.152:5000
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",小猪佩奇
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",小猪佩奇
 https://mursor.ottiptv.cc/huya/25243980
-#EXTINF:-1 tvg-name="少儿动漫" group-title="🧸 少儿动画 (442)",少儿动漫
+#EXTINF:-1 tvg-name="少儿动漫" group-title="🧸 少儿动画 (477)",少儿动漫
 http://192.187.124.34:81/live/hssedm.m3u8
-#EXTINF:-1 tvg-name="少儿动漫" group-title="🧸 少儿动画 (442)",少儿动漫
+#EXTINF:-1 tvg-name="少儿动漫" group-title="🧸 少儿动画 (477)",少儿动漫
 http://198.204.228.26/live/hssedm.m3u8
-#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画
+#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画
 http://120.198.86.186:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画
+#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画
 http://120.238.84.45:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画
+#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画
 http://120.196.235.42:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画专区
+#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画专区
 http://171.213.222.162:8188/udp/239.94.1.33:5140
-#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画专区
+#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画专区
 http://171.213.211.39:8188/udp/239.94.1.33:5140
-#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (442)",少儿动画专区
+#EXTINF:-1 tvg-name="少儿动画专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/华数少儿动画.png" group-title="🧸 少儿动画 (477)",少儿动画专区
 http://171.213.136.47:4022/udp/239.94.1.33:5140
-#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地
+#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地
 http://pp.ydcb.top:40000/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地
+#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地
 http://ddns.55682750.xyz:18888/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地
+#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地
 http://xmzj.f3322.net:8188/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地专区
+#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地专区
 http://171.213.171.223:4022/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地专区
+#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地专区
 http://171.213.131.120:8188/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (442)",少儿天地专区
+#EXTINF:-1 tvg-name="少儿天地专区" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/少儿天地.png" group-title="🧸 少儿动画 (477)",少儿天地专区
 http://171.213.214.157:8188/udp/239.94.1.138:5140
-#EXTINF:-1 tvg-id="少儿科教" tvg-name="少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/少儿科教.png" group-title="🧸 少儿动画 (442)",少儿科教
+#EXTINF:-1 tvg-id="少儿科教" tvg-name="少儿科教" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/少儿科教.png" group-title="🧸 少儿动画 (477)",少儿科教
 http://121.19.134.246:808/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",山东少儿
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",山东少儿
 http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东少儿.png" group-title="🧸 少儿动画 (442)",山东少儿频道
+#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东少儿.png" group-title="🧸 少儿动画 (477)",山东少儿频道
 http://39.77.161.195:4002/rtp/239.253.254.25:8000
-#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",山东少儿频道
+#EXTINF:-1 tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",山东少儿频道
 http://124.129.100.132:4022/rtp/239.253.254.25:8000
-#EXTINF:-1 tvg-id="201" tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",山东少儿频道
+#EXTINF:-1 tvg-id="201" tvg-name="山东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",山东少儿频道
 http://111.14.186.11:5009/hls/24/index.m3u8
-#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",广东嘉佳卡通
+#EXTINF:-1 tvg-name="巨兵长城01" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城01.png" group-title="🧸 少儿动画 (477)",巨兵长城01
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3a2b0ef61beb418eb4aec0d914f99b48/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城03" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城03.png" group-title="🧸 少儿动画 (477)",巨兵长城03
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b07fdae486f74238bf25eb71e83f259c/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城04" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城04.png" group-title="🧸 少儿动画 (477)",巨兵长城04
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b931570cc1d14c2eab472692b5d47805/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城05" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城05.png" group-title="🧸 少儿动画 (477)",巨兵长城05
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/7ba5063ff4c147a2ad7301ef4ae0686b/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城06" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城06.png" group-title="🧸 少儿动画 (477)",巨兵长城06
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/129085d482de4098a2b9b942d6fe9ba7/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城07" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城07.png" group-title="🧸 少儿动画 (477)",巨兵长城07
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/55e90e0678694d7eb4167aa02c10a233/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城08" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城08.png" group-title="🧸 少儿动画 (477)",巨兵长城08
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/79996160a4d24e4f9e5b4682ad4425a9/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城09" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城09.png" group-title="🧸 少儿动画 (477)",巨兵长城09
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0098cc5c87c841b09bebbdc232aa35ad/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城10" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城10.png" group-title="🧸 少儿动画 (477)",巨兵长城10
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/a612a45af6d24f4d9e7d77341acf1977/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城11" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城11.png" group-title="🧸 少儿动画 (477)",巨兵长城11
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b33535ecf347450f8b984b20bbb48c9c/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城12" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城12.png" group-title="🧸 少儿动画 (477)",巨兵长城12
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c015eabf40f24520bc44c35e72cb0d94/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城13" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城13.png" group-title="🧸 少儿动画 (477)",巨兵长城13
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/9f2e29d5c7c549219adde55c9ed7fbb1/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城14" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城14.png" group-title="🧸 少儿动画 (477)",巨兵长城14
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/bf730026d34547fdb24b63ca2fcdf3a5/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城15" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城15.png" group-title="🧸 少儿动画 (477)",巨兵长城15
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/30468b0e00a14458a6341370dba3388b/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城16" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城16.png" group-title="🧸 少儿动画 (477)",巨兵长城16
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/cf9330c33ee34714987118e1f6c5d085/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城17" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城17.png" group-title="🧸 少儿动画 (477)",巨兵长城17
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/27189e1e66254071b690007a24a2b6a5/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城18" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城18.png" group-title="🧸 少儿动画 (477)",巨兵长城18
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/cf5e44304d57424a8a0fa604f922dff0/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城19" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城19.png" group-title="🧸 少儿动画 (477)",巨兵长城19
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/01f76cdebd5640e7b6e5b05f239c8c06/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城20" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城20.png" group-title="🧸 少儿动画 (477)",巨兵长城20
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ad57cb6a0bda462d85b4ed75286fa175/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城21" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城21.png" group-title="🧸 少儿动画 (477)",巨兵长城21
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d89a2c0629fe4909b4d421b9f3f388ab/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城22" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城22.png" group-title="🧸 少儿动画 (477)",巨兵长城22
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/40161246244f41b7855d9b7c5908b56c/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城23" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城23.png" group-title="🧸 少儿动画 (477)",巨兵长城23
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c947a4a8b10d4cf79205e0692a10ca04/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城24" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城24.png" group-title="🧸 少儿动画 (477)",巨兵长城24
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/5060c925088342f99fedff86563433db/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城25" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城25.png" group-title="🧸 少儿动画 (477)",巨兵长城25
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/7e26aa91ba2f45bcabfb2eac4d20fcb4/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城26" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城26.png" group-title="🧸 少儿动画 (477)",巨兵长城26
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/517ae78b0da54686865387b76decf783/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城27" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城27.png" group-title="🧸 少儿动画 (477)",巨兵长城27
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4a049506f801441a9add649fc6209661/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城28" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城28.png" group-title="🧸 少儿动画 (477)",巨兵长城28
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/aba5a0b8a7e44fda974b06f89a7f4fc5/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城29" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城29.png" group-title="🧸 少儿动画 (477)",巨兵长城29
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/8655873e67aa49dca0d6c9c548e9e92c/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城30" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城30.png" group-title="🧸 少儿动画 (477)",巨兵长城30
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/8bc9fab7bfb340c98435396d78260fd3/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城31" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城31.png" group-title="🧸 少儿动画 (477)",巨兵长城31
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b970cfe7f4f14beb85d8752c88c10c6c/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城32" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城32.png" group-title="🧸 少儿动画 (477)",巨兵长城32
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/fc4921e7914a4aeda0feb72ec4a6d932/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城33" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城33.png" group-title="🧸 少儿动画 (477)",巨兵长城33
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/13aa74a77cb24b87b5f8afa867a1bbc4/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城34" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城34.png" group-title="🧸 少儿动画 (477)",巨兵长城34
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ff3c402020f145e58d37d00aceafc0bd/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城36" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城36.png" group-title="🧸 少儿动画 (477)",巨兵长城36
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f5534105be4a4573bbadb383aff1c1bd/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城37" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城37.png" group-title="🧸 少儿动画 (477)",巨兵长城37
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d5a178970a064a1a9b5f0d4e424d8147/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城38" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城38.png" group-title="🧸 少儿动画 (477)",巨兵长城38
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3cc90241f6bc4f739c02996a98508030/1200.m3u8
+#EXTINF:-1 tvg-name="巨兵长城40" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/巨兵长城40.png" group-title="🧸 少儿动画 (477)",巨兵长城40
+https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/afa9ac4cc6ea43f4ac78b8ea21d2b4f3/1200.m3u8
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",广东嘉佳卡通
 http://171.213.220.186:4000/udp/239.94.1.10:5140
-#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",广东嘉佳卡通
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",广东嘉佳卡通
 http://120.198.86.251:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",广东嘉佳卡通
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",广东嘉佳卡通
 http://xmzj.f3322.net:8188/udp/239.94.1.10:5140
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿
 http://14.145.187.183:4022/rtp/239.77.0.250:5146
-#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿
+#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿
 http://218.13.139.26:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿
+#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿
 http://183.11.239.36:808/hls/175/index.m3u8
-#EXTINF:-1 tvg-name="广东少儿频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿频道
+#EXTINF:-1 tvg-name="广东少儿频道" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿频道
 http://www.yahao.host:4022/udp/239.77.0.250:5146
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿频道
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿频道
 http://120.198.86.186:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",广东少儿频道
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",广东少儿频道
 http://61.145.188.90:60033/udp/239.77.0.250:5146
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",斌哥解说漫壹
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",斌哥解说漫壹
 https://mursor.ottiptv.cc/huya/18632116
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",斌哥解说漫贰
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",斌哥解说漫贰
 https://mursor.ottiptv.cc/huya/21059621
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",斗罗大陆
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",斗罗大陆
 https://mursor.ottiptv.cc/huya/30015884
-#EXTINF:-1 tvg-name="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",新动漫
+#EXTINF:-1 tvg-name="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",新动漫
 http://dassby.qqff.top:99/live/新动漫/index.m3u8
-#EXTINF:-1 tvg-id="新动漫" tvg-name="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",新动漫
+#EXTINF:-1 tvg-id="新动漫" tvg-name="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",新动漫
 http://124.235.218.154:8800/rtp/239.37.0.106:5540
-#EXTINF:-1 tvg-name="日本动漫1" group-title="🧸 少儿动画 (442)",日本动漫1
-https://lbbf9.com/20191105/xAf8e6gN/index.m3u8
-#EXTINF:-1 tvg-name="日本动漫2" group-title="🧸 少儿动画 (442)",日本动漫2
-https://lbbf9.com/20191105/6dCdeenO/index.m3u8
-#EXTINF:-1 tvg-name="最好看的搞笑篮球动漫" group-title="🧸 少儿动画 (442)",最好看的搞笑篮球动漫
+#EXTINF:-1 tvg-name="最好看的搞笑篮球动漫" group-title="🧸 少儿动画 (477)",最好看的搞笑篮球动漫
 http://epg.112114.xyz/douyu/9401305
-#EXTINF:-1 tvg-name="杰克动漫" tvg-logo="https://huyaimg.msstatic.com/avatar/1039/0b/da433697a0d23af259deca325c1e4d_180_135.jpg?1645769159" group-title="🧸 少儿动画 (442)",杰克动漫
+#EXTINF:-1 tvg-name="杰克动漫" tvg-logo="https://huyaimg.msstatic.com/avatar/1039/0b/da433697a0d23af259deca325c1e4d_180_135.jpg?1645769159" group-title="🧸 少儿动画 (477)",杰克动漫
 https://lunbo.ottiptv.cc/huya/19757963
-#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (442)",欢乐动漫
+#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (477)",欢乐动漫
 http://117.8.140.103:8834/rtp/225.1.1.132:5002
-#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (442)",欢乐动漫
+#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (477)",欢乐动漫
 http://117.9.47.27:4022/rtp/225.1.1.132:5002
-#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (442)",欢乐动漫
+#EXTINF:-1 tvg-name="欢乐动漫" group-title="🧸 少儿动画 (477)",欢乐动漫
 http://117.8.143.54:8834/rtp/225.1.1.132:5002
-#EXTINF:-1 tvg-name="武汉少儿" group-title="🧸 少儿动画 (442)",武汉少儿
+#EXTINF:-1 tvg-name="武汉少儿" group-title="🧸 少儿动画 (477)",武汉少儿
 https://epg.pw/stream/27cd1eac8d351cc84757c70d2e26ed14cb26bb6c81a7c33b569d083b99db4129.m3u8
-#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",江苏优漫卡通
+#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",江苏优漫卡通
 http://180.114.247.52:8800/rtp/239.49.8.119:8000
-#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",江苏优漫卡通
+#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",江苏优漫卡通
 http://xmzj.f3322.net:8188/udp/239.94.1.31:5140
-#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",江苏优漫卡通
+#EXTINF:-1 tvg-name="江苏优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%8B%8F%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",江苏优漫卡通
 http://121.237.245.5:8888/rtp/239.49.8.119:8000
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",江西少儿
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",江西少儿
 http://115.150.63.77:85/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",江西少儿
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",江西少儿
 http://173.208.212.130:8181/1080p/jxtv6.m3u8
-#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",江西少儿
+#EXTINF:-1 tvg-name="江西少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",江西少儿
 http://38.75.136.137:98/gslb/dsdqpub/jxtv6.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (442)",江西少儿家庭
+#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (477)",江西少儿家庭
 http://192.151.150.154/live/jxtv6.m3u8
-#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (442)",江西少儿家庭
+#EXTINF:-1 tvg-id="江西少儿家庭" tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (477)",江西少儿家庭
 http://107.150.60.122/live/jxtv6.m3u8
-#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (442)",江西少儿家庭
+#EXTINF:-1 tvg-name="江西少儿家庭" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF%E5%AE%B6%E5%BA%AD.png" group-title="🧸 少儿动画 (477)",江西少儿家庭
 http://198.204.228.26/live/jxtv6.m3u8
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",沙雕动画
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",沙雕动画
 https://mursor.ottiptv.cc/huya/28272846
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (442)",河北少儿科教
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (477)",河北少儿科教
 http://60.4.28.14:8077/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (442)",河北少儿科教
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (477)",河北少儿科教
 http://120.0.49.216:9999/rtp/239.253.92.174:6004
-#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (442)",河北少儿科教
+#EXTINF:-1 tvg-name="河北少儿科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河北少儿科教.png" group-title="🧸 少儿动画 (477)",河北少儿科教
 http://106.8.17.2:14258/rtp/239.254.200.21:6000
-#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",浙江少儿
+#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",浙江少儿
 http://www.li0580.top:4022/udp/233.50.201.33:5140
-#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",浙江少儿
+#EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8%24%E8%AE%A2%E9%98%85%E6%BA%90
-#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",浙江少儿
+#EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",浙江少儿
 http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
-#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (442)",浙江少儿频道
+#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (477)",浙江少儿频道
 http://122.246.148.198:8188/udp/233.50.201.138:5140
-#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (442)",浙江少儿频道
+#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (477)",浙江少儿频道
 http://122.246.150.145:8188/udp/233.50.201.138:5140
-#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (442)",浙江少儿频道
+#EXTINF:-1 tvg-name="浙江少儿频道" group-title="🧸 少儿动画 (477)",浙江少儿频道
 http://218.71.30.205:8888/udp/233.50.201.138:5140
-#EXTINF:-1 tvg-id="539723" tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",海南少儿
+#EXTINF:-1 tvg-id="539723" tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",海南少儿
 http://gfr.x3322.net:9901/tsfile/live/1065_1.m3u8
-#EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",海南少儿
+#EXTINF:-1 tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",海南少儿
 http://124.66.10.182:65432/rtp/239.254.96.192:8178
-#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",海南少儿
+#EXTINF:-1 tvg-id="海南少儿" tvg-name="海南少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B5%B7%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",海南少儿
 http://123.207.224.130:123/hainan/hainan.php?id=sepd
-#EXTINF:-1 tvg-name="海南少儿频道" group-title="🧸 少儿动画 (442)",海南少儿频道
+#EXTINF:-1 tvg-name="海南少儿频道" group-title="🧸 少儿动画 (477)",海南少儿频道
 https://hainaniptv.pages.dev/play?id=7
-#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海绵宝宝.png" group-title="🧸 少儿动画 (442)",海绵宝宝
+#EXTINF:-1 tvg-id="海绵宝宝" tvg-name="海绵宝宝" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海绵宝宝.png" group-title="🧸 少儿动画 (477)",海绵宝宝
 https://live.metshop.top/douyu/3949681
-#EXTINF:-1 tvg-name="海豚少儿" group-title="🧸 少儿动画 (442)",海豚少儿
+#EXTINF:-1 tvg-name="海豚少儿" group-title="🧸 少儿动画 (477)",海豚少儿
 http://nicolethree.top:8188/rtp/238.1.79.32:4368
-#EXTINF:-1 tvg-name="淘BABY" group-title="🧸 少儿动画 (442)",淘BABY
+#EXTINF:-1 tvg-name="淘BABY" group-title="🧸 少儿动画 (477)",淘BABY
 http://1.203.174.137:8180/rtp/225.1.0.206:1025
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",深圳少儿
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",深圳少儿
 http://38.75.136.137:98/gslb/dsdqbv/gdszse.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",深圳少儿
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",深圳少儿
 http://107.150.60.122/live/gdszse.m3u8
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",深圳少儿
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",深圳少儿
 http://198.204.228.26/live/gdszse.m3u8
-#EXTINF:-1 tvg-name="深圳少儿频道" tvg-logo="https://simlive.github.io/tvlogo/img/Shenzhen6.png" group-title="🧸 少儿动画 (442)",深圳少儿频道
+#EXTINF:-1 tvg-name="深圳少儿频道" tvg-logo="https://simlive.github.io/tvlogo/img/Shenzhen6.png" group-title="🧸 少儿动画 (477)",深圳少儿频道
 http://120.237.39.10:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿频道" tvg-logo="https://live.fanmingming.cn/tv/深圳少儿.png" group-title="🧸 少儿动画 (442)",深圳少儿频道
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿频道" tvg-logo="https://live.fanmingming.cn/tv/深圳少儿.png" group-title="🧸 少儿动画 (477)",深圳少儿频道
 http://61.145.188.90:60033/udp/239.77.1.244:5146
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (442)",深圳少儿频道
+#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B7%B1%E5%9C%B3%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (477)",深圳少儿频道
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",湖南金鹰卡通
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",湖南金鹰卡通
 http://59.173.123.164:8001/rtp/239.69.1.248:11130
-#EXTINF:-1 tvg-id="湖南金鹰卡通" tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",湖南金鹰卡通
+#EXTINF:-1 tvg-id="湖南金鹰卡通" tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",湖南金鹰卡通
 http://124.165.232.26:8084/rtp/226.0.2.172:9288
-#EXTINF:-1 tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",湖南金鹰卡通
+#EXTINF:-1 tvg-name="湖南金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",湖南金鹰卡通
 http://118.79.114.19:6000/rtp/226.0.2.172:9288
-#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (442)",湖南金鹰纪实
+#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (477)",湖南金鹰纪实
 http://171.83.46.66:4022/rtp/239.69.1.109:10292
-#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (442)",湖南金鹰纪实
+#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (477)",湖南金鹰纪实
 http://219.140.5.47:8888/rtp/239.69.1.109:10292
-#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (442)",湖南金鹰纪实
+#EXTINF:-1 tvg-name="湖南金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南金鹰纪实.png" group-title="🧸 少儿动画 (477)",湖南金鹰纪实
 http://223.8.183.65:8066/udp/239.1.1.63:8063
-#EXTINF:-1 tvg-name="漫尼动画" group-title="🧸 少儿动画 (442)",漫尼动画
+#EXTINF:-1 tvg-name="漫尼动画" group-title="🧸 少儿动画 (477)",漫尼动画
 https://www.goodiptv.club/douyu/10364790
-#EXTINF:-1 tvg-id="漫画解说" tvg-name="漫画解说" tvg-logo="https://www.xn--rgv465a.top/tvlogo/漫画解说.png" group-title="🧸 少儿动画 (442)",漫画解说
+#EXTINF:-1 tvg-id="漫画解说" tvg-name="漫画解说" tvg-logo="https://www.xn--rgv465a.top/tvlogo/漫画解说.png" group-title="🧸 少儿动画 (477)",漫画解说
 https://www.goodiptv.club/douyu/5907076
-#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="🧸 少儿动画 (442)",灌篮高手
+#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="🧸 少儿动画 (477)",灌篮高手
 https://live.metshop.top/yy/1382735626
-#EXTINF:-1 tvg-id="炫动卡通" tvg-name="炫动卡通" tvg-logo="https://live.fanmingming.cn/tv/炫动卡通.png" group-title="🧸 少儿动画 (442)",炫动卡通
+#EXTINF:-1 tvg-id="炫动卡通" tvg-name="炫动卡通" tvg-logo="https://live.fanmingming.cn/tv/炫动卡通.png" group-title="🧸 少儿动画 (477)",炫动卡通
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="炫动卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (442)",炫动卡通
+#EXTINF:-1 tvg-name="炫动卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="🧸 少儿动画 (477)",炫动卡通
 http://120.198.86.251:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="炫动卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/炫动卡通.png" group-title="🧸 少儿动画 (442)",炫动卡通
+#EXTINF:-1 tvg-name="炫动卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/炫动卡通.png" group-title="🧸 少儿动画 (477)",炫动卡通
 http://120.238.84.45:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",熊出没
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",熊出没
 https://mursor.ottiptv.cc/huya/30202313
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",熊出没2
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",熊出没2
 https://mursor.ottiptv.cc/huya/29982670
-#EXTINF:-1 tvg-name="熊出没·伴我熊芯" group-title="🧸 少儿动画 (442)",熊出没·伴我熊芯
+#EXTINF:-1 tvg-name="熊出没·伴我熊芯" group-title="🧸 少儿动画 (477)",熊出没·伴我熊芯
 https://hd.lz-cdn18.com/20230416/1902_adf3668b/2000k/hls/mixed.m3u8
-#EXTINF:-1 tvg-id="熊出没之探险日记S1-国漫" tvg-name="熊出没之探险日记S1-国漫" tvg-logo="https://epg.112114.xyz/logo/熊出没之探险日记S1-国漫.png" group-title="🧸 少儿动画 (442)",熊出没之探险日记S1-国漫
+#EXTINF:-1 tvg-id="熊出没之探险日记S1-国漫" tvg-name="熊出没之探险日记S1-国漫" tvg-logo="https://epg.112114.xyz/logo/熊出没之探险日记S1-国漫.png" group-title="🧸 少儿动画 (477)",熊出没之探险日记S1-国漫
 https://live.ottiptv.cc/yy/1354930977
-#EXTINF:-1 tvg-id="熊孩子沙雕动画" tvg-name="熊孩子沙雕动画" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/熊孩子沙雕动画.png" group-title="🧸 少儿动画 (442)",熊孩子沙雕动画
+#EXTINF:-1 tvg-id="熊孩子沙雕动画" tvg-name="熊孩子沙雕动画" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/熊孩子沙雕动画.png" group-title="🧸 少儿动画 (477)",熊孩子沙雕动画
 https://huyazhibo.de5.net/?id=25243852
-#EXTINF:-1 tvg-name="熊猫少儿" group-title="🧸 少儿动画 (442)",熊猫少儿
+#EXTINF:-1 tvg-name="熊猫少儿" group-title="🧸 少儿动画 (477)",熊猫少儿
 http://pp.ydcb.top:40000/udp/239.94.1.5:5140
-#EXTINF:-1 tvg-name="熊猫少儿" group-title="🧸 少儿动画 (442)",熊猫少儿
+#EXTINF:-1 tvg-name="熊猫少儿" group-title="🧸 少儿动画 (477)",熊猫少儿
 http://xmzj.f3322.net:8188/udp/239.94.1.5:5140
-#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (442)",熊猫少儿专区
+#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (477)",熊猫少儿专区
 http://171.213.171.223:4022/udp/239.94.1.5:5140
-#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (442)",熊猫少儿专区
+#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (477)",熊猫少儿专区
 http://171.213.136.47:4022/udp/239.94.1.5:5140
-#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (442)",熊猫少儿专区
+#EXTINF:-1 tvg-name="熊猫少儿专区" group-title="🧸 少儿动画 (477)",熊猫少儿专区
 http://171.213.214.157:8188/udp/239.94.1.5:5140
-#EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/猫和老鼠.png" group-title="🧸 少儿动画 (442)",猫和老鼠
+#EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/猫和老鼠.png" group-title="🧸 少儿动画 (477)",猫和老鼠
 https://live.metshop.top/huya/11352879
-#EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/猫和老鼠.png" group-title="🧸 少儿动画 (442)",猫和老鼠
+#EXTINF:-1 tvg-id="猫和老鼠" tvg-name="猫和老鼠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/猫和老鼠.png" group-title="🧸 少儿动画 (477)",猫和老鼠
 https://live.ottiptv.cc/huya/11352879
-#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃少儿.png" group-title="🧸 少儿动画 (442)",甘肃少儿
+#EXTINF:-1 tvg-id="甘肃少儿" tvg-name="甘肃少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃少儿.png" group-title="🧸 少儿动画 (477)",甘肃少儿
 https://live.gstv.com.cn/live/456r6be.m3u8
-#EXTINF:-1 tvg-name="甘肃少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃少儿.png" group-title="🧸 少儿动画 (442)",甘肃少儿
+#EXTINF:-1 tvg-name="甘肃少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/甘肃少儿.png" group-title="🧸 少儿动画 (477)",甘肃少儿
 http://8.138.7.223/so/tool/live/20261108220615_00003.m3u8
-#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (442)",百视通动画
+#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (477)",百视通动画
 http://171.213.222.162:8188/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (442)",百视通动画
+#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (477)",百视通动画
 http://171.213.171.223:4022/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (442)",百视通动画
+#EXTINF:-1 tvg-name="百视通动画" group-title="🧸 少儿动画 (477)",百视通动画
 http://171.213.211.39:8188/udp/239.94.1.32:5140
-#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",百视通青春动漫
+#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",百视通青春动漫
 http://171.213.222.162:8188/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",百视通青春动漫
+#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",百视通青春动漫
 http://171.213.214.157:8188/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",百视通青春动漫
+#EXTINF:-1 tvg-name="百视通青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",百视通青春动漫
 http://171.213.216.94:8188/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-name="真香动漫" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/真香动漫解说.png" group-title="🧸 少儿动画 (442)",真香动漫
+#EXTINF:-1 tvg-name="真香动漫" tvg-logo="https://proxy.lalifeier.eu.org/https://raw.githubusercontent.com/linitfor/epg/main/logo/真香动漫解说.png" group-title="🧸 少儿动画 (477)",真香动漫
 https://www.goodiptv.club/douyu/9391292
-#EXTINF:-1 tvg-name="福州少儿[1920*1080]" group-title="🧸 少儿动画 (442)",福州少儿
+#EXTINF:-1 tvg-name="福州少儿[1920*1080]" group-title="🧸 少儿动画 (477)",福州少儿
 https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",福建少儿
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",福建少儿
 http://woc.iiiya.cn:18888/rtp/239.61.2.9:8048
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",福建少儿
 http://38.75.136.137:98/gslb/dsdqpub/fjse.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",福建少儿
+#EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",福建少儿
 http://38.75.136.137:98/gslb/dsdqbv/fjse.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" group-title="🧸 少儿动画 (442)",福建少儿频道
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" group-title="🧸 少儿动画 (477)",福建少儿频道
 http://remote.jackye.site:8000/rtp/239.61.2.9:8048
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" group-title="🧸 少儿动画 (442)",福建少儿频道
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/福建少儿.png" group-title="🧸 少儿动画 (477)",福建少儿频道
 http://27.154.97.209:3386/rtp/239.61.2.9:8048
-#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",福建少儿频道
+#EXTINF:-1 tvg-name="福建少儿频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",福建少儿频道
 http://110.81.123.66:5000/rtp/239.61.2.9:8048
-#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/精灵宝可梦.png" group-title="🧸 少儿动画 (442)",精灵宝可梦
+#EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/精灵宝可梦.png" group-title="🧸 少儿动画 (477)",精灵宝可梦
 https://live.metshop.top/huya/23749096
-#EXTINF:-1 tvg-id="精选动漫" tvg-name="精选动漫" tvg-logo="https://live.fanmingming.cn/tv/精选动漫.png" group-title="🧸 少儿动画 (442)",精选动漫
+#EXTINF:-1 tvg-id="精选动漫" tvg-name="精选动漫" tvg-logo="https://live.fanmingming.cn/tv/精选动漫.png" group-title="🧸 少儿动画 (477)",精选动漫
 http://4gtv.cnlive.club/channel/n1ecb3c7f/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="经典卡通" tvg-name="经典卡通" tvg-logo="https://live.fanmingming.cn/tv/经典卡通.png" group-title="🧸 少儿动画 (442)",经典卡通
+#EXTINF:-1 tvg-id="经典卡通" tvg-name="经典卡通" tvg-logo="https://live.fanmingming.cn/tv/经典卡通.png" group-title="🧸 少儿动画 (477)",经典卡通
 http://4gtv.cnlive.club/channel/n2faf04ad/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-name="经典日本动漫速看" tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="🧸 少儿动画 (442)",经典日本动漫速看
+#EXTINF:-1 tvg-name="经典日本动漫速看" tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="🧸 少儿动画 (477)",经典日本动漫速看
 https://lunbo.ottiptv.cc/huya/29982686
-#EXTINF:-1 tvg-name="老李卡通" group-title="🧸 少儿动画 (442)",老李卡通
+#EXTINF:-1 tvg-name="老李卡通" group-title="🧸 少儿动画 (477)",老李卡通
 https://wj.lmlcyp.ccwu.cc/raw/mp4/2.mp4
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",航海王
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",航海王
 https://mursor.ottiptv.cc/huya/16913382
-#EXTINF:-1 tvg-name="艾薇宝贝de宝贝" tvg-logo="https://huyaimg.msstatic.com/avatar/1042/81/4c9262cf723132e54fee1d089ce514_180_135.jpg?1602591145" group-title="🧸 少儿动画 (442)",艾薇宝贝de宝贝
+#EXTINF:-1 tvg-name="艾薇宝贝de宝贝" tvg-logo="https://huyaimg.msstatic.com/avatar/1042/81/4c9262cf723132e54fee1d089ce514_180_135.jpg?1602591145" group-title="🧸 少儿动画 (477)",艾薇宝贝de宝贝
 https://lunbo.ottiptv.cc/huya/21059554
-#EXTINF:-1 tvg-name="草蜢-宝贝对不起" group-title="🧸 少儿动画 (442)",草蜢-宝贝对不起
+#EXTINF:-1 tvg-name="草蜢-宝贝对不起" group-title="🧸 少儿动画 (477)",草蜢-宝贝对不起
 http://bizcommon.alicdn.com/l2nDqpMmn6DGHnWzZQA/RQdMfitGKCINh4BPzc9%40%40sd.m3u8
-#EXTINF:-1 tvg-id="萌鸡小队S1-国漫" tvg-name="萌鸡小队S1-国漫" tvg-logo="https://epg.112114.xyz/logo/萌鸡小队S1-国漫.png" group-title="🧸 少儿动画 (442)",萌鸡小队S1-国漫
+#EXTINF:-1 tvg-id="萌鸡小队S1-国漫" tvg-name="萌鸡小队S1-国漫" tvg-logo="https://epg.112114.xyz/logo/萌鸡小队S1-国漫.png" group-title="🧸 少儿动画 (477)",萌鸡小队S1-国漫
 https://live.ottiptv.cc/yy/1382736904
-#EXTINF:-1 tvg-id="萌鸡小队s1国漫" tvg-name="萌鸡小队S1-国漫" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%90%8C%E9%B8%A1%E5%B0%8F%E9%98%9FS1-%E5%9B%BD%E6%BC%AB.png" group-title="🧸 少儿动画 (442)",萌鸡小队S1-国漫
+#EXTINF:-1 tvg-id="萌鸡小队s1国漫" tvg-name="萌鸡小队S1-国漫" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%90%8C%E9%B8%A1%E5%B0%8F%E9%98%9FS1-%E5%9B%BD%E6%BC%AB.png" group-title="🧸 少儿动画 (477)",萌鸡小队S1-国漫
 https://lunbo.ottiptv.cc/yy/1382736904
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",足球小将解说
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",足球小将解说
 https://mursor.ottiptv.cc/huya/25725150
-#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",重庆少儿
+#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",重庆少儿
 http://38.75.136.137:98/gslb/dsdqbv/cqse.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",重庆少儿
+#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",重庆少儿
 http://192.151.150.154/live/cqse.m3u8
-#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",重庆少儿
+#EXTINF:-1 tvg-name="重庆少儿" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%8D%E5%BA%86%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",重庆少儿
 http://204.12.221.218:8181/3m1080p/cqse.m3u8
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (442)",重庆少儿频道
+#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (477)",重庆少儿频道
 http://27.10.88.111:4022/udp/225.0.4.191:7980
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (442)",重庆少儿频道
+#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (477)",重庆少儿频道
 http://58.17.134.3:8002/udp/225.0.4.191:7980
-#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (442)",重庆少儿频道
+#EXTINF:-1 tvg-name="重庆少儿频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/重庆少儿.png" group-title="🧸 少儿动画 (477)",重庆少儿频道
 http://113.205.165.104:8005/udp/225.0.4.191:7980
-#EXTINF:-1 tvg-name="金熊猫卡通" group-title="🧸 少儿动画 (442)",金熊猫卡通
+#EXTINF:-1 tvg-name="金熊猫卡通" group-title="🧸 少儿动画 (477)",金熊猫卡通
 http://ddns.55682750.xyz:18888/udp/239.94.1.8:5140
-#EXTINF:-1 tvg-name="金熊猫卡通" group-title="🧸 少儿动画 (442)",金熊猫卡通
+#EXTINF:-1 tvg-name="金熊猫卡通" group-title="🧸 少儿动画 (477)",金熊猫卡通
 http://xmzj.f3322.net:8188/udp/239.94.1.8:5140
-#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (442)",金熊猫卡通专区
+#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (477)",金熊猫卡通专区
 http://171.213.171.223:4022/udp/239.94.1.8:5140
-#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (442)",金熊猫卡通专区
+#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (477)",金熊猫卡通专区
 http://171.213.131.120:8188/udp/239.94.1.8:5140
-#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (442)",金熊猫卡通专区
+#EXTINF:-1 tvg-name="金熊猫卡通专区" group-title="🧸 少儿动画 (477)",金熊猫卡通专区
 http://171.213.136.47:4022/udp/239.94.1.8:5140
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",金鹰卡通
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",金鹰卡通
 http://222.89.19.39:808/hls/60/index.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",金鹰卡通
 http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",金鹰卡通
 http://117.9.45.83:8188/rtp/225.1.2.236:5002
-#EXTINF:-1 tvg-name="金鹰卡通移动" group-title="🧸 少儿动画 (442)",金鹰卡通移动
+#EXTINF:-1 tvg-name="金鹰卡通移动" group-title="🧸 少儿动画 (477)",金鹰卡通移动
 http://39.165.39.49:19901/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="🧸 少儿动画 (442)",金鹰纪实
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="🧸 少儿动画 (477)",金鹰纪实
 http://36.106.104.2:8118/rtp/239.5.1.23:5000
-#EXTINF:-1 tvg-name="金鹰纪实FHD" group-title="🧸 少儿动画 (442)",金鹰纪实FHD
+#EXTINF:-1 tvg-name="金鹰纪实FHD" group-title="🧸 少儿动画 (477)",金鹰纪实FHD
 http://220.169.100.41:10087/udp/239.76.252.122:9000
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="🧸 少儿动画 (442)",金鹰纪实
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="🧸 少儿动画 (477)",金鹰纪实
 http://183.11.239.36:808/hls/171/index.m3u8
-#EXTINF:-1 tvg-name="阿穆尔河-黑龙江老年少儿广播" group-title="🧸 少儿动画 (442)",阿穆尔河-黑龙江老年少儿广播
+#EXTINF:-1 tvg-name="阿穆尔河-黑龙江老年少儿广播" group-title="🧸 少儿动画 (477)",阿穆尔河-黑龙江老年少儿广播
 http://satellitepull.cnr.cn/live/wx32hljajgb/playlist.m3u8
-#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",青春动漫
+#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",青春动漫
 http://171.213.220.186:4000/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",青春动漫
+#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",青春动漫
 http://pp.ydcb.top:40000/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (442)",青春动漫
+#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/青春动漫.png" group-title="🧸 少儿动画 (477)",青春动漫
 http://xmzj.f3322.net:8188/udp/239.94.1.34:5140
-#EXTINF:-1 tvg-id="456826" tvg-name="靖天卡通台" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",靖天卡通
+#EXTINF:-1 tvg-id="456826" tvg-name="靖天卡通台" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",靖天卡通
 http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8
-#EXTINF:-1 tvg-name="靖天卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (442)",靖天卡通台
+#EXTINF:-1 tvg-name="靖天卡通台" tvg-logo="https://epg.112114.xyz/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (477)",靖天卡通台
 http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1784702901150
-#EXTINF:-1 tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (442)",靖天卡通台
+#EXTINF:-1 tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (477)",靖天卡通台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=3
-#EXTINF:-1 tvg-id="靖天卡通" tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (442)",靖天卡通台
+#EXTINF:-1 tvg-id="靖天卡通" tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (477)",靖天卡通台
 http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="靖洋卡通NiceBingo" tvg-name="靖洋卡通NiceBingo" tvg-logo="https://live.fanmingming.cn/tv/靖洋卡通NiceBingo.png" group-title="🧸 少儿动画 (442)",靖洋卡通NiceBingo
+#EXTINF:-1 tvg-id="靖洋卡通NiceBingo" tvg-name="靖洋卡通NiceBingo" tvg-logo="https://live.fanmingming.cn/tv/靖洋卡通NiceBingo.png" group-title="🧸 少儿动画 (477)",靖洋卡通NiceBingo
 http://4gtv.cnlive.club/channel/n15c65427/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="靖洋卡通台" tvg-name="靖洋卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E6%B4%8B%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (442)",靖洋卡通台
+#EXTINF:-1 tvg-id="靖洋卡通台" tvg-name="靖洋卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E6%B4%8B%E5%8D%A1%E9%80%9A%E5%8F%B0.png" group-title="🧸 少儿动画 (477)",靖洋卡通台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=3
-#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江少儿.png" group-title="🧸 少儿动画 (442)",黑龙江少儿
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/黑龙江少儿.png" group-title="🧸 少儿动画 (477)",黑龙江少儿
 http://tl.fzcydn.vip:49135/udp/229.58.190.39:5000
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (442)",黑龙江少儿
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF%E9%A2%91%E9%81%93.png" group-title="🧸 少儿动画 (477)",黑龙江少儿
 http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (442)",黑龙江少儿
+#EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 少儿动画 (477)",黑龙江少儿
 http://ls.qingting.fm/live/4972/64k.m3u8
-#EXTINF:-1 tvg-name="黑龙江少儿频道" group-title="🧸 少儿动画 (442)",黑龙江少儿频道
+#EXTINF:-1 tvg-name="黑龙江少儿频道" group-title="🧸 少儿动画 (477)",黑龙江少儿频道
 http://1.56.158.197:4022/rtp/229.58.190.39:5000
-#EXTINF:-1 tvg-name="黑龙江少儿频道" group-title="🧸 少儿动画 (442)",黑龙江少儿频道
+#EXTINF:-1 tvg-name="黑龙江少儿频道" group-title="🧸 少儿动画 (477)",黑龙江少儿频道
 http://1.56.158.197:4022/rtp/229.58.190.124:5000
-#EXTINF:-1 tvg-name="龙华卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (442)",龙华卡通
+#EXTINF:-1 tvg-name="龙华卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png" group-title="🧸 少儿动画 (477)",龙华卡通
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",龙珠全集剧肆
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",龙珠全集剧肆
 https://mursor.ottiptv.cc/huya/16755322
-#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (442)",龙珠全集解贰
+#EXTINF:-1 tvg-id="小猪佩奇" tvg-name="小猪佩奇" tvg-logo="https://epg.112114.xyz/logo/小猪佩奇.png" group-title="🧸 少儿动画 (477)",龙珠全集解贰
 https://mursor.ottiptv.cc/huya/19757963

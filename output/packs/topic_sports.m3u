@@ -1,599 +1,601 @@
 #EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz,https://epgshare01.online/epgshare01/locomotiontv.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 469 条 / 2 组",共 355 台 · 469 条可看 · 更新 12-20
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 470 条 / 2 组",共 356 台 · 470 条可看 · 更新 12-20
 https://epg.pw/stream/52a67a7e9039d1da74047e93f2e80984a72f6c4103046de2f54f89c6b9607514.m3u8
-#EXTINF:-1 tvg-name="[BD]安徽综艺体育" group-title="⚽ 体育赛事 (297)",[BD]安徽综艺体育
+#EXTINF:-1 tvg-name="[BD]安徽综艺体育" group-title="⚽ 体育赛事 (298)",[BD]安徽综艺体育
 https://epg.pw/stream/52a67a7e9039d1da74047e93f2e80984a72f6c4103046de2f54f89c6b9607514.m3u8
-#EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" tvg-name="ACC Digital Network" group-title="⚽ 体育赛事 (297)",ACC Digital Network
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" tvg-name="ACC Digital Network" group-title="⚽ 体育赛事 (298)",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ACCNetwork.us@SD" tvg-name="ACC Network" group-title="⚽ 体育赛事 (297)",ACC Network
+#EXTINF:-1 tvg-id="ACCNetwork.us@SD" tvg-name="ACC Network" group-title="⚽ 体育赛事 (298)",ACC Network
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
-#EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (297)",ACL Cornhole TV
+#EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (298)",ACL Cornhole TV
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
-#EXTINF:-1 tvg-id="2011" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (297)",ACL Cornhole TV
+#EXTINF:-1 tvg-id="2011" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (298)",ACL Cornhole TV
 https://bbb-aclco-freelivesports.otteravision.com/bbb/aclco/aclco.m3u8?partner=freelivesports&channel_name=ACL%20Cornhole%20TV&content_genre=Sport&content_cat=IAB17&content_rating=G&content_language=US&coppa=0&livestream=1&us_privacy=1NYN&gdpr=0&consent=0&cb=1797181244689804&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&ip=103.150.218.78&app_name=Free%20Live%20Sports&app_bundle=freelivesports.tv&app_store_url=&ifa_type=dpid&did=5d01d64ac5b0026957052f0330129fc6&is_lat=1
-#EXTINF:-1 tvg-id="2011" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (297)",ACL Cornhole TV
+#EXTINF:-1 tvg-id="2011" tvg-name="ACL Cornhole TV" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624979787.png" group-title="⚽ 体育赛事 (298)",ACL Cornhole TV
 https://bbb-aclco-freelivesports.otteravision.com/bbb/aclco/aclco.m3u8?partner=freelivesports&channel_name=ACL%20Cornhole%20TV&content_genre=Sport&content_cat=IAB17&content_rating=G&content_language=US&coppa=0&livestream=1&us_privacy=1NYN&gdpr=0&consent=0&cb=1796835649351501&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F155.0.0.0%20Safari%2F537.36&ip=103.150.218.78&app_name=Free%20Live%20Sports&app_bundle=freelivesports.tv&app_store_url=&ifa_type=dpid&did=5d01d64ac5b0026957052f0330129fc6&is_lat=1
-#EXTINF:-1 tvg-id="Action.us" tvg-name="Action" group-title="⚽ 体育赛事 (297)",Action
+#EXTINF:-1 tvg-id="Action.us" tvg-name="Action" group-title="⚽ 体育赛事 (298)",Action
 https://s6host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config8/playlist.m3u8?ads.cdnhost=s6host2.localnow.api.cms.amdvids.com&ads.playbackid=CA2562C7-49B7-48A0-8534-28C127506737&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CA2562C7-49B7-48A0-8534-28C127506737&ads.n4=content_name&ads.v4=WXYZ%20Detroit%20ABC%207&ads.n21=channel_name&ads.v21=WXYZ%20Detroit%20ABC%207&ads.n22=content_livestream&ads.v22=1&ads.n23=device_make&ads.v23=&ads.n24=gpp&ads.v24=&ads.n25=content_provider&ads.v25=scripps_wxyz&ads.n26=device_model&ads.v26=&ads.n27=channel_genre&ads.v27=News&ads.n28=content_producer_name&ads.v28=Scripps%20Media%20INC&ads.n29=ip&ads.v29=187.14.239.54&ads.n30=channel_rating&ads.v30=TV-PG&ads.n31=content_type&ads.v31=channel&ads.n32=channel_brand_id&ads.v32=AMDB012111&ads.n33=us_privacy&ads.v33=1NYY&ads.n34=dnt&ads.v34=&ads.n35=channel_language&ads.v35=en&ads.n36=app_bundle&ads.v36=&ads.n37=did&ads.v37=&ads.n38=channel_title&ads.v38=WXYZ%20Detroit%20ABC%207&ads.n39=url&ads.v39=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n40=pos&ads.v40=midroll&ads.n41=network_name&ads.v41=scripps_wxyz&ads.n42=app_store_url&ads.v42=&ads.n43=w&ads.v43=1920&ads.n44=content_custom_3_param&ads.v44=channel&ads.n45=app_version&ads.v45=0.0.0&ads.n46=channel_id&ads.v46=CA2562C7-49B7-48A0-8534-28C127506737&ads.n47=content_custom_1_param&ads.v47=CA2562C7-49B7-48A0-8534-28C127506737&ads.n48=app_name&ads.v48=&ads.n49=content_custom_2_param&ads.v49=AMDB012111&ads.n50=gpp_sid&ads.v50=&ads.n51=h&ads.v51=1080&ads.n52=ua&ads.v52=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n53=ifa_type&ads.v53=&ads.n54=cust_devicename&ads.v54=desktop_web&ads.n55=device_type&ads.v55=&ads.n56=channel_company_id&ads.v56=AMDP500135&ads.n57=channel_corp&ads.v57=Scripps%20Media%20INC&ads.n58=channel_ext_id&ads.v58=61fade85e750e113411ee9a2
-#EXTINF:-1 tvg-id="Action.us" tvg-name="Action" group-title="⚽ 体育赛事 (297)",Action
+#EXTINF:-1 tvg-id="Action.us" tvg-name="Action" group-title="⚽ 体育赛事 (298)",Action
 https://s4host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/playlist.m3u8?ads.cdnhost=s4host4.localnow.api.cms.amdvids.com&ads.playbackid=A619064E-F526-416F-AAF8-9BD07D44192A&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=A619064E-F526-416F-AAF8-9BD07D44192A&ads.n4=content_name&ads.v4=KTNV%20Las%20Vegas%2C%20NV&ads.n21=pos&ads.v21=midroll&ads.n22=w&ads.v22=1920&ads.n23=content_custom_3_param&ads.v23=channel&ads.n24=app_bundle&ads.v24=&ads.n25=channel_id&ads.v25=A619064E-F526-416F-AAF8-9BD07D44192A&ads.n26=content_custom_1_param&ads.v26=A619064E-F526-416F-AAF8-9BD07D44192A&ads.n27=url&ads.v27=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n28=channel_genre&ads.v28=News&ads.n29=us_privacy&ads.v29=1NYY&ads.n30=app_version&ads.v30=0.0.0&ads.n31=channel_name&ads.v31=KTNV%20Las%20Vegas%2C%20NV&ads.n32=dnt&ads.v32=&ads.n33=did&ads.v33=&ads.n34=content_provider&ads.v34=ktnv&ads.n35=app_name&ads.v35=&ads.n36=network_name&ads.v36=ktnv&ads.n37=channel_company_id&ads.v37=AMDP500135&ads.n38=cust_devicename&ads.v38=desktop_web&ads.n39=device_make&ads.v39=&ads.n40=content_livestream&ads.v40=1&ads.n41=device_model&ads.v41=&ads.n42=h&ads.v42=1080&ads.n43=ifa_type&ads.v43=&ads.n44=content_producer_name&ads.v44=Scripps%20Media%20INC&ads.n45=channel_corp&ads.v45=Scripps%20Media%20INC&ads.n46=ip&ads.v46=187.14.239.54&ads.n47=content_custom_2_param&ads.v47=AMDB012742&ads.n48=app_store_url&ads.v48=&ads.n49=ua&ads.v49=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n50=content_type&ads.v50=channel&ads.n51=channel_title&ads.v51=KTNV%20Las%20Vegas%2C%20NV&ads.n52=gpp&ads.v52=&ads.n53=device_type&ads.v53=&ads.n54=channel_rating&ads.v54=TV-PG&ads.n55=gpp_sid&ads.v55=&ads.n56=channel_language&ads.v56=en&ads.n57=channel_brand_id&ads.v57=AMDB012742&ads.n58=channel_ext_id&ads.v58=6266e753925d9950891cfcc9
-#EXTINF:-1 tvg-id="AlkassEight.qa@SD" tvg-name="Alkass Eight" group-title="⚽ 体育赛事 (297)",Alkass Eight
+#EXTINF:-1 tvg-id="AlkassEight.qa@SD" tvg-name="Alkass Eight" group-title="⚽ 体育赛事 (298)",Alkass Eight
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
-#EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-name="Alkass Five" group-title="⚽ 体育赛事 (297)",Alkass Five
+#EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-name="Alkass Five" group-title="⚽ 体育赛事 (298)",Alkass Five
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
-#EXTINF:-1 tvg-id="AlkassFour.qa@SD" tvg-name="Alkass Four" group-title="⚽ 体育赛事 (297)",Alkass Four
+#EXTINF:-1 tvg-id="AlkassFour.qa@SD" tvg-name="Alkass Four" group-title="⚽ 体育赛事 (298)",Alkass Four
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
-#EXTINF:-1 tvg-id="AlkassNine.qa@SD" tvg-name="Alkass Nine" group-title="⚽ 体育赛事 (297)",Alkass Nine
+#EXTINF:-1 tvg-id="AlkassNine.qa@SD" tvg-name="Alkass Nine" group-title="⚽ 体育赛事 (298)",Alkass Nine
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
-#EXTINF:-1 tvg-id="AlkassOne.qa@SD" tvg-name="Alkass One" group-title="⚽ 体育赛事 (297)",Alkass One
+#EXTINF:-1 tvg-id="AlkassOne.qa@SD" tvg-name="Alkass One" group-title="⚽ 体育赛事 (298)",Alkass One
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-name="Alkass Seven" group-title="⚽ 体育赛事 (297)",Alkass Seven
+#EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-name="Alkass Seven" group-title="⚽ 体育赛事 (298)",Alkass Seven
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD" tvg-name="Alkass SHOOF" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="⚽ 体育赛事 (297)",Alkass SHOOF
+#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD" tvg-name="Alkass SHOOF" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="⚽ 体育赛事 (298)",Alkass SHOOF
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-name="Alkass SHOOF 2" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="⚽ 体育赛事 (297)",Alkass SHOOF 2
+#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-name="Alkass SHOOF 2" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="⚽ 体育赛事 (298)",Alkass SHOOF 2
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF3.qa@SD" tvg-name="Alkass SHOOF 3" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="⚽ 体育赛事 (297)",Alkass SHOOF 3
+#EXTINF:-1 tvg-id="AlkassSHOOF3.qa@SD" tvg-name="Alkass SHOOF 3" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="⚽ 体育赛事 (298)",Alkass SHOOF 3
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
-#EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-name="Alkass Six" group-title="⚽ 体育赛事 (297)",Alkass Six
+#EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-name="Alkass Six" group-title="⚽ 体育赛事 (298)",Alkass Six
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
-#EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-name="Alkass Ten" group-title="⚽ 体育赛事 (297)",Alkass Ten
+#EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-name="Alkass Ten" group-title="⚽ 体育赛事 (298)",Alkass Ten
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
-#EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-name="Alkass Three" group-title="⚽ 体育赛事 (297)",Alkass Three
+#EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-name="Alkass Three" group-title="⚽ 体育赛事 (298)",Alkass Three
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-#EXTINF:-1 tvg-id="AlkassTwo.qa@SD" tvg-name="Alkass Two" group-title="⚽ 体育赛事 (297)",Alkass Two
+#EXTINF:-1 tvg-id="AlkassTwo.qa@SD" tvg-name="Alkass Two" group-title="⚽ 体育赛事 (298)",Alkass Two
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
-#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (297)",American Ninja Warrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (298)",American Ninja Warrior
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
-#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (297)",American Ninja Warrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (298)",American Ninja Warrior
 https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (297)",American Ninja Warrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="⚽ 体育赛事 (298)",American Ninja Warrior
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993042/hls/master.m3u8?ads.afid=405342864&ads.asnw=169843&ads.channelId=99993042&ads.csid=lgchannels_us_nbcuamericanninjawarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99993042&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
-#EXTINF:-1 tvg-id="AmericaSports.ar@SD" tvg-name="America Sports" group-title="⚽ 体育赛事 (297)",America Sports
+#EXTINF:-1 tvg-id="AmericaSports.ar@SD" tvg-name="America Sports" group-title="⚽ 体育赛事 (298)",America Sports
 http://200.50.155.180:8010/play/a0h0d/index.m3u8
-#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" group-title="⚽ 体育赛事 (297)",A Spor
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" group-title="⚽ 体育赛事 (298)",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ru Sport" group-title="⚽ 体育赛事 (297)",Astrahan.Ru Sport
+#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ru Sport" group-title="⚽ 体育赛事 (298)",Astrahan.Ru Sport
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-name="Azteca Deportes Network" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="⚽ 体育赛事 (297)",Azteca Deportes Network
+#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-name="Azteca Deportes Network" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="⚽ 体育赛事 (298)",Azteca Deportes Network
 http://186.33.57.100:8000/play/a1x4/index.m3u8
-#EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="Band Sports" group-title="⚽ 体育赛事 (297)",Band Sports
+#EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="Band Sports" group-title="⚽ 体育赛事 (298)",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-name="beIN Sports 1 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="⚽ 体育赛事 (297)",beIN Sports 1 Turk
+#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-name="beIN Sports 1 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="⚽ 体育赛事 (298)",beIN Sports 1 Turk
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-id="beINSports2Turk.tr@SD" tvg-name="beIN Sports 2 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="⚽ 体育赛事 (297)",beIN Sports 2 Turk
+#EXTINF:-1 tvg-id="beINSports2Turk.tr@SD" tvg-name="beIN Sports 2 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="⚽ 体育赛事 (298)",beIN Sports 2 Turk
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-name="beIN Sports 3 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="⚽ 体育赛事 (297)",beIN Sports 3 Turk
+#EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-name="beIN Sports 3 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="⚽ 体育赛事 (298)",beIN Sports 3 Turk
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="beIN Sports English 1" group-title="⚽ 体育赛事 (297)",beIN Sports English 1
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="beIN Sports English 1" group-title="⚽ 体育赛事 (298)",beIN Sports English 1
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-name="beIN Sports Xtra 3" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="⚽ 体育赛事 (297)",beIN Sports Xtra 3
+#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-name="beIN Sports Xtra 3" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="⚽ 体育赛事 (298)",beIN Sports Xtra 3
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN Sports XTRA en Espanol" group-title="⚽ 体育赛事 (297)",beIN SPORTS XTRA en Espanol
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="beIN Sports XTRA en Espanol" group-title="⚽ 体育赛事 (298)",beIN SPORTS XTRA en Espanol
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 tvg-name="BesTV体育" group-title="⚽ 体育赛事 (297)",BesTV体育
+#EXTINF:-1 tvg-name="BesTV体育" group-title="⚽ 体育赛事 (298)",BesTV体育
 http://1.83.126.168:4022/rtp/239.111.205.23:5140
-#EXTINF:-1 tvg-id="big.12.studios.mirror.3" tvg-name="Big 12 Studios" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Big_12_Studios.png" group-title="⚽ 体育赛事 (297)",Big 12 Studios
+#EXTINF:-1 tvg-id="big.12.studios.mirror.3" tvg-name="Big 12 Studios" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Big_12_Studios.png" group-title="⚽ 体育赛事 (298)",Big 12 Studios
 https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="big.12.studios.com" tvg-name="Big 12 Studios" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/big-12-studios.png" group-title="⚽ 体育赛事 (297)",Big 12 Studios
+#EXTINF:-1 tvg-id="big.12.studios.com" tvg-name="Big 12 Studios" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/big-12-studios.png" group-title="⚽ 体育赛事 (298)",Big 12 Studios
 https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8
-#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network" group-title="⚽ 体育赛事 (297)",CBS Sports Golazo Network
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-name="CBS Sports Golazo Network" group-title="⚽ 体育赛事 (298)",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" group-title="⚽ 体育赛事 (297)",CBS Sports HQ
+#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-name="CBS Sports HQ" group-title="⚽ 体育赛事 (298)",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
-#EXTINF:-1 tvg-id="Chrono.intl" tvg-name="Chrono" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/chrono-d079ab53dc3aff98e736.png" group-title="⚽ 体育赛事 (297)",Chrono
+#EXTINF:-1 tvg-id="Chrono.intl" tvg-name="Chrono" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/chrono-d079ab53dc3aff98e736.png" group-title="⚽ 体育赛事 (298)",Chrono
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" group-title="⚽ 体育赛事 (297)",Claro Sports
+#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" group-title="⚽ 体育赛事 (298)",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" group-title="⚽ 体育赛事 (297)",Claro Sports
+#EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" group-title="⚽ 体育赛事 (298)",Claro Sports
 http://168.196.127.137:6001/play/a08r/index.m3u8
-#EXTINF:-1 tvg-name="CRT文旅体育" group-title="⚽ 体育赛事 (297)",CRT文旅体育
+#EXTINF:-1 tvg-name="CRT文旅体育" group-title="⚽ 体育赛事 (298)",CRT文旅体育
 http://124.235.218.154:8800/rtp/239.37.0.97:5540
-#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="⚽ 体育赛事 (297)",DSports
+#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="⚽ 体育赛事 (298)",DSports
 http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 tvg-name="ELTA体育" group-title="⚽ 体育赛事 (297)",ELTA体育
+#EXTINF:-1 tvg-name="ELTA体育" group-title="⚽ 体育赛事 (298)",ELTA体育
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=8
-#EXTINF:-1 tvg-id="custom.espn3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" group-title="⚽ 体育赛事 (297)",ESPN 3
+#EXTINF:-1 tvg-id="custom.espn3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" group-title="⚽ 体育赛事 (298)",ESPN 3
 http://45.167.1.136:8000/play/a02k
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3 Latin America" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="⚽ 体育赛事 (297)",ESPN 3 Latin America
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3 Latin America" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="⚽ 体育赛事 (298)",ESPN 3 Latin America
 http://38.250.174.39:8199/play/a01l/index.m3u8
-#EXTINF:-1 tvg-id="custom.espn4latinamerica" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-4-latin-america-36fdd20088255ff1effc.png" group-title="⚽ 体育赛事 (297)",ESPN 4
+#EXTINF:-1 tvg-id="custom.espn4latinamerica" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-4-latin-america-36fdd20088255ff1effc.png" group-title="⚽ 体育赛事 (298)",ESPN 4
 http://45.167.1.136:8000/play/a02l
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="⚽ 体育赛事 (297)",ESPN 4 Latin America
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="⚽ 体育赛事 (298)",ESPN 4 Latin America
 http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="custom.espn5latinamerica" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-5-latin-america-9728fabc58979185abf9.png" group-title="⚽ 体育赛事 (297)",ESPN 5
+#EXTINF:-1 tvg-id="custom.espn5latinamerica" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-5-latin-america-9728fabc58979185abf9.png" group-title="⚽ 体育赛事 (298)",ESPN 5
 http://45.167.1.136:8000/play/a04g
-#EXTINF:-1 tvg-id="custom.espn6latinamerica" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-6-latin-america-d2cb135b2b4f86ef5cd3.png" group-title="⚽ 体育赛事 (297)",ESPN 6
+#EXTINF:-1 tvg-id="custom.espn6latinamerica" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-6-latin-america-d2cb135b2b4f86ef5cd3.png" group-title="⚽ 体育赛事 (298)",ESPN 6
 http://45.167.1.136:8000/play/a06d
-#EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" tvg-name="Eurovision Sport" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="⚽ 体育赛事 (297)",Eurovision Sport
+#EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" tvg-name="Eurovision Sport" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="⚽ 体育赛事 (298)",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (297)",FIFA+
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (298)",FIFA+
 https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (297)",FIFA+
+#EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (298)",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (297)",FIFA+
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="⚽ 体育赛事 (298)",FIFA+
 https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
-#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English" tvg-name="FIFA+ Women" group-title="⚽ 体育赛事 (297)",FIFA+ Women
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk@English" tvg-name="FIFA+ Women" group-title="⚽ 体育赛事 (298)",FIFA+ Women
 https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-name="FITE 24/7" group-title="⚽ 体育赛事 (297)",FITE 24/7
+#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-name="FITE 24/7" group-title="⚽ 体育赛事 (298)",FITE 24/7
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-#EXTINF:-1 tvg-id="FloHockey.us@HD" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="⚽ 体育赛事 (297)",FloHockey
+#EXTINF:-1 tvg-id="FloHockey.us@HD" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="⚽ 体育赛事 (298)",FloHockey
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-name="FloRacing" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="⚽ 体育赛事 (297)",FloRacing
+#EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-name="FloRacing" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="⚽ 体育赛事 (298)",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FloRacing" tvg-name="FloRacing" tvg-logo="https://live.fanmingming.cn/tv/FloRacing.png" group-title="⚽ 体育赛事 (297)",FloRacing
+#EXTINF:-1 tvg-id="FloRacing" tvg-name="FloRacing" tvg-logo="https://live.fanmingming.cn/tv/FloRacing.png" group-title="⚽ 体育赛事 (298)",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="FrankenPlus.intl" tvg-name="FrankenPlus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/frankenplus-8e39397c146908d900b9.png" group-title="⚽ 体育赛事 (297)",FrankenPlus
+#EXTINF:-1 tvg-id="FrankenPlus.intl" tvg-name="FrankenPlus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/frankenplus-8e39397c146908d900b9.png" group-title="⚽ 体育赛事 (298)",FrankenPlus
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="FuboSportsNetwork.us@HD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (297)",Fubo Sports Network
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@HD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (298)",Fubo Sports Network
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
-#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (297)",Fubo Sports Network
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (298)",Fubo Sports Network
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (297)",Fubo Sports Network
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-name="Fubo Sports Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-title="⚽ 体育赛事 (298)",Fubo Sports Network
 https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-name="FUEL TV" group-title="⚽ 体育赛事 (297)",FUEL TV
+#EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-name="FUEL TV" group-title="⚽ 体育赛事 (298)",FUEL TV
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@SD" tvg-name="Fuel TV" group-title="⚽ 体育赛事 (297)",FUEL TV
+#EXTINF:-1 tvg-id="FUELTV.pt@SD" tvg-name="Fuel TV" group-title="⚽ 体育赛事 (298)",FUEL TV
 https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-name="Fuel TV" group-title="⚽ 体育赛事 (297)",Fuel TV
+#EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-name="Fuel TV" group-title="⚽ 体育赛事 (298)",Fuel TV
 https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-name="FUEL TV AU" group-title="⚽ 体育赛事 (297)",FUEL TV AU
+#EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-name="FUEL TV AU" group-title="⚽ 体育赛事 (298)",FUEL TV AU
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="FUTV" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" group-title="⚽ 体育赛事 (297)",FUTV
+#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="FUTV" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" group-title="⚽ 体育赛事 (298)",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="FUTV.sports" tvg-name="FUTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futv-22fa666e2fffd17f25fe.png" group-title="⚽ 体育赛事 (297)",FUTV
+#EXTINF:-1 tvg-id="FUTV.sports" tvg-name="FUTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futv-22fa666e2fffd17f25fe.png" group-title="⚽ 体育赛事 (298)",FUTV
 http://45.5.118.152:8000/play/a063/index.m3u8
-#EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-name="Glory Kickboxing Poland" group-title="⚽ 体育赛事 (297)",Glory Kickboxing Poland
+#EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-name="Glory Kickboxing Poland" group-title="⚽ 体育赛事 (298)",Glory Kickboxing Poland
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-name="iHOT爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",iHOT爱体育
+#EXTINF:-1 tvg-name="iHOT爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",iHOT爱体育
 http://171.213.136.47:4022/udp/239.94.1.143:5140
-#EXTINF:-1 tvg-name="iHOT爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",iHOT爱体育
+#EXTINF:-1 tvg-name="iHOT爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",iHOT爱体育
 http://171.213.222.162:8188/udp/239.94.1.143:5140
-#EXTINF:-1 tvg-name="iHOT 爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",iHOT 爱体育
+#EXTINF:-1 tvg-name="iHOT 爱体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/IHOT%E7%88%B1%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",iHOT 爱体育
 http://171.213.216.94:8188/udp/239.94.1.44:5140
-#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV" group-title="⚽ 体育赛事 (297)",Inter TV (Italy)
+#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV" group-title="⚽ 体育赛事 (298)",Inter TV (Italy)
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
-#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (297)",IPTV5体育
+#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (298)",IPTV5体育
 http://27.10.88.111:4022/udp/225.0.4.53:7980
-#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (297)",IPTV5体育
+#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (298)",IPTV5体育
 http://www.wpfhome.cn:5555/rtp/235.254.198.14:1332
-#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (297)",IPTV5体育
+#EXTINF:-1 tvg-name="IPTV5体育" group-title="⚽ 体育赛事 (298)",IPTV5体育
 http://27.10.115.17:4022/udp/225.0.4.53:7980
-#EXTINF:-1 tvg-name="IPTV5足球" group-title="⚽ 体育赛事 (297)",IPTV5足球
+#EXTINF:-1 tvg-name="IPTV5足球" group-title="⚽ 体育赛事 (298)",IPTV5足球
 http://1.203.174.137:8180/rtp/225.1.8.249:4120
-#EXTINF:-1 tvg-name="IPTV5足球" group-title="⚽ 体育赛事 (297)",IPTV5足球
+#EXTINF:-1 tvg-name="IPTV5足球" group-title="⚽ 体育赛事 (298)",IPTV5足球
 http://106.120.39.86:4022/rtp/225.1.8.249:4120
-#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (297)",IPTV体育
+#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (298)",IPTV体育
 http://www.siyao.xin:4000/rtp/225.1.4.168:1220
-#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (297)",IPTV体育
+#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (298)",IPTV体育
 http://nnu.qzz.io:4000/rtp/225.1.4.168:1220
-#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (297)",IPTV体育
+#EXTINF:-1 tvg-name="IPTV体育" group-title="⚽ 体育赛事 (298)",IPTV体育
 http://www.flyju.top:8899/rtp/225.1.4.168:1220
-#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (297)",IPTV台球
+#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (298)",IPTV台球
 http://114.254.34.229:18888/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (297)",IPTV台球
+#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (298)",IPTV台球
 http://www.49156116.xyz:23234/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (297)",IPTV台球
+#EXTINF:-1 tvg-name="IPTV台球" tvg-logo="https://live.fanmingming.cn/tv/IPTV台球.png" group-title="⚽ 体育赛事 (298)",IPTV台球
 http://rt.tunan.tech:7070/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-name="IPTV赛事频道" group-title="⚽ 体育赛事 (297)",IPTV赛事频道
+#EXTINF:-1 tvg-name="IPTV赛事频道" group-title="⚽ 体育赛事 (298)",IPTV赛事频道
 http://168250.xyz:1111/rtp/239.5.1.48:5000
-#EXTINF:-1 tvg-name="IPTV赛事频道" group-title="⚽ 体育赛事 (297)",IPTV赛事频道
+#EXTINF:-1 tvg-name="IPTV赛事频道" group-title="⚽ 体育赛事 (298)",IPTV赛事频道
 http://36.106.104.2:8118/rtp/239.5.1.48:5000
-#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (297)",IPTV足球
+#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (298)",IPTV足球
 http://114.254.34.229:18888/rtp/239.3.1.89:4120
-#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (297)",IPTV足球
+#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (298)",IPTV足球
 http://123.112.181.227:4022/rtp/239.3.1.89:4120
-#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (297)",IPTV足球
+#EXTINF:-1 tvg-name="IPTV足球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV足球.png" group-title="⚽ 体育赛事 (298)",IPTV足球
 http://nas.alber2025.top:8188/rtp/239.3.1.89:4120
-#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" group-title="⚽ 体育赛事 (297)",KTV Sport
+#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" group-title="⚽ 体育赛事 (298)",KTV Sport
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-title="⚽ 体育赛事 (297)",Match! Ultra
+#EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-title="⚽ 体育赛事 (298)",Match! Ultra
 http://45.132.87.69:8080/match/index.m3u8
-#EXTINF:-1 tvg-id="MLB.us@SD" tvg-name="MLB Channel" group-title="⚽ 体育赛事 (297)",MLB
+#EXTINF:-1 tvg-id="MLB.us@SD" tvg-name="MLB Channel" group-title="⚽ 体育赛事 (298)",MLB
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" group-title="⚽ 体育赛事 (297)",MMA-TV.com
+#EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" group-title="⚽ 体育赛事 (298)",MMA-TV.com
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 tvg-id="1945" tvg-name="More U" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624874032.png" group-title="⚽ 体育赛事 (297)",More U
+#EXTINF:-1 tvg-id="1945" tvg-name="More U" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784624874032.png" group-title="⚽ 体育赛事 (298)",More U
 https://wurlbesteverchannels.global.transmit.live/hls/6aea51443c0b1dd7493e0245/playlist.m3u8?ads.wurl_channel=881&ads.wurl_name=MoreU&ads.channel_name=More%20U&ads.content_genre=Sport&ads.ic=IAB17&ads.rating=PG&ads.language=US&ads.coppa=0&ads.content_livestream=1&ads.us_privacy=1NYN&ads.gdpr=0&ads.consent=0&ads.app_name=Free%20Live%20Sports&ads.app_bundle=freelivesports.tv&ads.app_store_url=&ads.ifa_type=dpid&ads.device_id=5d01d64ac5b0026957052f0330129fc6&ads.dnt=1
-#EXTINF:-1 tvg-id="MovistarDeportes.pe@SD" tvg-name="Movistar Deportes" group-title="⚽ 体育赛事 (297)",Movistar Deportes
+#EXTINF:-1 tvg-id="MovistarDeportes.pe@SD" tvg-name="Movistar Deportes" group-title="⚽ 体育赛事 (298)",Movistar Deportes
 http://186.33.57.100:8000/play/a2m7/index.m3u8
-#EXTINF:-1 tvg-id="MpiraTV.mw@SD" tvg-name="Mpira TV" group-title="⚽ 体育赛事 (297)",Mpira TV
+#EXTINF:-1 tvg-id="MpiraTV.mw@SD" tvg-name="Mpira TV" group-title="⚽ 体育赛事 (298)",Mpira TV
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
-#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="⚽ 体育赛事 (297)",NBA TV
+#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="⚽ 体育赛事 (298)",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="⚽ 体育赛事 (297)",NBA TV
+#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="⚽ 体育赛事 (298)",NBA TV
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="美国NBC体育" group-title="⚽ 体育赛事 (297)",NBC Sports
+#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="美国NBC体育" group-title="⚽ 体育赛事 (298)",NBC Sports
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="NBC Sports NOW" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nbc-sports-now-48667e2ba4.png" group-title="⚽ 体育赛事 (297)",NBC Sports NOW
+#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="NBC Sports NOW" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nbc-sports-now-48667e2ba4.png" group-title="⚽ 体育赛事 (298)",NBC Sports NOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="NBC Sports NOW" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nbc-sports-now-48667e2ba4.png" group-title="⚽ 体育赛事 (297)",NBC Sports Now
+#EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-name="NBC Sports NOW" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nbc-sports-now-48667e2ba4.png" group-title="⚽ 体育赛事 (298)",NBC Sports Now
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (297)",NewTV睛彩篮球
+#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (298)",NewTV睛彩篮球
 http://38.75.136.137:98/gslb/dsdqpub/jclq.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (297)",NewTV睛彩篮球
+#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (298)",NewTV睛彩篮球
 http://38.75.136.137:98/gslb/dsdqbv/jclq.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (297)",NewTV睛彩篮球
+#EXTINF:-1 tvg-name="NewTV睛彩篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/睛彩篮球.png" group-title="⚽ 体育赛事 (298)",NewTV睛彩篮球
 http://107.150.60.122/live/jclq.m3u8
-#EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-name="NFL Channel" group-title="⚽ 体育赛事 (297)",NFL Channel
+#EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-name="NFL Channel" group-title="⚽ 体育赛事 (298)",NFL Channel
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-name="NHL Network" group-title="⚽ 体育赛事 (297)",NHL Network
+#EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-name="NHL Network" group-title="⚽ 体育赛事 (298)",NHL Network
 https://nhl-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NHRATV.us@SD" tvg-name="NHRA TV" group-title="⚽ 体育赛事 (297)",NHRA TV
+#EXTINF:-1 tvg-id="NHRATV.us@SD" tvg-name="NHRA TV" group-title="⚽ 体育赛事 (298)",NHRA TV
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
-#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" group-title="⚽ 体育赛事 (297)",Pac-12 Insider
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" group-title="⚽ 体育赛事 (298)",Pac-12 Insider
 https://pac12-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" group-title="⚽ 体育赛事 (297)",Pac 12 Insider
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" group-title="⚽ 体育赛事 (298)",Pac 12 Insider
 https://pac12-roku-us.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" group-title="⚽ 体育赛事 (297)",Pac 12 Insider
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" group-title="⚽ 体育赛事 (298)",Pac 12 Insider
 https://pac12-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PBRRidePass.us@SD" tvg-name="PBR Ride Pass" group-title="⚽ 体育赛事 (297)",PBR RidePass
+#EXTINF:-1 tvg-id="PBRRidePass.us@SD" tvg-name="PBR Ride Pass" group-title="⚽ 体育赛事 (298)",PBR RidePass
 https://amg17573-pbr-amg17573c1-vizio-us-6909.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PGATour.us@SD" tvg-name="PGA Tour" group-title="⚽ 体育赛事 (297)",PGA Tour
+#EXTINF:-1 tvg-id="PGATour.us@SD" tvg-name="PGA Tour" group-title="⚽ 体育赛事 (298)",PGA Tour
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="PickleballTV.us" tvg-name="Pickleball TV" tvg-logo="https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg" group-title="⚽ 体育赛事 (297)",Pickleball TV
+#EXTINF:-1 tvg-id="PickleballTV.us" tvg-name="Pickleball TV" tvg-logo="https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg" group-title="⚽ 体育赛事 (298)",Pickleball TV
 https://s11host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host4.localnow.api.cms.amdvids.com&ads.playbackid=CCC9932C-997F-4E2D-893B-0345D1BC1DC8&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=CCC9932C-997F-4E2D-893B-0345D1BC1DC8&ads.n4=content_name&ads.v4=PickleballTV&ads.n21=ifa_type&ads.v21=&ads.n22=gpp_sid&ads.v22=&ads.n23=channel_genre&ads.v23=Sports&ads.n24=device_type&ads.v24=&ads.n25=h&ads.v25=1080&ads.n26=did&ads.v26=&ads.n27=ip&ads.v27=187.14.239.54&ads.n28=device_model&ads.v28=&ads.n29=content_livestream&ads.v29=1&ads.n30=content_producer_name&ads.v30=The%20Tennis%20Channel%20LLC&ads.n31=channel_ext_id&ads.v31=&ads.n32=w&ads.v32=1920&ads.n33=pos&ads.v33=midroll&ads.n34=content_provider&ads.v34=pickleball-tv&ads.n35=content_custom_1_param&ads.v35=CCC9932C-997F-4E2D-893B-0345D1BC1DC8&ads.n36=channel_id&ads.v36=CCC9932C-997F-4E2D-893B-0345D1BC1DC8&ads.n37=content_type&ads.v37=channel&ads.n38=app_name&ads.v38=&ads.n39=content_custom_3_param&ads.v39=channel&ads.n40=us_privacy&ads.v40=1NYY&ads.n41=ua&ads.v41=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n42=channel_corp&ads.v42=The%20Tennis%20Channel%20LLC&ads.n43=channel_name&ads.v43=PickleballTV&ads.n44=channel_title&ads.v44=PickleballTV&ads.n45=url&ads.v45=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n46=app_store_url&ads.v46=&ads.n47=app_version&ads.v47=0.0.0&ads.n48=channel_rating&ads.v48=TV-PG&ads.n49=cust_devicename&ads.v49=desktop_web&ads.n50=channel_brand_id&ads.v50=AMDB013499&ads.n51=dnt&ads.v51=&ads.n52=app_bundle&ads.v52=&ads.n53=channel_language&ads.v53=en&ads.n54=device_make&ads.v54=&ads.n55=network_name&ads.v55=pickleball-tv&ads.n56=content_custom_2_param&ads.v56=AMDB013499&ads.n57=channel_company_id&ads.v57=AMDP500547&ads.n58=gpp&ads.v58=
-#EXTINF:-1 tvg-id="PlutoTVSport.se@DK" tvg-name="Pluto TV Sport (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="⚽ 体育赛事 (297)",Pluto TV Sport (Sweden) DK
+#EXTINF:-1 tvg-id="PlutoTVSport.se@DK" tvg-name="Pluto TV Sport (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="⚽ 体育赛事 (298)",Pluto TV Sport (Sweden) DK
 https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
-#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-name="Premier Sports" group-title="⚽ 体育赛事 (297)",Premier Sports
+#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-name="Premier Sports" group-title="⚽ 体育赛事 (298)",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="PremierSports2.ph@SD" tvg-name="Premier Sports 2" group-title="⚽ 体育赛事 (297)",Premier Sports 2
+#EXTINF:-1 tvg-id="PremierSports2.ph@SD" tvg-name="Premier Sports 2" group-title="⚽ 体育赛事 (298)",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="RACERInternational.pl@FAST" tvg-name="RACER International" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="⚽ 体育赛事 (297)",RACER International
+#EXTINF:-1 tvg-id="RACERInternational.pl@FAST" tvg-name="RACER International" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="⚽ 体育赛事 (298)",RACER International
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (297)",Racer Network
+#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (298)",Racer Network
 https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
-#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (297)",Racer Network
+#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (298)",Racer Network
 https://amg00378-mavtv-amg00378c2-samsung-nz-1791.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (297)",Racer Network
+#EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="⚽ 体育赛事 (298)",Racer Network
 https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="RallyTV.us@SD" tvg-name="Rally TV" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="⚽ 体育赛事 (297)",Rally TV
+#EXTINF:-1 tvg-id="RallyTV.us@SD" tvg-name="Rally TV" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="⚽ 体育赛事 (298)",Rally TV
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
-#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-name="Real Madrid TV English" group-title="⚽ 体育赛事 (297)",Real Madrid TV English
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-name="Real Madrid TV English" group-title="⚽ 体育赛事 (298)",Real Madrid TV English
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-id="RightNowTV.us" tvg-name="Right Now TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8rWZ8kofdRtH5CJ-BobD1pdpwVAq8COHt6Q&s" group-title="⚽ 体育赛事 (297)",Right Now TV
+#EXTINF:-1 tvg-id="RightNowTV.us" tvg-name="Right Now TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8rWZ8kofdRtH5CJ-BobD1pdpwVAq8COHt6Q&s" group-title="⚽ 体育赛事 (298)",Right Now TV
 https://s10host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config12/watn/24x7/index.m3u8?vendor=LocalNow&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&device_devicetype=desktop_web&height=1080&ads.cdnhost=s10host2.localnow.api.cms.amdvids.com&ads.playbackid=DC3838A8-3B16-44FB-BB97-6DEB618707CE&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=DC3838A8-3B16-44FB-BB97-6DEB618707CE&ads.n4=content_name&ads.v4=WATN%20WLMT%20Memphis%20TN&ads.n21=content_livestream&ads.v21=1&ads.n22=app_name&ads.v22=&ads.n23=channel_id&ads.v23=DC3838A8-3B16-44FB-BB97-6DEB618707CE&ads.n24=gpp&ads.v24=&ads.n25=pos&ads.v25=midroll&ads.n26=content_custom_3_param&ads.v26=channel&ads.n27=channel_brand_id&ads.v27=AMDB013628&ads.n28=did&ads.v28=&ads.n29=url&ads.v29=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n30=device_type&ads.v30=&ads.n31=channel_genre&ads.v31=News&ads.n32=h&ads.v32=1080&ads.n33=w&ads.v33=1920&ads.n34=content_provider&ads.v34=watn-memphis&ads.n35=ip&ads.v35=187.14.239.54&ads.n36=app_version&ads.v36=0.0.0&ads.n37=app_store_url&ads.v37=&ads.n38=content_custom_1_param&ads.v38=DC3838A8-3B16-44FB-BB97-6DEB618707CE&ads.n39=channel_language&ads.v39=en&ads.n40=content_custom_2_param&ads.v40=AMDB013628&ads.n41=content_type&ads.v41=channel&ads.n42=device_make&ads.v42=&ads.n43=dnt&ads.v43=&ads.n44=ua&ads.v44=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n45=app_bundle&ads.v45=&ads.n46=channel_company_id&ads.v46=AMDP500555&ads.n47=channel_ext_id&ads.v47=&ads.n48=device_model&ads.v48=&ads.n49=cust_devicename&ads.v49=desktop_web&ads.n50=gpp_sid&ads.v50=&ads.n51=channel_title&ads.v51=WATN%20WLMT%20Memphis%20TN&ads.n52=channel_rating&ads.v52=TV-PG&ads.n53=network_name&ads.v53=watn-memphis&ads.n54=channel_corp&ads.v54=Tegna%20INC&ads.n55=us_privacy&ads.v55=1NYY&ads.n56=ifa_type&ads.v56=&ads.n57=channel_name&ads.v57=WATN%20WLMT%20Memphis%20TN&ads.n58=content_producer_name&ads.v58=Tegna%20INC
-#EXTINF:-1 tvg-id="RockEntertainmentSportsNetwork.us" tvg-name="Rock Entertainment Sports Network" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383/3-1x1.png" group-title="⚽ 体育赛事 (297)",Rock Entertainment Sports Network
+#EXTINF:-1 tvg-id="RockEntertainmentSportsNetwork.us" tvg-name="Rock Entertainment Sports Network" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383/3-1x1.png" group-title="⚽ 体育赛事 (298)",Rock Entertainment Sports Network
 https://s9host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/playlist.m3u8?ads.cdnhost=s9host1.localnow.api.cms.amdvids.com&ads.playbackid=4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383&ads.n4=content_name&ads.v4=KMPH%20Fresno%20CA&ads.n21=pos&ads.v21=midroll&ads.n22=channel_genre&ads.v22=News&ads.n23=channel_title&ads.v23=KMPH%20Fresno%20CA&ads.n24=content_livestream&ads.v24=1&ads.n25=channel_language&ads.v25=en&ads.n26=h&ads.v26=1080&ads.n27=app_name&ads.v27=&ads.n28=content_custom_3_param&ads.v28=channel&ads.n29=cust_devicename&ads.v29=desktop_web&ads.n30=ifa_type&ads.v30=&ads.n31=channel_name&ads.v31=KMPH%20Fresno%20CA&ads.n32=device_make&ads.v32=&ads.n33=network_name&ads.v33=kmph-fresno&ads.n34=app_store_url&ads.v34=&ads.n35=channel_corp&ads.v35=Sinclair%20Television%20Group%20INC&ads.n36=channel_company_id&ads.v36=AMDP500539&ads.n37=channel_brand_id&ads.v37=AMDB013462&ads.n38=channel_rating&ads.v38=TV-PG&ads.n39=dnt&ads.v39=&ads.n40=device_type&ads.v40=&ads.n41=did&ads.v41=&ads.n42=channel_id&ads.v42=4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383&ads.n43=content_custom_1_param&ads.v43=4CDF9FF1-C4B9-4DE1-8D35-22FFD7BEA383&ads.n44=w&ads.v44=1920&ads.n45=app_version&ads.v45=0.0.0&ads.n46=content_type&ads.v46=channel&ads.n47=ip&ads.v47=187.14.239.54&ads.n48=app_bundle&ads.v48=&ads.n49=gpp_sid&ads.v49=&ads.n50=url&ads.v50=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n51=device_model&ads.v51=&ads.n52=ua&ads.v52=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n53=content_provider&ads.v53=kmph-fresno&ads.n54=gpp&ads.v54=&ads.n55=channel_ext_id&ads.v55=&ads.n56=us_privacy&ads.v56=1NYY&ads.n57=content_custom_2_param&ads.v57=AMDB013462&ads.n58=content_producer_name&ads.v58=Sinclair%20Television%20Group%20INC
-#EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-name="Setanta Sports+ Georgia" group-title="⚽ 体育赛事 (297)",Setanta Sports+ Georgia
+#EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-name="Setanta Sports+ Georgia" group-title="⚽ 体育赛事 (298)",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-name="Sky Sport Max" group-title="⚽ 体育赛事 (297)",Sky Sport Max
+#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-name="Sky Sport Max" group-title="⚽ 体育赛事 (298)",Sky Sport Max
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
-#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-name="Sky Sport Moto GP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="⚽ 体育赛事 (297)",Sky Sport Moto GP
+#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-name="Sky Sport Moto GP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="⚽ 体育赛事 (298)",Sky Sport Moto GP
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
-#EXTINF:-1 tvg-id="skysports1.nz" tvg-name="SKY SPORTS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png" group-title="⚽ 体育赛事 (297)",SKY SPORTS
+#EXTINF:-1 tvg-id="skysports1.nz" tvg-name="SKY SPORTS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png" group-title="⚽ 体育赛事 (298)",SKY SPORTS
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/581307.ts
-#EXTINF:-1 tvg-id="Sports Fishing TV" tvg-name="Sport Fishing TV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/Sports Fishing TV.png" group-title="⚽ 体育赛事 (297)",Sports Fishing TV
+#EXTINF:-1 tvg-id="Sports Fishing TV" tvg-name="Sport Fishing TV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/Sports Fishing TV.png" group-title="⚽ 体育赛事 (298)",Sports Fishing TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
-#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (297)",SportsGrid
+#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (298)",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (297)",SportsGrid
+#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (298)",SportsGrid
 https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8
-#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (297)",SportsGrid
+#EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" group-title="⚽ 体育赛事 (298)",SportsGrid
 https://sportsgrid-plex.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Stadium.us@SD" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (297)",Stadium
+#EXTINF:-1 tvg-id="Stadium.us@SD" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (298)",Stadium
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="2065" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (297)",Stadium
+#EXTINF:-1 tvg-id="2065" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (298)",Stadium
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00585-sportstribaltv-stadium-sportstribal/playlist.m3u8?channel_name=Stadium&content_genre=Sport&ic=IAB17&rating=PG&language=US&coppa=0&content_livestream=1&us_privacy=1NYN&gdpr=0&gdpr_consent=0&cb=1796835649493403&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F155.0.0.0%20Safari%2F537.36&ip=103.150.218.78&dnt=1&app_name=Free%20Live%20Sports&app_bundle=freelivesports.tv&app_store_url=&ifa_type=dpid&did=5d01d64ac5b0026957052f0330129fc6&lmt=1
-#EXTINF:-1 tvg-id="2065" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (297)",Stadium
+#EXTINF:-1 tvg-id="2065" tvg-name="Stadium" tvg-logo="https://gizmeon.mdc.akamaized.net/thumbnails/fastchannel/1784625059566.png" group-title="⚽ 体育赛事 (298)",Stadium
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00585-sportstribaltv-stadium-sportstribal/playlist.m3u8?channel_name=Stadium&content_genre=Sport&ic=IAB17&rating=PG&language=US&coppa=0&content_livestream=1&us_privacy=1NYN&gdpr=0&gdpr_consent=0&cb=1797354048204765&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&ip=103.150.218.78&dnt=1&app_name=Free%20Live%20Sports&app_bundle=freelivesports.tv&app_store_url=&ifa_type=dpid&did=5d01d64ac5b0026957052f0330129fc6&lmt=1
-#EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="⚽ 体育赛事 (297)",Star Sports Khel
+#EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-title="⚽ 体育赛事 (298)",Star Sports Khel
 http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="⚽ 体育赛事 (297)",Strongman Champions League
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="⚽ 体育赛事 (298)",Strongman Champions League
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/strongman-champions-league-ebb0bbbbb3.png" group-title="⚽ 体育赛事 (297)",Strongman Champions League
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/strongman-champions-league-ebb0bbbbb3.png" group-title="⚽ 体育赛事 (298)",Strongman Champions League
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SUPER体育台" tvg-name="SUPER体育台" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/SUPER体育台.png" group-title="⚽ 体育赛事 (297)",SUPER体育台
+#EXTINF:-1 tvg-id="SUPER体育台" tvg-name="SUPER体育台" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/SUPER体育台.png" group-title="⚽ 体育赛事 (298)",SUPER体育台
 http://ksyun-hdllive.miglass.mi.com/live/36yy9cmrbaqextgf6r3kgcbke6uex9xxvs37nkqw4hurgdcgdafezcf66am7.flv
-#EXTINF:-1 tvg-id="talkSPORT.uk@SD" tvg-name="talkSPORT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="⚽ 体育赛事 (297)",talkSPORT
+#EXTINF:-1 tvg-id="talkSPORT.uk@SD" tvg-name="talkSPORT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="⚽ 体育赛事 (298)",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="tennis.com" tvg-name="Tennis+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png" group-title="⚽ 体育赛事 (297)",Tennis+
+#EXTINF:-1 tvg-id="tennis.com" tvg-name="Tennis+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png" group-title="⚽ 体育赛事 (298)",Tennis+
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" tvg-name="The Cowboy Channel Canada" group-title="⚽ 体育赛事 (297)",The Cowboy Channel Canada
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca@SD" tvg-name="The Cowboy Channel Canada" group-title="⚽ 体育赛事 (298)",The Cowboy Channel Canada
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="tigo.sports" tvg-name="TigoSports+" group-title="⚽ 体育赛事 (297)",Tigo Sports+
+#EXTINF:-1 tvg-id="tigo.sports" tvg-name="TigoSports+" group-title="⚽ 体育赛事 (298)",Tigo Sports+
 http://45.170.130.224:8000/play/a04i/index.m3u8
-#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sports Stars" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-sport.png" group-title="⚽ 体育赛事 (297)",Trace Sports Stars
+#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sports Stars" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-sport.png" group-title="⚽ 体育赛事 (298)",Trace Sports Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sports Stars" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/TRACESportStars.png" group-title="⚽ 体育赛事 (297)",Trace Sports Stars
+#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sports Stars" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/TRACESportStars.png" group-title="⚽ 体育赛事 (298)",Trace Sports Stars
 https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceSportsStars" tvg-name="Trace Sports Stars" tvg-logo="https://live.zbds.top/logo/TraceSportsStars.png" group-title="⚽ 体育赛事 (297)",Trace Sports Stars
+#EXTINF:-1 tvg-id="TraceSportsStars" tvg-name="Trace Sports Stars" tvg-logo="https://live.zbds.top/logo/TraceSportsStars.png" group-title="⚽ 体育赛事 (298)",Trace Sports Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="⚽ 体育赛事 (297)",TSN The Ocho
+#EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="⚽ 体育赛事 (298)",TSN The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-name="T Sports (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="⚽ 体育赛事 (297)",T Sports (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)
+#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-name="T Sports (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="⚽ 体育赛事 (298)",T Sports (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-name="TVS Boxing" group-title="⚽ 体育赛事 (297)",TVS Boxing
+#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-name="TVS Boxing" group-title="⚽ 体育赛事 (298)",TVS Boxing
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
-#EXTINF:-1 tvg-id="ufc.mirror.2" tvg-name="美国UFC" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ufc.png" group-title="⚽ 体育赛事 (297)",UFC
+#EXTINF:-1 tvg-id="ufc.mirror.2" tvg-name="美国UFC" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ufc.png" group-title="⚽ 体育赛事 (298)",UFC
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-name="Unbeaten" group-title="⚽ 体育赛事 (297)",Unbeaten
+#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-name="Unbeaten" group-title="⚽ 体育赛事 (298)",Unbeaten
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
-#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-name="Unbeaten" group-title="⚽ 体育赛事 (297)",Unbeaten
+#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-name="Unbeaten" group-title="⚽ 体育赛事 (298)",Unbeaten
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" group-title="⚽ 体育赛事 (297)",V Sport Motor
+#EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" group-title="⚽ 体育赛事 (298)",V Sport Motor
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
-#EXTINF:-1 tvg-id="VSportVinter.se@SD" tvg-name="V Sport Vinter" group-title="⚽ 体育赛事 (297)",V Sport Vinter
+#EXTINF:-1 tvg-id="VSportVinter.se@SD" tvg-name="V Sport Vinter" group-title="⚽ 体育赛事 (298)",V Sport Vinter
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
-#EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="⚽ 体育赛事 (297)",Willow Sports
+#EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="⚽ 体育赛事 (298)",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-#EXTINF:-1 tvg-id="WillowSports.us@HD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="⚽ 体育赛事 (297)",Willow Sports
+#EXTINF:-1 tvg-id="WillowSports.us@HD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="⚽ 体育赛事 (298)",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" group-title="⚽ 体育赛事 (297)",World Poker Tour
+#EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" group-title="⚽ 体育赛事 (298)",World Poker Tour
 https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@Poland" tvg-name="World Poker Tour Poland" group-title="⚽ 体育赛事 (297)",World Poker Tour Poland
+#EXTINF:-1 tvg-id="WorldPokerTour.us@Poland" tvg-name="World Poker Tour Poland" group-title="⚽ 体育赛事 (298)",World Poker Tour Poland
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
-#EXTINF:-1 tvg-id="WorldPokerTour.us@UK" tvg-name="World Poker Tour UK" group-title="⚽ 体育赛事 (297)",World Poker Tour UK
+#EXTINF:-1 tvg-id="WorldPokerTour.us@UK" tvg-name="World Poker Tour UK" group-title="⚽ 体育赛事 (298)",World Poker Tour UK
 https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="wwe.superstar.central.com" tvg-name="WWE Superstar Central" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wwe-superstar-central-2c9ca1325e.png" group-title="⚽ 体育赛事 (297)",WWE Superstar Central
+#EXTINF:-1 tvg-id="wwe.superstar.central.com" tvg-name="WWE Superstar Central" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wwe-superstar-central-2c9ca1325e.png" group-title="⚽ 体育赛事 (298)",WWE Superstar Central
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-name="XFC TV" group-title="⚽ 体育赛事 (297)",XFC TV
+#EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-name="XFC TV" group-title="⚽ 体育赛事 (298)",XFC TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
-#EXTINF:-1 tvg-id="Xtrem Sports" tvg-name="Xtrem Sports" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/Xtrem Sports.png" group-title="⚽ 体育赛事 (297)",Xtrem Sports
+#EXTINF:-1 tvg-id="Xtrem Sports" tvg-name="Xtrem Sports" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/Xtrem Sports.png" group-title="⚽ 体育赛事 (298)",Xtrem Sports
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-#EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-name="YourTime TV" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" group-title="⚽ 体育赛事 (297)",YourTime TV
+#EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-name="YourTime TV" tvg-logo="https://wsrv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" group-title="⚽ 体育赛事 (298)",YourTime TV
 https://live.yourtime.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/五星体育.png" group-title="⚽ 体育赛事 (297)",上海五星体育
+#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/五星体育.png" group-title="⚽ 体育赛事 (298)",上海五星体育
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.58:5140
-#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",上海五星体育
+#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",上海五星体育
 http://180.154.73.187:58888/rtp/233.18.204.6:5140
-#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/五星体育.png" group-title="⚽ 体育赛事 (297)",上海五星体育
+#EXTINF:-1 tvg-name="上海五星体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/五星体育.png" group-title="⚽ 体育赛事 (298)",上海五星体育
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.6:5140
-#EXTINF:-1 tvg-id="29" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",五星体育
+#EXTINF:-1 tvg-id="29" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",五星体育
 http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="19" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",五星体育
+#EXTINF:-1 tvg-id="19" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",五星体育
 http://192.151.150.154/live/wxtyhd.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",五星体育
+#EXTINF:-1 tvg-id="20" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",五星体育
 http://198.204.228.26/live/wxtyhd.m3u8
-#EXTINF:-1 tvg-id="体育片系列" tvg-name="体育片系列" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/体育片系列.png" group-title="⚽ 体育赛事 (297)",体育片系列
+#EXTINF:-1 tvg-id="体育片系列" tvg-name="体育片系列" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/体育片系列.png" group-title="⚽ 体育赛事 (298)",体育片系列
 https://huyazhibo.de5.net/?id=23864480
-#EXTINF:-1 tvg-name="体育电影轮播" group-title="⚽ 体育赛事 (297)",体育电影轮播
+#EXTINF:-1 tvg-name="体育电影轮播" group-title="⚽ 体育赛事 (298)",体育电影轮播
 https://live.metshop.top/huya/23864480
-#EXTINF:-1 tvg-name="动物搏击赛" group-title="⚽ 体育赛事 (297)",动物搏击赛
+#EXTINF:-1 tvg-name="动物搏击赛" group-title="⚽ 体育赛事 (298)",动物搏击赛
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/22ef116331af49a782d42488e396837e/1200.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",劲爆体育
+#EXTINF:-1 tvg-id="3" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",劲爆体育
 http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="12" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",劲爆体育
+#EXTINF:-1 tvg-id="12" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",劲爆体育
 http://204.12.221.218:8181/3m1080p/jbtyhd.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",劲爆体育
+#EXTINF:-1 tvg-id="4" tvg-name="劲爆体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",劲爆体育
 http://107.150.60.122/live/jbtyhd.m3u8
-#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (297)",北京体育
+#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (298)",北京体育
 http://192.151.150.154/live/btv6.m3u8
-#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (297)",北京体育
+#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (298)",北京体育
 http://38.75.136.137:98/gslb/dsdqbv/btv6.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (297)",北京体育
+#EXTINF:-1 tvg-name="北京体育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/北京体育.png" group-title="⚽ 体育赛事 (298)",北京体育
 http://198.204.228.26/live/btv6.m3u8
-#EXTINF:-1 tvg-id="北京体育休闲" tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",北京体育休闲
+#EXTINF:-1 tvg-id="北京体育休闲" tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",北京体育休闲
 http://123.117.173.7:8118/rtp/239.3.1.243:8000
-#EXTINF:-1 tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",北京体育休闲
+#EXTINF:-1 tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",北京体育休闲
 http://123.112.210.241:4022/udp/239.3.1.243:8000
-#EXTINF:-1 tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",北京体育休闲
+#EXTINF:-1 tvg-name="北京体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",北京体育休闲
 http://123.112.181.227:4022/rtp/239.3.1.243:8000
-#EXTINF:-1 tvg-name="台球" group-title="⚽ 体育赛事 (297)",台球
+#EXTINF:-1 tvg-name="台球" group-title="⚽ 体育赛事 (298)",台球
 http://111.113.88.183:2000/rtp/239.121.4.194:9148
-#EXTINF:-1 tvg-id="1" tvg-name="吉林篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林篮球.png" group-title="⚽ 体育赛事 (297)",吉林篮球
+#EXTINF:-1 tvg-id="1" tvg-name="吉林篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林篮球.png" group-title="⚽ 体育赛事 (298)",吉林篮球
 http://124.235.218.154:8800/rtp/239.37.0.216:5540
-#EXTINF:-1 tvg-name="吉林篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林篮球.png" group-title="⚽ 体育赛事 (297)",吉林篮球
+#EXTINF:-1 tvg-name="吉林篮球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/吉林篮球.png" group-title="⚽ 体育赛事 (298)",吉林篮球
 http://124.235.218.154:8800/rtp/239.37.0.212:5540
-#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (297)",呼和浩特足球
+#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (298)",呼和浩特足球
 http://s.zssss.eu.org:888/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (297)",呼和浩特足球
+#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (298)",呼和浩特足球
 http://pp.ydcb.top:40000/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (297)",呼和浩特足球
+#EXTINF:-1 tvg-name="呼和浩特足球" group-title="⚽ 体育赛事 (298)",呼和浩特足球
 http://111.113.88.183:2000/rtp/239.121.4.193:9142
-#EXTINF:-1 tvg-logo="https://epg-1.iill.top/logo/咪咕.png" group-title="⚽ 体育赛事 (297)",咪咕视频 4K
+#EXTINF:-1 tvg-logo="https://epg-1.iill.top/logo/咪咕.png" group-title="⚽ 体育赛事 (298)",咪咕视频 4K
 http://gslbserv.itv.cmvideo.cn:80/3000000010000005180/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989
-#EXTINF:-1 tvg-name="哈拉少足球" tvg-logo="https://huyaimg.msstatic.com/avatar/1081/d0/9d191034257f73ff6c768db74283a9_180_135.jpg?1718967329" group-title="⚽ 体育赛事 (297)",哈拉少足球
+#EXTINF:-1 tvg-name="哈拉少足球" tvg-logo="https://huyaimg.msstatic.com/avatar/1081/d0/9d191034257f73ff6c768db74283a9_180_135.jpg?1718967329" group-title="⚽ 体育赛事 (298)",哈拉少足球
 https://lunbo.ottiptv.cc/huya/29982619
-#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (297)",哒啵赛事
+#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (298)",哒啵赛事
 http://yanshifen.top:8889/udp/239.77.0.186:5146
-#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (297)",哒啵赛事
+#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (298)",哒啵赛事
 http://www.tyio.cc:8188/udp/239.77.0.185:5146
-#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (297)",哒啵赛事
+#EXTINF:-1 tvg-name="哒啵赛事" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%93%92%E5%95%B5%E8%B5%9B%E4%BA%8B.png" group-title="⚽ 体育赛事 (298)",哒啵赛事
 http://yanshifen.top:8889/udp/239.77.0.185:5146
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (297)",四川文旅体育
+#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (298)",四川文旅体育
 http://171.213.211.39:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (297)",四川文旅体育
+#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (298)",四川文旅体育
 http://171.213.222.162:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (297)",四川文旅体育
+#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E5%B7%9D%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="⚽ 体育赛事 (298)",四川文旅体育
 http://171.213.214.157:8188/udp/239.94.0.71:5140
-#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育
+#EXTINF:-1 tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育
 http://107.150.60.122/live/tjtv5.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="天津体育" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育
+#EXTINF:-1 tvg-id="2" tvg-name="天津体育" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育
 http://173.208.212.130:8181/720p/tjtv5.m3u8
-#EXTINF:-1 tvg-id="8" tvg-name="天津体育" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育
+#EXTINF:-1 tvg-id="8" tvg-name="天津体育" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育
 http://173.208.212.130:8181/1080p/tjtv5.m3u8
-#EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育频道
+#EXTINF:-1 tvg-name="天津体育频道" tvg-logo="./pic/logos天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育频道
 http://36.106.104.2:8118/rtp/239.5.1.3:5000
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育频道
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育频道
 http://60.30.67.44:8834/rtp/225.1.1.122:5002
-#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" group-title="⚽ 体育赛事 (297)",天津体育频道
+#EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育频道" tvg-logo="https://live.fanmingming.cn/tv/天津体育.png" group-title="⚽ 体育赛事 (298)",天津体育频道
 http://60.30.67.45:8834/rtp/225.1.1.122:5002
-#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",安徽综艺体育
+#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",安徽综艺体育
 http://112.27.145.212:9902/tsfile/live/1522_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="13" tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",安徽综艺体育
+#EXTINF:-1 tvg-id="13" tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",安徽综艺体育
 http://112.27.5.218:9901/tsfile/live/1006_1.m3u8
-#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",安徽综艺体育
+#EXTINF:-1 tvg-name="安徽综艺体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",安徽综艺体育
 http://nicolethree.top:8188/rtp/238.1.79.41:4440
-#EXTINF:-1 tvg-id="完美世界电竞频道一 - PGL布加勒斯特大师赛2026" tvg-name="完美世界电竞频道一 - PGL布加勒斯特大师赛2026" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/完美世界电竞频道一 - PGL布加勒斯特大师赛2026.png" group-title="⚽ 体育赛事 (297)",完美世界电竞频道一 - PGL布加勒斯特大师赛2026
+#EXTINF:-1 tvg-id="完美世界电竞频道一 - PGL布加勒斯特大师赛2026" tvg-name="完美世界电竞频道一 - PGL布加勒斯特大师赛2026" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/完美世界电竞频道一 - PGL布加勒斯特大师赛2026.png" group-title="⚽ 体育赛事 (298)",完美世界电竞频道一 - PGL布加勒斯特大师赛2026
 https://baheyi.pages.dev/huya/825801
-#EXTINF:-1 tvg-name="宠物电竞领主" tvg-logo="https://huyaimg.msstatic.com/avatar/1055/b6/6a3b306ce5e18d2be90f045bff116a_180_135.jpg?1723002967" group-title="⚽ 体育赛事 (297)",宠物电竞领主
+#EXTINF:-1 tvg-name="宠物电竞领主" tvg-logo="https://huyaimg.msstatic.com/avatar/1055/b6/6a3b306ce5e18d2be90f045bff116a_180_135.jpg?1723002967" group-title="⚽ 体育赛事 (298)",宠物电竞领主
 https://lunbo.ottiptv.cc/huya/30080235
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" group-title="⚽ 体育赛事 (297)",山东体育休闲
+#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" group-title="⚽ 体育赛事 (298)",山东体育休闲
 http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东体育.png" group-title="⚽ 体育赛事 (297)",山东体育休闲
+#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/山东体育.png" group-title="⚽ 体育赛事 (298)",山东体育休闲
 http://39.77.161.195:4002/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" group-title="⚽ 体育赛事 (297)",山东体育休闲
+#EXTINF:-1 tvg-name="山东体育休闲" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/山东体育休闲.png" group-title="⚽ 体育赛事 (298)",山东体育休闲
 http://112.225.12.74:22222/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-name="山东体育频道" group-title="⚽ 体育赛事 (297)",山东体育频道
+#EXTINF:-1 tvg-name="山东体育频道" group-title="⚽ 体育赛事 (298)",山东体育频道
 http://123.168.210.194:6777/rtp/239.21.1.141:5002
-#EXTINF:-1 tvg-id="29" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",广东体育
+#EXTINF:-1 tvg-id="29" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",广东体育
 http://112.92.129.96:9898/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",广东体育
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",广东体育
 http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (297)",广东体育
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="⚽ 体育赛事 (298)",广东体育
 http://120.198.95.220:9901/tsfile/live/1010_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="我的体育老师" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/我的体育老师.png" group-title="⚽ 体育赛事 (297)",我的体育老师
+#EXTINF:-1 tvg-name="我的体育老师" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/我的体育老师.png" group-title="⚽ 体育赛事 (298)",我的体育老师
 https://live.ottiptv.cc/yy/1382745169
-#EXTINF:-1 tvg-name="我的体育老师" tvg-logo="https://epg.112114.xyz/logo/我的体育老师.png" group-title="⚽ 体育赛事 (297)",我的体育老师
+#EXTINF:-1 tvg-name="我的体育老师" tvg-logo="https://epg.112114.xyz/logo/我的体育老师.png" group-title="⚽ 体育赛事 (298)",我的体育老师
 https://live.metshop.top/yy/1382745169
-#EXTINF:-1 tvg-name="排球少年砰砰砰" tvg-logo="https://huyaimg.msstatic.com/avatar/1097/9a/609ad1357204c837bb624406a492bf_180_135.jpg?1721816070" group-title="⚽ 体育赛事 (297)",排球少年砰砰砰
+#EXTINF:-1 tvg-name="排球少年砰砰砰" tvg-logo="https://huyaimg.msstatic.com/avatar/1097/9a/609ad1357204c837bb624406a492bf_180_135.jpg?1721816070" group-title="⚽ 体育赛事 (298)",排球少年砰砰砰
 https://lunbo.ottiptv.cc/huya/30080167
-#EXTINF:-1 tvg-name="摇滚足球本" tvg-logo="https://huyaimg.msstatic.com/avatar/1073/e0/c572dcedbcb2aca61df5c91649142d_180_135.jpg?1718780469" group-title="⚽ 体育赛事 (297)",摇滚足球本
+#EXTINF:-1 tvg-name="摇滚足球本" tvg-logo="https://huyaimg.msstatic.com/avatar/1073/e0/c572dcedbcb2aca61df5c91649142d_180_135.jpg?1718780469" group-title="⚽ 体育赛事 (298)",摇滚足球本
 https://lunbo.ottiptv.cc/huya/29982616
-#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (297)",晴彩篮球
+#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (298)",晴彩篮球
 http://122.246.149.203:8188/rtp/233.50.202.27:5140
-#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (297)",晴彩篮球
+#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (298)",晴彩篮球
 http://122.246.148.198:8188/udp/233.50.202.27:5140
-#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (297)",晴彩篮球
+#EXTINF:-1 tvg-name="晴彩篮球" group-title="⚽ 体育赛事 (298)",晴彩篮球
 http://122.246.151.89:7777/udp/233.50.202.27:5140
-#EXTINF:-1 tvg-name="最篮球" tvg-logo="https://huyaimg.msstatic.com/avatar/1011/5e/3e90b77936a9a178cf7e395f78f03b_180_135.jpg?1720079377" group-title="⚽ 体育赛事 (297)",最篮球
+#EXTINF:-1 tvg-name="最篮球" tvg-logo="https://huyaimg.msstatic.com/avatar/1011/5e/3e90b77936a9a178cf7e395f78f03b_180_135.jpg?1720079377" group-title="⚽ 体育赛事 (298)",最篮球
 https://lunbo.ottiptv.cc/huya/29982651
-#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (297)",杭州青少体育
+#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (298)",杭州青少体育
 http://rhfwily.synology.me:4022/rtp/233.50.201.177:5140
-#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (297)",杭州青少体育
+#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (298)",杭州青少体育
 http://www.slq888.cn:9999/rtp/233.50.201.177:5140
-#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (297)",杭州青少体育
+#EXTINF:-1 tvg-name="杭州青少体育" group-title="⚽ 体育赛事 (298)",杭州青少体育
 http://hzmaidu.com:8090/rtp/233.50.201.177:5140
-#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (297)",江苏体育
+#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (298)",江苏体育
 http://h.vanshun.com:8802/udp/239.49.8.117:8000
-#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (297)",江苏体育
+#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (298)",江苏体育
 http://j1900.silicaite.top:58888/udp/239.49.8.117:8000
-#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (297)",江苏体育
+#EXTINF:-1 tvg-name="江苏体育" group-title="⚽ 体育赛事 (298)",江苏体育
 http://acp-cloud.asuscomm.com:4000/udp/239.49.8.117:8000
-#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (297)",江苏体育休闲
+#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (298)",江苏体育休闲
 http://221.226.51.220:50081/newlive/live/hls/21/live.m3u8
-#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (297)",江苏体育休闲
+#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (298)",江苏体育休闲
 http://180.114.247.52:8800/rtp/239.49.8.117:8000
-#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (297)",江苏体育休闲
+#EXTINF:-1 tvg-name="江苏体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏体育休闲.png" group-title="⚽ 体育赛事 (298)",江苏体育休闲
 http://180.114.245.203:8800/rtp/239.49.8.117:8000
-#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (297)",浙江电竞天堂
+#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (298)",浙江电竞天堂
 http://pp.ydcb.top:40000/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (297)",浙江电竞天堂
+#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (298)",浙江电竞天堂
 http://ddns.55682750.xyz:18888/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (297)",浙江电竞天堂
+#EXTINF:-1 tvg-name="浙江电竞天堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞天堂.png" group-title="⚽ 体育赛事 (298)",浙江电竞天堂
 http://xmzj.f3322.net:8188/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (297)",深圳体育
+#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (298)",深圳体育
 http://14.154.194.175:8188/udp/239.77.1.8:5146
-#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (297)",深圳体育
+#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (298)",深圳体育
 http://nas.xxika.net:8188/udp/239.77.1.8:5146
-#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (297)",深圳体育
+#EXTINF:-1 tvg-name="深圳体育" group-title="⚽ 体育赛事 (298)",深圳体育
 http://113.104.186.124:7088/udp/239.77.1.8:5146
-#EXTINF:-1 tvg-name="独牙赛事" tvg-logo="https://live.yang-1989.eu.org/logo/douyin/710326334836" group-title="⚽ 体育赛事 (297)",独牙赛事
+#EXTINF:-1 tvg-name="独牙赛事" tvg-logo="https://live.yang-1989.eu.org/logo/douyin/710326334836" group-title="⚽ 体育赛事 (298)",独牙赛事
 https://live.yang-1989.eu.org/douyin/710326334836
-#EXTINF:-1 tvg-id="王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛" tvg-name="王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛.png" group-title="⚽ 体育赛事 (297)",王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛
+#EXTINF:-1 tvg-id="王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛" tvg-name="王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛.png" group-title="⚽ 体育赛事 (298)",王者荣耀赛事 - 18点北京JDG vs 广州TTG KPL年度总决赛淘汰赛
 https://baheyi.pages.dev/huya/660002
-#EXTINF:-1 tvg-name="电竞游戏" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞游戏.png" group-title="⚽ 体育赛事 (297)",电竞游戏
+#EXTINF:-1 tvg-name="电竞游戏" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/电竞游戏.png" group-title="⚽ 体育赛事 (298)",电竞游戏
 http://124.226.132.61:19090/udp/239.81.0.202:4056
-#EXTINF:-1 tvg-name="电竞游戏1" group-title="⚽ 体育赛事 (297)",电竞游戏1
+#EXTINF:-1 tvg-name="电竞游戏1" group-title="⚽ 体育赛事 (298)",电竞游戏1
 http://124.226.132.61:19090/udp/239.81.0.203:4056
-#EXTINF:-1 tvg-name="电竞游戏2" group-title="⚽ 体育赛事 (297)",电竞游戏2
+#EXTINF:-1 tvg-name="电竞游戏2" group-title="⚽ 体育赛事 (298)",电竞游戏2
 http://124.226.132.61:19090/udp/239.81.0.201:4056
-#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (297)",百事通体育
+#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (298)",百事通体育
 http://168250.xyz:1111/rtp/239.5.1.75:5000
-#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (297)",百事通体育
+#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (298)",百事通体育
 http://168250.xyz:1111/rtp/239.5.1.71:5000
-#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (297)",百事通体育
+#EXTINF:-1 tvg-name="百事通体育" group-title="⚽ 体育赛事 (298)",百事通体育
 http://168250.xyz:1111/rtp/239.5.1.77:5000
-#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (297)",百事通体育直播1
+#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (298)",百事通体育直播1
 http://zjhuct.synology.me:8881/rtp/233.50.201.204:5140
-#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (297)",百事通体育直播1
+#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (298)",百事通体育直播1
 http://rhfwily.synology.me:4022/rtp/233.50.201.204:5140
-#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (297)",百事通体育直播1
+#EXTINF:-1 tvg-name="百事通体育直播1" group-title="⚽ 体育赛事 (298)",百事通体育直播1
 http://122.246.150.145:8188/rtp/233.50.201.204:5140
-#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (297)",百事通体育直播2
+#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (298)",百事通体育直播2
 http://rhfwily.synology.me:4022/rtp/233.50.201.206:5140
-#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (297)",百事通体育直播2
+#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (298)",百事通体育直播2
 http://122.246.150.145:8188/rtp/233.50.201.206:5140
-#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (297)",百事通体育直播2
+#EXTINF:-1 tvg-name="百事通体育直播2" group-title="⚽ 体育赛事 (298)",百事通体育直播2
 http://122.246.148.122:8188/rtp/233.50.201.206:5140
-#EXTINF:-1 tvg-name="百事通电竞" group-title="⚽ 体育赛事 (297)",百事通电竞
+#EXTINF:-1 tvg-name="百事通电竞" group-title="⚽ 体育赛事 (298)",百事通电竞
 http://168250.xyz:1111/rtp/239.5.1.72:5000
-#EXTINF:-1 tvg-name="百事通电竞" group-title="⚽ 体育赛事 (297)",百事通电竞
+#EXTINF:-1 tvg-name="百事通电竞" group-title="⚽ 体育赛事 (298)",百事通电竞
 http://36.106.104.2:8118/rtp/239.5.1.72:5000
-#EXTINF:-1 tvg-id="百视通体育直播室1" tvg-name="百视通体育直播室1" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室1.png" group-title="⚽ 体育赛事 (297)",百视通体育直播室1
+#EXTINF:-1 tvg-id="百视通体育直播室1" tvg-name="百视通体育直播室1" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室1.png" group-title="⚽ 体育赛事 (298)",百视通体育直播室1
 http://14.145.187.183:4022/rtp/239.253.43.115:5146
-#EXTINF:-1 tvg-id="百视通体育直播室5" tvg-name="百视通体育直播室5" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室5.png" group-title="⚽ 体育赛事 (297)",百视通体育直播室5
+#EXTINF:-1 tvg-id="百视通体育直播室5" tvg-name="百视通体育直播室5" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室5.png" group-title="⚽ 体育赛事 (298)",百视通体育直播室5
 http://14.145.187.183:4022/rtp/239.253.43.117:5146
-#EXTINF:-1 tvg-id="百视通体育直播室6" tvg-name="百视通体育直播室6" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室6.png" group-title="⚽ 体育赛事 (297)",百视通体育直播室6
+#EXTINF:-1 tvg-id="百视通体育直播室6" tvg-name="百视通体育直播室6" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室6.png" group-title="⚽ 体育赛事 (298)",百视通体育直播室6
 http://14.145.187.183:4022/rtp/239.253.43.118:5146
-#EXTINF:-1 tvg-id="百视通体育直播室7" tvg-name="百视通体育直播室7" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室7.png" group-title="⚽ 体育赛事 (297)",百视通体育直播室7
+#EXTINF:-1 tvg-id="百视通体育直播室7" tvg-name="百视通体育直播室7" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/百视通体育直播室7.png" group-title="⚽ 体育赛事 (298)",百视通体育直播室7
 http://14.145.187.183:4022/rtp/239.253.43.119:5146
-#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (297)",百视通电竞天堂
+#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (298)",百视通电竞天堂
 http://171.213.216.94:8188/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (297)",百视通电竞天堂
+#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (298)",百视通电竞天堂
 http://171.213.171.223:4022/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (297)",百视通电竞天堂
+#EXTINF:-1 tvg-name="百视通电竞天堂" group-title="⚽ 体育赛事 (298)",百视通电竞天堂
 http://171.213.131.252:8188/udp/239.94.1.45:5140
-#EXTINF:-1 tvg-id="14" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (297)",睛彩篮球
+#EXTINF:-1 tvg-id="14" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (298)",睛彩篮球
 http://123.117.173.7:8118/rtp/239.3.1.126:8001
-#EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (297)",睛彩篮球
+#EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球HD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (298)",睛彩篮球
 http://222.92.158.109:9889/rtp/239.49.8.42:8000
-#EXTINF:-1 tvg-id="8" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (297)",睛彩篮球
+#EXTINF:-1 tvg-id="8" tvg-name="睛彩篮球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="⚽ 体育赛事 (298)",睛彩篮球
 http://124.64.217.222:8686/rtp/239.3.1.126:8001
-#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (297)",精品体育
+#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (298)",精品体育
 https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8
-#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (297)",精品体育
+#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (298)",精品体育
 https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8
-#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (297)",精品体育
+#EXTINF:-1 tvg-id="NewTV精品体育" tvg-name="精品体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/精品体育.png" group-title="⚽ 体育赛事 (298)",精品体育
 https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8
-#EXTINF:-1 tvg-name="羽球精品赛事" group-title="⚽ 体育赛事 (297)",羽球精品赛事
+#EXTINF:-1 tvg-name="羽球精品赛事" group-title="⚽ 体育赛事 (298)",羽球精品赛事
 http://168250.xyz:1111/rtp/239.5.1.66:5000
-#EXTINF:-1 tvg-name="羽球精品赛事" group-title="⚽ 体育赛事 (297)",羽球精品赛事
+#EXTINF:-1 tvg-name="羽球精品赛事" group-title="⚽ 体育赛事 (298)",羽球精品赛事
 http://36.106.104.2:8118/rtp/239.5.1.66:5000
-#EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",足球
+#EXTINF:-1 tvg-id="赛车专场" tvg-name="赛车专场" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/赛车专场.png" group-title="⚽ 体育赛事 (298)",赛车专场
+https://huyazhibo.de5.net/?id=18152482
+#EXTINF:-1 tvg-id="足球" tvg-name="足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",足球
 http://60.4.229.220:809/hls/55/index.m3u8
-#EXTINF:-1 tvg-name="足球频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",足球
+#EXTINF:-1 tvg-name="足球频道" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",足球
 http://120.196.235.42:9901/tsfile/live/1109_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (297)",足球专区
+#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (298)",足球专区
 http://171.213.147.128:4022/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (297)",足球专区
+#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (298)",足球专区
 http://171.213.171.223:4022/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (297)",足球专区
+#EXTINF:-1 tvg-name="足球专区" group-title="⚽ 体育赛事 (298)",足球专区
 http://171.213.136.47:4022/udp/239.94.1.47:5140
-#EXTINF:-1 tvg-name="足球超级猎食者下" group-title="⚽ 体育赛事 (297)",足球超级猎食者(下)
+#EXTINF:-1 tvg-name="足球超级猎食者下" group-title="⚽ 体育赛事 (298)",足球超级猎食者(下)
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d7aec4db75da469d915a5dd7a0fb3d70/1200.m3u8
-#EXTINF:-1 tvg-id="足球" tvg-name="足球频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/足球频道.png" group-title="⚽ 体育赛事 (297)",足球频道
+#EXTINF:-1 tvg-id="足球" tvg-name="足球频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/足球频道.png" group-title="⚽ 体育赛事 (298)",足球频道
 https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
-#EXTINF:-1 tvg-name="辽宁体育" tvg-logo="https://live.fanmingming.cn/tv/辽宁体育.png" group-title="⚽ 体育赛事 (297)",辽宁体育
+#EXTINF:-1 tvg-name="辽宁体育" tvg-logo="https://live.fanmingming.cn/tv/辽宁体育.png" group-title="⚽ 体育赛事 (298)",辽宁体育
 http://63.141.230.178/live/lnty.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="辽宁体育" tvg-logo="./pic/logos辽宁体育.png" group-title="⚽ 体育赛事 (297)",辽宁体育
+#EXTINF:-1 tvg-id="12" tvg-name="辽宁体育" tvg-logo="./pic/logos辽宁体育.png" group-title="⚽ 体育赛事 (298)",辽宁体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnty
-#EXTINF:-1 tvg-name="辽宁体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁体育休闲.png" group-title="⚽ 体育赛事 (297)",辽宁体育休闲
+#EXTINF:-1 tvg-name="辽宁体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁体育休闲.png" group-title="⚽ 体育赛事 (298)",辽宁体育休闲
 http://107.150.60.122/live/lnty.m3u8
-#EXTINF:-1 tvg-name="辽宁体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁体育休闲.png" group-title="⚽ 体育赛事 (297)",辽宁体育休闲
+#EXTINF:-1 tvg-name="辽宁体育休闲" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/辽宁体育休闲.png" group-title="⚽ 体育赛事 (298)",辽宁体育休闲
 http://175.164.188.203:8188/rtp/232.0.0.164:1234
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",陕西体育休闲
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",陕西体育休闲
 http://38.75.136.137:98/gslb/dsdqpub/sntv7.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",陕西体育休闲
+#EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",陕西体育休闲
 http://204.12.221.218:8181/3m1080p/sntv7.m3u8
-#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (297)",陕西体育休闲
+#EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="⚽ 体育赛事 (298)",陕西体育休闲
 http://107.150.60.122/live/sntv7.m3u8
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",风云足球
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",风云足球
 http://183.11.239.36:808/hls/133/index.m3u8
-#EXTINF:-1 tvg-id="21" tvg-name="CCTV-风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",风云足球
+#EXTINF:-1 tvg-id="21" tvg-name="CCTV-风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",风云足球
 http://171.83.46.66:4022/rtp/239.69.1.81:10126
-#EXTINF:-1 tvg-id="23" tvg-name="CCTV风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",风云足球
+#EXTINF:-1 tvg-id="23" tvg-name="CCTV风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",风云足球
 http://223.8.183.65:8066/udp/239.1.1.101:8101
-#EXTINF:-1 tvg-id="24" tvg-name="CCTV-高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (297)",高尔夫网球
+#EXTINF:-1 tvg-id="24" tvg-name="CCTV-高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (298)",高尔夫网球
 http://171.83.46.66:4022/rtp/239.69.1.83:10138
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (297)",高尔夫网球
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (298)",高尔夫网球
 http://117.8.140.103:8834/rtp/225.1.2.169:5002
-#EXTINF:-1 tvg-id="8" tvg-name="CCTV-高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (297)",高尔夫网球
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV-高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (298)",高尔夫网球
 http://220.169.100.41:10087/udp/239.76.254.62:9000
-#EXTINF:-1 tvg-name="高尔夫，网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (297)",高尔夫，网球
+#EXTINF:-1 tvg-name="高尔夫，网球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="⚽ 体育赛事 (298)",高尔夫，网球
 http://183.11.239.36:808/hls/174/index.m3u8
-#EXTINF:-1 tvg-id="魅力足球" tvg-name="魅力足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",魅力足球
+#EXTINF:-1 tvg-id="魅力足球" tvg-name="魅力足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",魅力足球
 http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
-#EXTINF:-1 tvg-name="魅力足球" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/魅力足球.png" group-title="⚽ 体育赛事 (297)",魅力足球
+#EXTINF:-1 tvg-name="魅力足球" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/魅力足球.png" group-title="⚽ 体育赛事 (298)",魅力足球
 http://t.061899.xyz/tl/tl.php?id=mlzq
-#EXTINF:-1 tvg-id="9" tvg-name="魅力足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (297)",魅力足球
+#EXTINF:-1 tvg-id="9" tvg-name="魅力足球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png" group-title="⚽ 体育赛事 (298)",魅力足球
 http://117.8.140.103:8834/rtp/225.1.1.137:5002
-#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (297)",麻辣体育
+#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (298)",麻辣体育
 http://171.213.222.162:8188/udp/239.94.1.149:5140
-#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (297)",麻辣体育
+#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (298)",麻辣体育
 http://171.213.216.94:8188/udp/239.94.1.149:5140
-#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (297)",麻辣体育
+#EXTINF:-1 tvg-name="麻辣体育" group-title="⚽ 体育赛事 (298)",麻辣体育
 http://171.213.136.47:4022/udp/239.94.1.149:5140
 #EXTINF:-1 tvg-id="AlfaSport.cy@SD" tvg-logo="https://i.imgur.com/vhMPYIW.png" group-title="🏀 海外赛事 (172)",Alfa Sport (1080p) [Not 24/7] [需地区代理]
 https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx

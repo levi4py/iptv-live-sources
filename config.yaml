@@ -76,7 +76,15 @@ exclude_logo_substrings:
 # 过滤规则：播放 URL 包含以下灰产/成人点播特征子串的条目直接丢弃（对正规 CDN 零误杀）
 exclude_url_substrings:
   - "/avple-images/"
+  - "avple-"
+  - "cdnedge.live"
+  - "cdn2020.com"
   - "slbfsl.com"
+  - "jkunnzyx.com"
+  - "dadi-bo.com"
+  - "shayubf.com"
+  - "3sybf.com"
+  - "lbbf9.com"
   - "18av."
   - "xvideos."
   - "pornhub."
@@ -119,6 +127,7 @@ exclude_name_patterns:
   - "约炮"
   - "探花"
   - "麻豆"
+  - "豆传媒"
   - "精东传媒"
   - "果冻传媒"
   - "天美传媒"
@@ -128,10 +137,30 @@ exclude_name_patterns:
   - "兔子先生"
   - "杏吧"
   - "海角社区"
+  - "东京热"
+  - "风骚"
+  - "痴女"
+  - "セックス"
+  - "國產源擼閣"
+  - "波多野"
+  - "苍井空"
+  - "桃乃木"
+  - "橋本ありな"
+  - "桥本菜"
+  - "枫カレン"
+  - "楓カレン"
+  - "北条麻妃"
+  - "市来美保"
+  - "嫩模"
+  - "1pon\\d+"
   - "fc2[-_\\s]*ppv"
   - "\\bjivd\\b"
+  - "\\b(qded|qdss|jdyp|qqog|fsdss|ipx|91bcm)[-_]?\\d+"
+  - "\\btz-\\d+"
+  - "\\bjd\\d{3}\\."
   - "^[^A-Za-z0-9\\u4e00-\\u9fff]*\\d*传媒\\d+\\b"
-  - "^岛国\\s*\\d+$"
+  - "^(大陆|岛国|欧美|日韩|国产)\\s*\\d+$"
+  - "^(测试|九屏测试|捐助|未命名)$"
   - "澳门新葡京"
   - "威尼斯人赌场"
   - "六合彩"
@@ -179,7 +208,7 @@ community_sources:
     enabled: true
   - name: "YanG-1989/m3u"
     url: "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
-    enabled: true
+    enabled: false  # 2026-12-20 实测 0/123 有效，暂禁用减少无效请求
   - name: "Kimentanm/aptv"
     url: "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
     enabled: true
@@ -191,7 +220,7 @@ community_sources:
     enabled: true
   - name: "BurningC4/Chinese-IPTV"
     url: "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u"
-    enabled: true
+    enabled: false  # 2026-12-20 实测 0/55 有效，暂禁用减少无效请求
   - name: "QingYan1012/streamtv-sources"
     url: "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/live.m3u"
     enabled: true

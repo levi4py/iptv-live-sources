@@ -59,46 +59,46 @@ _POPULAR_WEISHI_ORDER = [
 _CN_REGION_KEYWORDS: dict[str, tuple[str, ...]] = {
     "🏙️ 地方·华东": (
         "上海", "沪", "SMG", "东方影视", "上海都市", "金色学堂", "七彩戏剧", "法治天地", "乐游",
-        "江苏", "南京", "无锡", "徐州", "常州", "苏州", "南通", "连云港", "淮安", "盐城", "扬州", "镇江", "泰州", "宿迁", "昆山", "江阴", "张家港", "常熟",
-        "浙江", "杭州", "HZTV", "华数", "之江", "宁波", "温州", "嘉兴", "湖州", "绍兴", "金华", "衢州", "舟山", "台州", "丽水", "余姚", "上虞", "慈溪", "义乌", "诸暨", "萧山",
-        "安徽", "合肥", "芜湖", "蚌埠", "淮南", "马鞍山", "淮北", "铜陵", "安庆", "黄山", "滁州", "阜阳", "宿州", "六安", "亳州", "池州", "宣城",
+        "江苏", "南京", "无锡", "徐州", "常州", "苏州", "南通", "连云港", "淮安", "盐城", "扬州", "镇江", "泰州", "宿迁", "昆山", "江阴", "张家港", "常熟", "东海", "泗洪", "句容",
+        "浙江", "杭州", "HZTV", "华数", "之江", "宁波", "温州", "嘉兴", "湖州", "绍兴", "金华", "衢州", "舟山", "台州", "丽水", "余姚", "上虞", "慈溪", "义乌", "诸暨", "萧山", "新昌", "缙云",
+        "安徽", "合肥", "芜湖", "蚌埠", "淮南", "马鞍山", "淮北", "铜陵", "安庆", "黄山", "滁州", "阜阳", "宿州", "六安", "亳州", "池州", "宣城", "枞阳", "湾沚",
         "福建", "福州", "厦门", "莆田", "三明", "泉州", "漳州", "南平", "龙岩", "宁德", "晋江", "云霄",
-        "江西", "南昌", "景德镇", "萍乡", "九江", "新余", "鹰潭", "赣州", "吉安", "宜春", "抚州", "上饶",
-        "山东", "济南", "青岛", "QD", "淄博", "枣庄", "东营", "烟台", "潍坊", "济宁", "泰安", "威海", "日照", "临沂", "德州", "聊城", "滨州", "菏泽", "济阳",
+        "江西", "南昌", "景德镇", "萍乡", "九江", "新余", "鹰潭", "赣州", "吉安", "宜春", "抚州", "上饶", "乐安",
+        "山东", "济南", "青岛", "QD", "淄博", "枣庄", "东营", "烟台", "潍坊", "济宁", "泰安", "威海", "日照", "临沂", "德州", "聊城", "滨州", "菏泽", "济阳", "莱州", "青州", "桓台", "金乡",
     ),
     "🏙️ 地方·华南": (
-        "广东", "广州", "GDTV", "TVS", "南方电视", "珠江", "岭南", "深圳", "珠海", "汕头", "佛山", "韶关", "湛江", "肇庆", "江门", "茂名", "惠州", "梅州", "汕尾", "河源", "阳江", "清远", "东莞", "中山", "潮州", "揭阳", "云浮", "顺德",
-        "广西", "南宁", "柳州", "桂林", "梧州", "北海", "防城港", "钦州", "贵港", "玉林", "百色", "贺州", "河池", "来宾", "崇左",
+        "广东", "广州", "GDTV", "TVS", "南方电视", "珠江", "岭南", "深圳", "珠海", "汕头", "佛山", "韶关", "湛江", "肇庆", "江门", "茂名", "惠州", "梅州", "汕尾", "河源", "阳江", "清远", "东莞", "中山", "潮州", "揭阳", "云浮", "顺德", "增城",
+        "广西", "南宁", "柳州", "桂林", "梧州", "北海", "防城港", "钦州", "贵港", "玉林", "百色", "贺州", "河池", "来宾", "崇左", "藤县",
         "海南", "海口", "三亚", "三沙", "儋州", "琼海",
     ),
     "🏙️ 地方·西南": (
         "四川", "成都", "CDTV", "蓉城", "自贡", "攀枝花", "泸州", "德阳", "绵阳", "广元", "遂宁", "内江", "乐山", "南充", "眉山", "宜宾", "广安", "达州", "雅安", "巴中", "资阳", "阿坝", "甘孜", "凉山",
         "双流", "温江", "郫都", "新都", "龙泉驿", "青白江", "简阳", "都江堰", "彭州", "邛崃", "崇州", "金堂", "大邑", "蒲江", "新津", "苍溪", "三台", "乐至", "渠县", "金川", "射洪", "仁寿", "江油", "峨眉",
         "重庆", "CQTV", "万州", "涪陵", "永川", "合川", "江津", "南川",
-        "贵州", "贵阳", "六盘水", "遵义", "安顺", "毕节", "铜仁", "黔东南", "黔南", "黔西南",
-        "云南", "昆明", "曲靖", "玉溪", "保山", "昭通", "丽江", "普洱", "临沧", "大理", "红河", "文山", "西双版纳",
+        "贵州", "贵阳", "六盘水", "遵义", "安顺", "毕节", "铜仁", "黔东南", "黔南", "黔西南", "瓮安",
+        "云南", "昆明", "曲靖", "玉溪", "保山", "昭通", "丽江", "普洱", "临沧", "大理", "红河", "文山", "西双版纳", "元江",
         "西藏", "拉萨", "日喀则", "昌都", "林芝",
     ),
     "🏙️ 地方·华北": (
-        "北京", "BTV", "BRTV", "京视", "首都",
+        "北京", "BTV", "BRTV", "京视", "首都", "延庆",
         "天津", "滨海",
-        "河北", "石家庄", "唐山", "秦皇岛", "邯郸", "邢台", "保定", "张家口", "承德", "沧州", "廊坊", "衡水", "徐水", "定州", "辛集",
+        "河北", "石家庄", "唐山", "秦皇岛", "邯郸", "邢台", "保定", "张家口", "承德", "沧州", "廊坊", "衡水", "徐水", "定州", "辛集", "晋州", "涞水", "高碑店", "安平",
         "山西", "太原", "大同", "阳泉", "长治", "晋城", "朔州", "晋中", "运城", "忻州", "临汾", "吕梁", "高平",
         "内蒙古", "内蒙", "呼和浩特", "包头", "乌海", "赤峰", "通辽", "鄂尔多斯", "呼伦贝尔", "巴彦淖尔",
     ),
     "🏙️ 地方·华中": (
         "河南", "郑州", "开封", "洛阳", "平顶山", "安阳", "鹤壁", "新乡", "焦作", "濮阳", "许昌", "漯河", "三门峡", "南阳", "商丘", "信阳", "周口", "驻马店", "济源", "内黄",
-        "湖北", "武汉", "黄石", "十堰", "宜昌", "襄阳", "鄂州", "荆门", "孝感", "荆州", "黄冈", "咸宁", "随州", "恩施", "仙桃", "潜江", "天门",
-        "湖南", "长沙", "HNTV", "芒果", "株洲", "湘潭", "衡阳", "邵阳", "岳阳", "常德", "张家界", "益阳", "郴州", "永州", "怀化", "娄底", "湘西", "金鹰纪实", "茶频道", "快乐垂钓",
+        "湖北", "武汉", "黄石", "十堰", "宜昌", "襄阳", "鄂州", "荆门", "孝感", "荆州", "黄冈", "咸宁", "随州", "恩施", "仙桃", "潜江", "天门", "房县", "阳新",
+        "湖南", "长沙", "HNTV", "芒果", "株洲", "湘潭", "衡阳", "邵阳", "岳阳", "常德", "张家界", "益阳", "郴州", "永州", "怀化", "娄底", "湘西", "金鹰纪实", "茶频道", "快乐垂钓", "道县", "宁远",
     ),
     "🏙️ 地方·东北": (
         "辽宁", "沈阳", "大连", "鞍山", "抚顺", "本溪", "丹东", "锦州", "营口", "阜新", "辽阳", "盘锦", "铁岭", "朝阳", "葫芦岛",
-        "吉林", "长春", "四平", "辽源", "通化", "白山", "松原", "白城", "延边", "延吉", "梨树", "九台",
+        "吉林", "长春", "四平", "Siping", "辽源", "通化", "白山", "松原", "白城", "延边", "延吉", "梨树", "九台", "永吉",
         "黑龙江", "哈尔滨", "齐齐哈尔", "鸡西", "鹤岗", "双鸭山", "大庆", "伊春", "佳木斯", "七台河", "牡丹江", "黑河", "绥化",
     ),
     "🏙️ 地方·西北": (
         "陕西", "西安", "铜川", "宝鸡", "咸阳", "渭南", "延安", "汉中", "榆林", "安康", "商洛",
-        "甘肃", "兰州", "嘉峪关", "金昌", "白银", "天水", "武威", "张掖", "平凉", "酒泉", "庆阳", "定西", "陇南",
+        "甘肃", "兰州", "嘉峪关", "金昌", "白银", "天水", "武威", "张掖", "平凉", "酒泉", "庆阳", "定西", "陇南", "平川",
         "青海", "西宁", "海东", "海西",
         "宁夏", "银川", "石嘴山", "吴忠", "固原", "中卫",
         "新疆", "乌鲁木齐", "克拉玛依", "吐鲁番", "哈密", "昌吉", "伊犁", "喀什", "阿克苏", "兵团",
@@ -222,8 +222,33 @@ def _match_cn_region(text: str) -> str | None:
     return None
 
 
+def _refine_overseas_country(clean_name: str, url: str, fallback: str) -> str:
+    """Correct FAST/multi-country feeds (e.g. Samsung/Pluto/Plex) whose default_group was set to US/SG."""
+    nm = clean_name
+    ul = url.lower()
+    if re.search(r"\((?:UK|GB|United Kingdom)\)|-gb[-./]|samsung-gb|\bBBC\b|\bITV\b|Channel 4|Channel 5", nm + " " + ul, re.I):
+        return "🇬🇧 英国"
+    if re.search(r"\((?:CA|Canada)\)|-ca[-./]|samsung-ca|\bCBC\b", nm + " " + ul, re.I):
+        return "🇨🇦 加拿大"
+    if re.search(r"\((?:AU|NZ|Australia|New Zealand)\)|-au[-./]|samsung-au|\bSBS Australia\b", nm + " " + ul, re.I):
+        return "🇦🇺 澳新"
+    if re.search(r"\((?:DE|Germany)\)|-de[-./]|samsung-de|Deutsch", nm + " " + ul, re.I):
+        return "🇩🇪 德国"
+    if re.search(r"\((?:FR|France)\)|-fr[-./]|samsung-fr|Français|法·24台", nm + " " + ul, re.I):
+        return "🇫🇷 法国"
+    if re.search(r"\((?:ES|IT|NL|DK|SE|NO|FI|CH|AT|PT|PL|CZ|Netherlands|Spain|Italy|Czech Republic|Russia)\)|-dk[-./]|-se[-./]|-no[-./]|-nl[-./]|-es[-./]|-it[-./]|samsung-(?:es|it|nl|se|no|dk|at|ch)|\.dk\b|俄罗斯|俄国", nm + " " + ul, re.I):
+        return "🇪🇺 欧洲多语"
+    if re.search(r"\((?:KR|Korea|South Korea)\)|-kr[-./]|samsung-kr|^tvN\b|韩国", nm + " " + ul, re.I):
+        return "🇰🇷 韩国"
+    if re.search(r"\((?:JP|Japan)\)|-jp[-./]|samsung-jp", nm + " " + ul, re.I):
+        return "🇯🇵 日本"
+    if re.search(r"\((?:IN|AR|CL|CO|MX|BR|PE|Peru|India)\)|Spanish\s*\((?:AR|CL|CO|MX)\)|印度|Al Jazeera|半岛电视台", nm + " " + ul, re.I):
+        return "🌍 国际综合"
+    return fallback
+
+
 def _rescue_overseas_by_name(clean_name: str) -> str | None:
-    """Identify clear HK/TW/JP/KR/US channels that were dumped into uncategorized groups."""
+    """Identify clear HK/TW/JP/KR/US/INTL channels that were dumped into uncategorized groups."""
     if any(k in clean_name for k in ("埋堆", "TVB", "翡翠台", "明珠台", "ViuTV", "凤凰香港", "Now新闻", "无线新闻")):
         return "🇭🇰 香港"
     if any(k in clean_name for k in ("靖天", "東森", "东森", "緯來", "纬来", "三立", "民視", "民视", "TVBS", "中天新闻", "中天综合", "八大", "寰宇")):
@@ -232,10 +257,18 @@ def _rescue_overseas_by_name(clean_name: str) -> str | None:
         return "🌊 港澳台"
     if _JP_KANA_RE.search(clean_name) or clean_name.upper().startswith("NHK"):
         return "🇯🇵 日本"
-    if _KR_HANGUL_RE.search(clean_name) or any(clean_name.upper().startswith(p) for p in ("KBS", "SBS ", "MBC ", "TVN ", "JTBC", "YTN")):
+    if _KR_HANGUL_RE.search(clean_name) or any(clean_name.upper().startswith(p) for p in ("KBS", "SBS ", "MBC ", "TVN ", "JTBC", "YTN")) or clean_name.startswith("韩国"):
         return "🇰🇷 韩国"
     if clean_name.startswith(("[美国]", "🔄美国", "美国")):
         return "🇺🇸 美国"
+    if clean_name.startswith(("法·24台", "法国")):
+        return "🇫🇷 法国"
+    if any(k in clean_name for k in ("俄罗斯", "俄国", "(Czech Republic)")):
+        return "🇪🇺 欧洲多语"
+    if clean_name.startswith("印度") or any(k in clean_name for k in ("半岛电视台", "Al Jazeera", "(Peru)")):
+        return "🌍 国际综合"
+    if re.match(r"^NBA\b", clean_name, re.I):
+        return "🏀 海外赛事"
     return None
 
 
@@ -312,15 +345,15 @@ def _classify_domestic_by_content(clean_name: str) -> str | None:
         )
     ):
         return "🎭 戏曲生活"
-    if any(k in clean_name for k in ("少儿", "卡通", "动漫", "动画", "宝贝", "BABY", "baby", "巧虎", "熊出没", "猪猪侠")):
+    if any(k in clean_name for k in ("少儿", "卡通", "动漫", "动画", "宝贝", "BABY", "baby", "巧虎", "熊出没", "猪猪侠", "巨兵长城")):
         return "🧸 少儿动画"
-    if any(k in clean_name for k in ("体育", "足球", "篮球", "NBA", "英超", "西甲", "欧冠", "台球", "搏击", "网球", "排球")):
+    if any(k in clean_name for k in ("体育", "足球", "篮球", "NBA", "英超", "西甲", "欧冠", "台球", "搏击", "网球", "排球", "赛车")):
         return "⚽ 体育赛事"
-    if any(k in clean_name for k in ("电影", "影视", "剧场", "影院", "电视剧", "周星驰", "成龙", "林正英", "金庸", "仙侠", "修仙", "古装", "悬疑", "动作片", "喜剧")):
+    if any(k in clean_name for k in ("电影", "影视", "剧场", "影院", "电视剧", "剧集_", "百视通", "睛彩", "周星驰", "成龙", "林正英", "金庸", "仙侠", "修仙", "古装", "悬疑", "动作片", "喜剧")):
         return "🎬 影视剧场"
     if any(k in clean_name for k in ("新闻", "财经", "资讯", "财富", "证券", "股票", "天气")):
         return "📰 新闻财经"
-    if any(k in clean_name for k in ("音乐", "综艺", "演唱会", "DJ", "舞曲", "串烧", "MTV", "KTV", "春晚", "金曲", "老歌", "粤语歌")):
+    if any(k in clean_name for k in ("音乐", "综艺", "演唱会", "DJ", "舞曲", "串烧", "MTV", "KTV", "春晚", "金曲", "老歌", "粤语歌", "酒廊情歌", "歌曲", "合集", "卓依婷", "孟庭苇", "王菲", "陈淑桦", "滚石", "飞轮海")) or re.search(r"精选\d+首", clean_name):
         return "🎵 音乐综艺"
 
     # Province / city / county TV callsign & geographic prefix match
@@ -356,6 +389,10 @@ def _classify_domestic_group(base: str, clean_name: str) -> str:
         return "💎 4K超高清"
 
     if "地方" in base:
+        if _GENUINE_CCTV_RE.search(clean_name):
+            return "📺 央视频道"
+        if "半岛电视台" in clean_name:
+            return "🌍 国际综合"
         return _match_cn_region(f"{base} {clean_name}") or "🏙️ 地方频道"
 
     reg_from_group = _match_cn_region(base)
@@ -392,9 +429,11 @@ def organize_channel(ch: Channel) -> Channel:
     cleaned_name = clean_channel_name(ch.name)
     base = _strip_group_decorations(ch.group)
 
-    # 1. Explicit overseas group match
+    # 1. Explicit overseas group match (refine FAST/multi-country channels back to real country)
     overseas_group = _classify_overseas_base(base, cleaned_name)
     if overseas_group is not None:
+        if overseas_group in ("🇺🇸 美国", "🇸🇬 新马", "🌍 国际综合"):
+            overseas_group = _refine_overseas_country(cleaned_name, ch.url, overseas_group)
         return replace(ch, name=cleaned_name, group=overseas_group, is_overseas=True)
 
     # 2. Overseas thematic source (e.g. iptv-org/cat/documentary where ch.is_overseas=True)
@@ -423,7 +462,8 @@ def organize_channel(ch: Channel) -> Channel:
 
     # 4. Domestic classification (group + deep content dictionary)
     domestic_group = _classify_domestic_group(base, cleaned_name)
-    return replace(ch, name=cleaned_name, group=domestic_group, is_overseas=False)
+    is_ovs = domestic_group == "🌍 国际综合"
+    return replace(ch, name=cleaned_name, group=domestic_group, is_overseas=is_ovs)
 
 
 def group_sort_rank(group_name: str) -> tuple[int, str]:

@@ -55,6 +55,21 @@ def test_organize_reclassifies_misplaced_cctv_and_detects_mode():
     assert detect_mode_from_labels("🇭🇰 香港", "TVB [需地区代理]") == "geo_proxy"
     assert detect_mode_from_labels("🇺🇸 美国", "CNN [直连]") == "direct"
 
+    # CCTV misfiled in 地方频道 and FAST multi-country feeds misfiled in 美国/新马
+    cctv_local = Channel(name="CCTV-13 HD (1080p)", group="地方频道", url="http://cn/cctv13.m3u8")
+    assert organize_channel(cctv_local).group == "📺 央视频道"
+
+    aj = Channel(name="半岛电视台", group="地方频道", url="http://intl/aj.m3u8")
+    org_aj = organize_channel(aj)
+    assert org_aj.group == "🌍 国际综合"
+    assert org_aj.is_overseas is True
+
+    uk_fast = Channel(name="BBC Earth", group="🇺🇸 美国", url="https://amg-samsung-gb-123.amagi.tv/playlist.m3u8", is_overseas=True)
+    assert organize_channel(uk_fast).group == "🇬🇧 英国"
+
+    nl_sg = Channel(name="BTL TV (Netherlands)", group="🇸🇬 新马", url="https://cdn.liveplustv.com/master.m3u8", is_overseas=True)
+    assert organize_channel(nl_sg).group == "🇪🇺 欧洲多语"
+
 
 def test_group_sort_rank_country_order():
     assert group_sort_rank("📺 央视频道") < group_sort_rank("📡 卫视频道")

@@ -1,731 +1,735 @@
 #EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz,https://epgshare01.online/epgshare01/locomotiontv.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 781 条 / 3 组",共 376 台 · 781 条可看 · 更新 12-20
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 783 条 / 3 组",共 377 台 · 783 条可看 · 更新 12-20
 http://27.223.9.202:4001/rtp/239.253.254.77:8000
-#EXTINF:-1 tvg-id="118" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (363)",CCTV-1 综合
+#EXTINF:-1 tvg-id="118" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (365)",CCTV-1 综合
 http://27.223.9.202:4001/rtp/239.253.254.77:8000
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (363)",CCTV-1 综合
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (365)",CCTV-1 综合
 http://27.129.145.110:4433/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (363)",CCTV-1 综合
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV1.png" group-title="📺 央视频道 (365)",CCTV-1 综合
 http://120.211.62.180:8000/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (363)",CCTV-2 财经
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (365)",CCTV-2 财经
 http://221.7.49.226:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (363)",CCTV-2 财经
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (365)",CCTV-2 财经
 http://220.169.100.41:10087/udp/239.76.246.152:1234
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (363)",CCTV-2 财经
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV2.png" group-title="📺 央视频道 (365)",CCTV-2 财经
 http://222.223.41.27:8888/hls/2/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-3(IPTV)" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="📺 央视频道 (363)",CCTV-3(IPTV)
+#EXTINF:-1 tvg-name="CCTV-3(IPTV)" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="📺 央视频道 (365)",CCTV-3(IPTV)
 http://183.236.239.132:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="82" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (363)",CCTV-3 综艺
+#EXTINF:-1 tvg-id="82" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (365)",CCTV-3 综艺
 http://112.225.12.74:22222/rtp/239.253.254.191:8000
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (363)",CCTV-3 综艺
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (365)",CCTV-3 综艺
 http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (363)",CCTV-3 综艺
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV3.png" group-title="📺 央视频道 (365)",CCTV-3 综艺
 http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
-#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4 Europe
+#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4 Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4 Europe
+#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4 Europe
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (363)",CCTV-4 中文国际
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (365)",CCTV-4 中文国际
 http://222.223.41.27:8888/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="89" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (363)",CCTV-4 中文国际
+#EXTINF:-1 tvg-id="89" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (365)",CCTV-4 中文国际
 http://27.223.9.202:4001/rtp/239.253.254.111:8000
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (363)",CCTV-4 中文国际
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4.png" group-title="📺 央视频道 (365)",CCTV-4 中文国际
 http://120.211.62.180:8000/hls/4/index.m3u8
-#EXTINF:-1 tvg-id="147" tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" group-title="📺 央视频道 (363)",CCTV-5+ 体育赛事
+#EXTINF:-1 tvg-id="147" tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" group-title="📺 央视频道 (365)",CCTV-5+ 体育赛事
 http://36.106.104.2:8118/rtp/239.5.1.7:5000
-#EXTINF:-1 tvg-id="29" tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" group-title="📺 央视频道 (363)",CCTV-5+ 体育赛事
+#EXTINF:-1 tvg-id="29" tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5%2B.png" group-title="📺 央视频道 (365)",CCTV-5+ 体育赛事
 http://123.122.185.25:6688/rtp/239.3.1.130:8004
-#EXTINF:-1 tvg-id="68" tvg-name="CCTV-5" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5.png" group-title="📺 央视频道 (363)",CCTV-5 体育
+#EXTINF:-1 tvg-id="68" tvg-name="CCTV-5" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5.png" group-title="📺 央视频道 (365)",CCTV-5 体育
 http://222.223.41.27:8888/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="91" tvg-name="CCTV-5" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5.png" group-title="📺 央视频道 (363)",CCTV-5 体育
+#EXTINF:-1 tvg-id="91" tvg-name="CCTV-5" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV5.png" group-title="📺 央视频道 (365)",CCTV-5 体育
 http://112.225.12.74:22222/rtp/239.253.254.192:8000
-#EXTINF:-1 tvg-id="33" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5+.png" group-title="📺 央视频道 (363)",CCTV-5+咪咕
+#EXTINF:-1 tvg-id="33" tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5+.png" group-title="📺 央视频道 (365)",CCTV-5+咪咕
 http://221.220.135.189:8168/rtp/239.3.1.130:8004
-#EXTINF:-1 tvg-id="43" tvg-name="CCTV-5+咪咕" tvg-logo="./pic/logosCCTV-5+咪咕.png" group-title="📺 央视频道 (363)",CCTV-5+咪咕
+#EXTINF:-1 tvg-id="43" tvg-name="CCTV-5+咪咕" tvg-logo="./pic/logosCCTV-5+咪咕.png" group-title="📺 央视频道 (365)",CCTV-5+咪咕
 http://120.224.84.170:8085/hls/5/index.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="CCTV-5+咪咕" tvg-logo="./pic/logosCCTV-5+咪咕.png" group-title="📺 央视频道 (363)",CCTV-5+咪咕
+#EXTINF:-1 tvg-id="27" tvg-name="CCTV-5+咪咕" tvg-logo="./pic/logosCCTV-5+咪咕.png" group-title="📺 央视频道 (365)",CCTV-5+咪咕
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (363)",CCTV-6 电影
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (365)",CCTV-6 电影
 http://27.129.145.110:4433/hls/6/index.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (363)",CCTV-6 电影
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (365)",CCTV-6 电影
 http://222.223.41.27:8888/hls/6/index.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (363)",CCTV-6 电影
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV6.png" group-title="📺 央视频道 (365)",CCTV-6 电影
 http://58.56.162.102:4466/newlive/live/hls/7/live.m3u8
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (363)",CCTV-7 国防军事
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (365)",CCTV-7 国防军事
 http://220.169.100.41:10087/udp/239.76.253.157:9000
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (363)",CCTV-7 国防军事
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (365)",CCTV-7 国防军事
 http://222.223.41.27:8888/hls/7/index.m3u8
-#EXTINF:-1 tvg-id="36" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (363)",CCTV-7 国防军事
+#EXTINF:-1 tvg-id="36" tvg-name="CCTV-7" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV7.png" group-title="📺 央视频道 (365)",CCTV-7 国防军事
 http://114.241.110.52:85/tsfile/live/7/1007_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (363)",CCTV-8 电视剧
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (365)",CCTV-8 电视剧
 http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (363)",CCTV-8 电视剧
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (365)",CCTV-8 电视剧
 http://221.7.49.226:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="36" tvg-name="CCTV-08咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (363)",CCTV-8 电视剧
+#EXTINF:-1 tvg-id="36" tvg-name="CCTV-08咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8.png" group-title="📺 央视频道 (365)",CCTV-8 电视剧
 http://122.136.195.178:8085/hls/8/index.m3u8
-#EXTINF:-1 tvg-id="84" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (363)",CCTV-9 纪录
+#EXTINF:-1 tvg-id="84" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (365)",CCTV-9 纪录
 http://27.223.9.202:4001/rtp/239.253.254.79:8000
-#EXTINF:-1 tvg-id="27" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (363)",CCTV-9 纪录
+#EXTINF:-1 tvg-id="27" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (365)",CCTV-9 纪录
 http://122.136.195.178:8085/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="137" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (363)",CCTV-9 纪录
+#EXTINF:-1 tvg-id="137" tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV9.png" group-title="📺 央视频道 (365)",CCTV-9 纪录
 http://39.77.161.195:4002/rtp/239.253.254.79:8000
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (363)",CCTV-10 科教
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (365)",CCTV-10 科教
 http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="35" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (363)",CCTV-10 科教
+#EXTINF:-1 tvg-id="35" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (365)",CCTV-10 科教
 http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (363)",CCTV-10 科教
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV10.png" group-title="📺 央视频道 (365)",CCTV-10 科教
 http://221.221.137.78:8000/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (363)",CCTV-11 戏曲
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (365)",CCTV-11 戏曲
 http://222.223.41.27:8888/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="74" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (363)",CCTV-11 戏曲
+#EXTINF:-1 tvg-id="74" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (365)",CCTV-11 戏曲
 http://112.225.12.74:22222/rtp/239.253.254.169:8000
-#EXTINF:-1 tvg-id="33" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (363)",CCTV-11 戏曲
+#EXTINF:-1 tvg-id="33" tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV11.png" group-title="📺 央视频道 (365)",CCTV-11 戏曲
 http://122.136.195.178:8085/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://tb.zbds.top/logo/CCTV12.png" group-title="📺 央视频道 (363)",CCTV-12 社会与法
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://tb.zbds.top/logo/CCTV12.png" group-title="📺 央视频道 (365)",CCTV-12 社会与法
 http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="37" tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV12.png" group-title="📺 央视频道 (363)",CCTV-12 社会与法
+#EXTINF:-1 tvg-id="37" tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV12.png" group-title="📺 央视频道 (365)",CCTV-12 社会与法
 http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="65" tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV12.png" group-title="📺 央视频道 (363)",CCTV-12 社会与法
+#EXTINF:-1 tvg-id="65" tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV12.png" group-title="📺 央视频道 (365)",CCTV-12 社会与法
 http://222.223.41.27:8888/hls/12/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (363)",CCTV-13 新闻
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="📺 央视频道 (365)",CCTV-13 HD (1080p)
+http://go.bkpcp.top/mg/cctv13
+#EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (365)",CCTV-13 新闻
 http://59.172.112.202:8000/hls/13/index.m3u8
-#EXTINF:-1 tvg-id="86" tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (363)",CCTV-13 新闻
+#EXTINF:-1 tvg-id="86" tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (365)",CCTV-13 新闻
 http://112.225.12.74:22222/rtp/239.253.254.175:8000
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (363)",CCTV-13 新闻
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV13.png" group-title="📺 央视频道 (365)",CCTV-13 新闻
 http://222.223.41.27:8888/hls/13/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (363)",CCTV-14 少儿
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (365)",CCTV-14 少儿
 http://218.104.239.114:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="29" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (363)",CCTV-14 少儿
+#EXTINF:-1 tvg-id="29" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (365)",CCTV-14 少儿
 http://122.136.195.178:8085/hls/14/index.m3u8
-#EXTINF:-1 tvg-id="84" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (363)",CCTV-14 少儿
+#EXTINF:-1 tvg-id="84" tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV14.png" group-title="📺 央视频道 (365)",CCTV-14 少儿
 http://106.59.3.189:55555/udp/239.200.200.109:8132
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (363)",CCTV-15 音乐
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (365)",CCTV-15 音乐
 http://183.129.255.66:8480/hls/16/index.m3u8
-#EXTINF:-1 tvg-id="38" tvg-name="CCTV-15咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (363)",CCTV-15 音乐
+#EXTINF:-1 tvg-id="38" tvg-name="CCTV-15咪咕" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (365)",CCTV-15 音乐
 http://120.211.62.180:8000/hls/15/index.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (363)",CCTV-15 音乐
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV15.png" group-title="📺 央视频道 (365)",CCTV-15 音乐
 http://58.56.162.102:4466/newlive/live/hls/16/live.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV16.png" group-title="📺 央视频道 (363)",CCTV-16 奥林匹克
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV16.png" group-title="📺 央视频道 (365)",CCTV-16 奥林匹克
 http://221.221.137.78:8000/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="77" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (363)",CCTV-17 农业农村
+#EXTINF:-1 tvg-id="77" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (365)",CCTV-17 农业农村
 http://118.79.114.19:6000/rtp/226.0.2.170:9272
-#EXTINF:-1 tvg-id="33" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (363)",CCTV-17 农业农村
+#EXTINF:-1 tvg-id="33" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (365)",CCTV-17 农业农村
 http://113.195.172.192:1808/hls/42/index.m3u8
-#EXTINF:-1 tvg-id="111" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (363)",CCTV-17 农业农村
+#EXTINF:-1 tvg-id="111" tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV17.png" group-title="📺 央视频道 (365)",CCTV-17 农业农村
 http://220.169.109.72:802/udp/239.76.252.238:9000
-#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (363)",CCTV-4K 超高清
+#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (365)",CCTV-4K 超高清
 http://60.4.28.142:4000/rtp/239.253.93.134:6631
-#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (363)",CCTV-4K 超高清
+#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (365)",CCTV-4K 超高清
 http://220.169.100.41:10087/udp/239.76.254.101:9000
-#EXTINF:-1 tvg-id="CCTV-4K超" tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (363)",CCTV-4K 超高清
+#EXTINF:-1 tvg-id="CCTV-4K超" tvg-name="CCTV-4K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4K.png" group-title="📺 央视频道 (365)",CCTV-4K 超高清
 http://61.145.188.90:60033/udp/239.77.0.174:5146
-#EXTINF:-1 tvg-name="CCTV-8K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8K.png" group-title="📺 央视频道 (363)",CCTV-8K 超高清
+#EXTINF:-1 tvg-name="CCTV-8K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8K.png" group-title="📺 央视频道 (365)",CCTV-8K 超高清
 https://epg.pw/stream/12c4722b400606e9f17e446f03738627390aa03e60b7cea9a4fe15016cc6e079.m3u8
-#EXTINF:-1 tvg-name="CCTV8K" tvg-logo="https://live.fanmingming.com/tv/CCTV8K.png" group-title="📺 央视频道 (363)",CCTV-8K 超高清
+#EXTINF:-1 tvg-name="CCTV8K" tvg-logo="https://live.fanmingming.com/tv/CCTV8K.png" group-title="📺 央视频道 (365)",CCTV-8K 超高清
 http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8K.png" group-title="📺 央视频道 (363)",CCTV-8K 超高清
+#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV8K.png" group-title="📺 央视频道 (365)",CCTV-8K 超高清
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN
 http://180.165.22.192:4022/rtp/233.18.204.28:5140
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN
 http://183.250.156.180:9999/newlive/live/hls/18/live.m3u8
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN
 http://8.138.7.223/so/tool/live/20261108072217_00002.m3u8
-#EXTINF:-1 tvg-name="CGTN-Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-Español
+#EXTINF:-1 tvg-name="CGTN-Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-Español
 http://ddns.55682750.xyz:18888/udp/239.94.1.65:5140
-#EXTINF:-1 tvg-name="CGTN-Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-Español
+#EXTINF:-1 tvg-name="CGTN-Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-Español
 http://emby.xlangnan.cn:8189/rtp/239.254.201.209:4220
-#EXTINF:-1 tvg-name="CGTN-Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-Français
+#EXTINF:-1 tvg-name="CGTN-Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-Français
 http://emby.xlangnan.cn:8189/rtp/239.254.201.210:4220
-#EXTINF:-1 tvg-name="CGTN-Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-Français
+#EXTINF:-1 tvg-name="CGTN-Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-Français
 http://ddns.55682750.xyz:18888/udp/239.94.1.66:5140
-#EXTINF:-1 tvg-name="CGTN-Русский" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-Русский
+#EXTINF:-1 tvg-name="CGTN-Русский" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-Русский
 http://emby.xlangnan.cn:8189/rtp/239.254.201.212:4220
-#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-العربية
+#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-العربية
 http://www.49156116.xyz:23234/rtp/239.3.1.219:4220
-#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-العربية
+#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-العربية
 http://nas.alber2025.top:8188/rtp/239.3.1.219:4220
-#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-العربية
+#EXTINF:-1 tvg-name="CGTN-العربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-العربية
 http://emby.xlangnan.cn:8189/rtp/239.254.201.211:4220
-#EXTINF:-1 tvg-name="CGTN-俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN-俄语
+#EXTINF:-1 tvg-name="CGTN-俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN-俄语
 http://175.164.188.203:8188/rtp/232.0.0.28:1234
-#EXTINF:-1 tvg-name="CGTN-法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN-法语
+#EXTINF:-1 tvg-name="CGTN-法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN-法语
 http://175.164.188.203:8188/rtp/232.0.0.8:1234
-#EXTINF:-1 tvg-name="CGTN-西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-西班牙语
+#EXTINF:-1 tvg-name="CGTN-西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-西班牙语
 http://8.134.101.151/cgtne
-#EXTINF:-1 tvg-name="CGTN-西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-西班牙语
+#EXTINF:-1 tvg-name="CGTN-西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-西班牙语
 http://175.164.188.203:8188/rtp/232.0.0.6:1234
-#EXTINF:-1 tvg-name="CGTN-阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-阿拉伯语
+#EXTINF:-1 tvg-name="CGTN-阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-阿拉伯语
 http://8.134.101.151/cgtna
-#EXTINF:-1 tvg-name="CGTN-阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN-阿拉伯语
+#EXTINF:-1 tvg-name="CGTN-阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN-阿拉伯语
 http://175.164.188.203:8188/rtp/232.0.0.43:1234
-#EXTINF:-1 tvg-id="CGTN1" tvg-name="CGTN1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN1
+#EXTINF:-1 tvg-id="CGTN1" tvg-name="CGTN1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN1
 https://live-stream.cgtn.com/event-live/CGTN_1_1PVvR6ZBAZ2/index.m3u8
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 2]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=cgtn_ie&ads_rtv_content_id=4944&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=6ada350a-8938-40e0-a81c-42721f20f518&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 2]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=195.123.228.112&ads_market=bg&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=cgtn_bg&ads_rtv_content_id=4945&ads_rtv_content_language=en&ads_rtvid=267071&ads_streaming_id=8cfb7638-3114-4b53-bf36-1c718b652b8d&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 2]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=45.90.59.15&ads_market=ch&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn_ch&ads_rtv_content_id=5007&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=a55712f1-db5b-4a1f-940b-c27ca0265505&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 3]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 3]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.241.209.4&ads_market=at&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn_at&ads_rtv_content_id=5006&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=5be96a99-72aa-45b1-b2f3-99fb6c162b5a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 3]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 3]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=212.102.38.25&ads_market=cz&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=cgtn_cz&ads_rtv_content_id=4955&ads_rtv_content_language=en&ads_rtvid=267071&ads_streaming_id=43b19369-0e2c-46f4-91a9-da731dcb08c8&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN [Mirror 3]
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN [Mirror 3]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8?ads_amagi_channel_id=852&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=172.69.136.160&ads_market=ee&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn_ee&ads_rtv_content_id=4968&ads_rtv_content_language=en&ads_rtvid=267071&ads_streaming_id=61743f87-da1d-439b-ab1a-8d2eeb6ba84e&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Arabic
+#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Arabic
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Documentary [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Documentary [Mirror 2]
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8?ads_amagi_channel_id=853&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=45.40.121.12&ads_market=be&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=9&ads_rtv_channel_name=cgtn-documentary_be&ads_rtv_content_id=4973&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=4d540eee-8801-4f0e-9042-61dc6c58feb3&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Documentary [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Documentary [Mirror 2]
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8?ads_amagi_channel_id=853&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=46.28.67.55&ads_market=ro&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-documentary_ro&ads_rtv_content_id=4974&ads_rtv_content_language=en&ads_rtvid=267071&ads_streaming_id=df440154-91b5-4f5c-8eac-a9721c348451&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Documentary [Mirror 3]
+#EXTINF:-1 tvg-id="cgtn-documentary" tvg-name="CGTN Documentary [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Documentary [Mirror 3]
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8?ads_amagi_channel_id=853&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=documentary&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=46.28.71.247&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=cgtn-documentary_es&ads_rtv_content_id=5002&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=2676691b-3bbe-4a1a-ac18-5aca7ee572b7&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="CGTN English" tvg-name="CGTN English" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN English
+#EXTINF:-1 tvg-id="CGTN English" tvg-name="CGTN English" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN English
 http://61.138.99.166:10089/hls/20/index.m3u8
-#EXTINF:-1 tvg-id="CGTN Español" tvg-name="CGTN Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Español
+#EXTINF:-1 tvg-id="CGTN Español" tvg-name="CGTN Español" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Español
 http://61.138.99.166:10089/hls/24/index.m3u8
-#EXTINF:-1 tvg-id="CGTNFRANCAISHD" tvg-name="CGTNFRANCAISHD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTNFRANCAISHD
+#EXTINF:-1 tvg-id="CGTNFRANCAISHD" tvg-name="CGTNFRANCAISHD" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTNFRANCAISHD
 http://222.92.158.110:9889/rtp/239.49.1.31:8000
-#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN French
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN Français" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN French
 https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN French" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN French
+#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN French" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN French
 http://145.239.5.177/214/index.m3u8
-#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN Francais" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN French
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN Francais" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN French
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn@SD" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz
+#EXTINF:-1 tvg-id="CGTNGlobalBiz.cn@SD" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz
+#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz
 https://amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%2CIAB12&ads_content_genre=documentary%2Cnews%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-global-biz_uk&ads_rtv_content_id=7332&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=d0408122-72e8-46f8-925f-1c9132b91afb&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz
+#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz
 https://amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%2CIAB12&ads_content_genre=documentary%2Cnews%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-global-biz_ie&ads_rtv_content_id=7342&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=069916c0-e21e-48ac-abfe-3ff67e412b71&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz [Mirror 2]
 https://amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%2CIAB12&ads_content_genre=documentary%2Cnews%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=193.29.139.147&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-global-biz_nl&ads_rtv_content_id=7341&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=84de174d-2239-4619-a066-02edb459e6c3&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz [Mirror 2]
+#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 2]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz [Mirror 2]
 https://amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%2CIAB12&ads_content_genre=documentary%2Cnews%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=70.34.212.124&ads_market=se&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=cgtn-global-biz_se&ads_rtv_content_id=7348&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=36eb4df3-f680-44df-9ac0-e5851f5eef68&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Global Biz [Mirror 3]
+#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-name="CGTN Global Biz [Mirror 3]" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Global Biz [Mirror 3]
 https://amg01314-cgtn-amg01314c6-rakuten-gb-10205.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-rakutengb/playlist.m3u8?ads_amagi_channel_id=1066&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1%2CIAB12&ads_content_genre=documentary%2Cnews%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=185.213.23.63&ads_market=no&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=cgtn-global-biz_no&ads_rtv_content_id=7351&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=f5693251-79e3-4655-a389-11d0d25e5809&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="CGTNPYCC" tvg-name="CGTNPYCC" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTNPYCC
+#EXTINF:-1 tvg-id="CGTNPYCC" tvg-name="CGTNPYCC" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTNPYCC
 http://222.92.158.109:9889/rtp/239.49.0.111:8000
-#EXTINF:-1 tvg-id="CGTN PYCCKИЙ" tvg-name="CGTN PYCCKИЙ" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN PYCCKИЙ
+#EXTINF:-1 tvg-id="CGTN PYCCKИЙ" tvg-name="CGTN PYCCKИЙ" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN PYCCKИЙ
 http://61.138.99.166:10089/hls/22/index.m3u8
-#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Russian
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Russian
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Spanish
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Spanish
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Spanish
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Spanish
 http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Spanish
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Spanish
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
-#EXTINF:-1 tvg-name="CGTN Русский" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN Русский
+#EXTINF:-1 tvg-name="CGTN Русский" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN Русский
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#EXTINF:-1 tvg-id="CGTN بالعربية" tvg-name="CGTN بالعربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN بالعربية
+#EXTINF:-1 tvg-id="CGTN بالعربية" tvg-name="CGTN بالعربية" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN بالعربية
 http://61.138.99.166:10089/hls/25/index.m3u8
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN俄语
 http://220.169.109.72:802/udp/239.76.253.86:9000
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN俄语
 http://123.112.181.227:4022/rtp/239.3.1.220:4220
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E4%BF%84%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN俄语
 http://123.118.8.128:8012/rtp/239.3.1.220:4220
-#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="📺 央视频道 (363)",CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="📺 央视频道 (365)",CGTN法语
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-id="51" tvg-name="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN法语
+#EXTINF:-1 tvg-id="51" tvg-name="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN法语
 http://111.122.65.130:4000/rtp/238.255.2.208:5999
-#EXTINF:-1 tvg-id="30" tvg-name="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN法语
+#EXTINF:-1 tvg-id="30" tvg-name="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E6%B3%95%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN法语
 http://171.213.136.47:4022/udp/239.94.1.66:5140
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (363)",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (365)",CGTN纪录
 http://220.169.100.41:10087/udp/239.76.245.67:1234
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (363)",CGTN纪录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (365)",CGTN纪录
 http://61.145.188.90:60033/udp/239.253.43.122:5146
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (363)",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="📺 央视频道 (365)",CGTN纪录
 http://117.9.45.83:8188/rtp/225.1.1.55:5002
-#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN英语
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN英语
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN英语
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN英语
 http://123.117.173.7:8118/rtp/239.3.1.215:4220
-#EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN英语
+#EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN英语
 http://111.196.133.116:20000/rtp/239.3.1.215:4220
-#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN西班牙语
+#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN西班牙语
 http://171.83.41.65:4022/rtp/239.69.1.234:11046
-#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN西班牙语
+#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN西班牙语
 http://124.64.217.222:8686/rtp/239.3.1.217:4220
-#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN西班牙语
+#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN西班牙语
 http://171.83.46.66:4022/rtp/239.69.1.234:11046
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="📺 央视频道 (363)",CGTN记录
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="📺 央视频道 (365)",CGTN记录
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
-#EXTINF:-1 tvg-name="CGTN记录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E8%AE%B0%E5%BD%95.png" group-title="📺 央视频道 (363)",CGTN记录
+#EXTINF:-1 tvg-name="CGTN记录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E8%AE%B0%E5%BD%95.png" group-title="📺 央视频道 (365)",CGTN记录
 http://111.227.173.10:4022/rtp/239.254.201.208:4220
-#EXTINF:-1 tvg-id="CGTN记录" tvg-name="CGTN记录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E8%AE%B0%E5%BD%95.png" group-title="📺 央视频道 (363)",CGTN记录
+#EXTINF:-1 tvg-id="CGTN记录" tvg-name="CGTN记录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E8%AE%B0%E5%BD%95.png" group-title="📺 央视频道 (365)",CGTN记录
 https://0472.org/hls/cgtnd.m3u8?3.24.120:5140
-#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN记录片
+#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN记录片
 http://219.140.5.47:8888/rtp/239.69.1.233:11040
-#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN记录片
+#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN记录片
 http://221.232.103.122:9999/rtp/239.69.1.233:11040
-#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN记录片
+#EXTINF:-1 tvg-name="CGTN记录片" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN记录片
 http://171.83.46.66:4022/rtp/239.69.1.233:11040
-#EXTINF:-1 tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN阿拉伯语
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN阿拉伯语
 http://114.254.34.229:18888/rtp/239.3.1.219:4220
-#EXTINF:-1 tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN阿拉伯语
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN阿拉伯语
 http://112.225.12.74:22222/rtp/239.253.254.184:8000
-#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (363)",CGTN阿拉伯语
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN.png" group-title="📺 央视频道 (365)",CGTN阿拉伯语
 http://61.145.188.90:50055/udp/239.253.43.200:5146
-#EXTINF:-1 tvg-id="2" tvg-name="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E9%98%BF%E8%AF%AD.png" group-title="📺 央视频道 (363)",CGTN阿语
+#EXTINF:-1 tvg-id="2" tvg-name="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CGTN%E9%98%BF%E8%AF%AD.png" group-title="📺 央视频道 (365)",CGTN阿语
 https://0472.org/hls/cgtna.m3u8?3.24.160:5140
-#EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV.png" group-title="📺 央视频道 (363)",CCTV
+#EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV.png" group-title="📺 央视频道 (365)",CCTV
 http://121.10.7.16:4000/rtp/239.77.1.180:5146
-#EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV.png" group-title="📺 央视频道 (363)",CCTV
+#EXTINF:-1 tvg-id="CCTV" tvg-name="CCTV" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV.png" group-title="📺 央视频道 (365)",CCTV
 http://183.47.2.156:16883/rtp/239.77.1.180:5146
-#EXTINF:-1 tvg-name="CCTV+2" group-title="📺 央视频道 (363)",CCTV+2
+#EXTINF:-1 tvg-name="CCTV+2" group-title="📺 央视频道 (365)",CCTV+2
 http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV+3" tvg-name="CCTV+3" tvg-logo="https://tb.zbds.top/logo/CCTV+3.png" group-title="📺 央视频道 (363)",CCTV+3
+#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="📺 央视频道 (365)",CCTV+ 2 (600p) [Not 24/7]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV+3" tvg-name="CCTV+3" tvg-logo="https://tb.zbds.top/logo/CCTV+3.png" group-title="📺 央视频道 (365)",CCTV+3
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL3.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="36" tvg-name="CCTV-10咪咕" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (363)",CCTV-10咪咕
+#EXTINF:-1 tvg-id="36" tvg-name="CCTV-10咪咕" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (365)",CCTV-10咪咕
 http://120.198.84.146:9901/tsfile/live/1032_1.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV-10" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (363)",CCTV-10咪咕
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV-10" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (365)",CCTV-10咪咕
 http://180.165.58.191:4022/rtp/233.18.204.76:5140
-#EXTINF:-1 tvg-id="43" tvg-name="CCTV-10咪咕" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (363)",CCTV-10咪咕
+#EXTINF:-1 tvg-id="43" tvg-name="CCTV-10咪咕" tvg-logo="./pic/logosCCTV-10咪咕.png" group-title="📺 央视频道 (365)",CCTV-10咪咕
 http://221.220.135.189:8168/rtp/239.3.1.86:4120
-#EXTINF:-1 tvg-id="48" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="📺 央视频道 (363)",CCTV-11咪咕
+#EXTINF:-1 tvg-id="48" tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV11.png" group-title="📺 央视频道 (365)",CCTV-11咪咕
 http://221.220.135.189:8168/rtp/239.3.1.152:8120
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV-11咪咕" tvg-logo="./pic/logosCCTV-11咪咕.png" group-title="📺 央视频道 (363)",CCTV-11咪咕
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-11咪咕" tvg-logo="./pic/logosCCTV-11咪咕.png" group-title="📺 央视频道 (365)",CCTV-11咪咕
 http://180.154.73.187:58888/rtp/233.18.204.77:5140
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV-11咪咕" tvg-logo="./pic/logosCCTV-11咪咕.png" group-title="📺 央视频道 (363)",CCTV-11咪咕
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV-11咪咕" tvg-logo="./pic/logosCCTV-11咪咕.png" group-title="📺 央视频道 (365)",CCTV-11咪咕
 http://180.165.58.191:4022/rtp/233.18.204.77:5140
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV-12咪咕" tvg-logo="./pic/logosCCTV-12咪咕.png" group-title="📺 央视频道 (363)",CCTV-12咪咕
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV-12咪咕" tvg-logo="./pic/logosCCTV-12咪咕.png" group-title="📺 央视频道 (365)",CCTV-12咪咕
 http://171.213.136.47:4022/udp/239.94.0.12:5140
-#EXTINF:-1 tvg-id="39" tvg-name="CCTV-12咪咕" tvg-logo="./pic/logosCCTV-12咪咕.png" group-title="📺 央视频道 (363)",CCTV-12咪咕
+#EXTINF:-1 tvg-id="39" tvg-name="CCTV-12咪咕" tvg-logo="./pic/logosCCTV-12咪咕.png" group-title="📺 央视频道 (365)",CCTV-12咪咕
 http://123.122.185.25:6688/rtp/239.3.1.64:8124
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="📺 央视频道 (363)",CCTV-12咪咕
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV12.png" group-title="📺 央视频道 (365)",CCTV-12咪咕
 http://180.154.73.187:58888/rtp/233.18.204.78:5140
-#EXTINF:-1 tvg-id="73" tvg-name="CCTV-13咪咕" tvg-logo="./pic/logosCCTV-13咪咕.png" group-title="📺 央视频道 (363)",CCTV-13咪咕
+#EXTINF:-1 tvg-id="73" tvg-name="CCTV-13咪咕" tvg-logo="./pic/logosCCTV-13咪咕.png" group-title="📺 央视频道 (365)",CCTV-13咪咕
 http://180.165.22.192:4022/rtp/233.18.204.79:5140
-#EXTINF:-1 tvg-id="66" tvg-name="CCTV-13咪咕" tvg-logo="./pic/logosCCTV-13咪咕.png" group-title="📺 央视频道 (363)",CCTV-13咪咕
+#EXTINF:-1 tvg-id="66" tvg-name="CCTV-13咪咕" tvg-logo="./pic/logosCCTV-13咪咕.png" group-title="📺 央视频道 (365)",CCTV-13咪咕
 https://event.pull.hebtv.com/jishi/cp1.m3u8
-#EXTINF:-1 tvg-id="46" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="📺 央视频道 (363)",CCTV-13咪咕
+#EXTINF:-1 tvg-id="46" tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV13.png" group-title="📺 央视频道 (365)",CCTV-13咪咕
 http://62.210.89.250:24696/?id=3ef9add1ea2941b7
-#EXTINF:-1 tvg-id="75" tvg-name="CCTV-14咪咕" tvg-logo="./pic/logosCCTV-14咪咕.png" group-title="📺 央视频道 (363)",CCTV-14咪咕
+#EXTINF:-1 tvg-id="75" tvg-name="CCTV-14咪咕" tvg-logo="./pic/logosCCTV-14咪咕.png" group-title="📺 央视频道 (365)",CCTV-14咪咕
 http://171.213.147.128:4022/udp/239.94.0.14:5140
-#EXTINF:-1 tvg-id="48" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="📺 央视频道 (363)",CCTV-14咪咕
+#EXTINF:-1 tvg-id="48" tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV14.png" group-title="📺 央视频道 (365)",CCTV-14咪咕
 http://221.220.135.189:8168/rtp/239.3.1.65:8132
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV-14咪咕" tvg-logo="./pic/logosCCTV-14咪咕.png" group-title="📺 央视频道 (363)",CCTV-14咪咕
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV-14咪咕" tvg-logo="./pic/logosCCTV-14咪咕.png" group-title="📺 央视频道 (365)",CCTV-14咪咕
 http://180.165.56.206:4022/rtp/233.18.204.80:5140
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="./pic/logosCCTV-15咪咕.png" group-title="📺 央视频道 (363)",CCTV-15咪咕
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" tvg-logo="./pic/logosCCTV-15咪咕.png" group-title="📺 央视频道 (365)",CCTV-15咪咕
 http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="48" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="📺 央视频道 (363)",CCTV-15咪咕
+#EXTINF:-1 tvg-id="48" tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV15.png" group-title="📺 央视频道 (365)",CCTV-15咪咕
 http://221.220.135.189:8168/rtp/239.3.1.153:8136
-#EXTINF:-1 tvg-id="65" tvg-name="CCTV-15咪咕" tvg-logo="./pic/logosCCTV-15咪咕.png" group-title="📺 央视频道 (363)",CCTV-15咪咕
+#EXTINF:-1 tvg-id="65" tvg-name="CCTV-15咪咕" tvg-logo="./pic/logosCCTV-15咪咕.png" group-title="📺 央视频道 (365)",CCTV-15咪咕
 http://go.kdsvip.top/ysp/cctv15
-#EXTINF:-1 tvg-id="31" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (363)",CCTV-16咪咕
+#EXTINF:-1 tvg-id="31" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (365)",CCTV-16咪咕
 http://221.220.135.189:8168/rtp/239.3.1.184:8001
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (363)",CCTV-16咪咕
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (365)",CCTV-16咪咕
 http://180.165.58.191:4022/rtp/233.18.204.215:5140
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (363)",CCTV-16咪咕
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV-16咪咕" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (365)",CCTV-16咪咕
 http://180.165.56.206:4022/rtp/233.18.204.82:5140
-#EXTINF:-1 tvg-name="CCTV-16奥林匹克4K" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (363)",CCTV-16奥林匹克4K
+#EXTINF:-1 tvg-name="CCTV-16奥林匹克4K" tvg-logo="./pic/logosCCTV-16咪咕.png" group-title="📺 央视频道 (365)",CCTV-16奥林匹克4K
 http://106.59.3.189:55555/rtp/239.200.200.194:8780
-#EXTINF:-1 tvg-id="38" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="📺 央视频道 (363)",CCTV-17咪咕
+#EXTINF:-1 tvg-id="38" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="📺 央视频道 (365)",CCTV-17咪咕
 http://home.szjim.top:4000/udp/239.77.1.121:5146
-#EXTINF:-1 tvg-id="39" tvg-name="CCTV-17咪咕" tvg-logo="./pic/logosCCTV-17咪咕.png" group-title="📺 央视频道 (363)",CCTV-17咪咕
+#EXTINF:-1 tvg-id="39" tvg-name="CCTV-17咪咕" tvg-logo="./pic/logosCCTV-17咪咕.png" group-title="📺 央视频道 (365)",CCTV-17咪咕
 http://204.12.221.218:8181/3m1080p/cctv17hd.m3u8
-#EXTINF:-1 tvg-id="45" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="📺 央视频道 (363)",CCTV-17咪咕
+#EXTINF:-1 tvg-id="45" tvg-name="CCTV-17" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png" group-title="📺 央视频道 (365)",CCTV-17咪咕
 http://62.210.89.250:24696/?id=698a64089c999fe8
-#EXTINF:-1 tvg-id="35" tvg-name="CCTV-02咪咕" tvg-logo="./pic/logosCCTV-02咪咕.png" group-title="📺 央视频道 (363)",CCTV-02咪咕
+#EXTINF:-1 tvg-id="35" tvg-name="CCTV-02咪咕" tvg-logo="./pic/logosCCTV-02咪咕.png" group-title="📺 央视频道 (365)",CCTV-02咪咕
 http://114.254.87.167:7777/rtp/239.3.1.60:8084
-#EXTINF:-1 tvg-id="38" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="📺 央视频道 (363)",CCTV-02咪咕
+#EXTINF:-1 tvg-id="38" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="📺 央视频道 (365)",CCTV-02咪咕
 http://123.122.185.25:6688/rtp/239.3.1.60:8084
-#EXTINF:-1 tvg-id="48" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="📺 央视频道 (363)",CCTV-02咪咕
+#EXTINF:-1 tvg-id="48" tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="📺 央视频道 (365)",CCTV-02咪咕
 http://221.220.135.189:8168/rtp/239.3.1.60:8084
-#EXTINF:-1 tvg-id="38" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (363)",CCTV-03咪咕
+#EXTINF:-1 tvg-id="38" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (365)",CCTV-03咪咕
 http://123.122.185.25:6688/rtp/239.3.1.172:8001
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (363)",CCTV-03咪咕
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (365)",CCTV-03咪咕
 http://180.154.73.187:58888/rtp/233.18.204.69:5140
-#EXTINF:-1 tvg-id="12" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (363)",CCTV-03咪咕
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV-03咪咕" tvg-logo="./pic/logosCCTV-03咪咕.png" group-title="📺 央视频道 (365)",CCTV-03咪咕
 http://180.165.56.206:4022/rtp/233.18.204.69:5140
-#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 欧洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 欧洲
 http://58.48.104.57:4022/rtp/239.69.1.231:11028
-#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 欧洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 欧洲
 http://220.169.109.72:802/udp/239.76.253.95:9000
-#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 欧洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 欧洲
 http://171.83.46.66:4022/rtp/239.69.1.231:11028
-#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 美洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 美洲
 http://59.173.123.164:8001/rtp/239.69.1.232:11034
-#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 美洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 美洲
 http://220.169.109.72:802/udp/239.76.253.96:9000
-#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4中文国际 美洲
+#EXTINF:-1 tvg-name="CCTV-4中文国际 美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4中文国际 美洲
 http://171.83.46.66:4022/rtp/239.69.1.232:11034
-#EXTINF:-1 tvg-id="22" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4欧洲
+#EXTINF:-1 tvg-id="22" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4欧洲
 http://27.223.9.202:4001/rtp/239.253.254.186:8000
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4欧洲
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4欧洲
 http://120.0.59.192:8188/rtp/239.253.93.192:6370
-#EXTINF:-1 tvg-name="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4欧洲
+#EXTINF:-1 tvg-name="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4欧洲
 http://198.204.228.26/live/cctv4o.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4美洲
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4美洲
 http://111.196.133.116:20000/rtp/239.3.1.214:4220
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4美洲
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4美洲
 http://120.0.59.192:8188/rtp/239.253.93.193:6371
-#EXTINF:-1 tvg-name="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV-4美洲
+#EXTINF:-1 tvg-name="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV-4美洲
 http://192.151.150.154/live/cctv4m.m3u8
-#EXTINF:-1 tvg-id="CCTV -50P" tvg-name="CCTV -50P" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV -50P.png" group-title="📺 央视频道 (363)",CCTV -50P
+#EXTINF:-1 tvg-id="CCTV -50P" tvg-name="CCTV -50P" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV -50P.png" group-title="📺 央视频道 (365)",CCTV -50P
 http://14.145.187.183:4022/rtp/239.77.0.174:5146
-#EXTINF:-1 tvg-id="39" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (363)",CCTV-05咪咕
+#EXTINF:-1 tvg-id="39" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (365)",CCTV-05咪咕
 http://221.220.135.189:8168/rtp/239.3.1.173:8001
-#EXTINF:-1 tvg-id="46" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (363)",CCTV-05咪咕
+#EXTINF:-1 tvg-id="46" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (365)",CCTV-05咪咕
 http://123.122.185.25:6688/rtp/239.3.1.173:8001
-#EXTINF:-1 tvg-id="15" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (363)",CCTV-05咪咕
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV-05咪咕" tvg-logo="./pic/logosCCTV-05咪咕.png" group-title="📺 央视频道 (365)",CCTV-05咪咕
 http://180.165.58.191:4022/rtp/233.18.204.71:5140
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="📺 央视频道 (363)",CCTV-06咪咕
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="📺 央视频道 (365)",CCTV-06咪咕
 http://180.154.73.187:58888/rtp/233.18.204.72:5140
-#EXTINF:-1 tvg-id="36" tvg-name="CCTV-06咪咕" tvg-logo="./pic/logosCCTV-06咪咕.png" group-title="📺 央视频道 (363)",CCTV-06咪咕
+#EXTINF:-1 tvg-id="36" tvg-name="CCTV-06咪咕" tvg-logo="./pic/logosCCTV-06咪咕.png" group-title="📺 央视频道 (365)",CCTV-06咪咕
 http://123.122.185.25:6688/rtp/239.3.1.174:8001
-#EXTINF:-1 tvg-id="14" tvg-name="CCTV-06咪咕" tvg-logo="./pic/logosCCTV-06咪咕.png" group-title="📺 央视频道 (363)",CCTV-06咪咕
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV-06咪咕" tvg-logo="./pic/logosCCTV-06咪咕.png" group-title="📺 央视频道 (365)",CCTV-06咪咕
 http://180.165.58.191:4022/rtp/233.18.204.72:5140
-#EXTINF:-1 tvg-id="47" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="📺 央视频道 (363)",CCTV-07咪咕
+#EXTINF:-1 tvg-id="47" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="📺 央视频道 (365)",CCTV-07咪咕
 http://123.122.185.25:6688/rtp/239.3.1.61:8104
-#EXTINF:-1 tvg-id="13" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="📺 央视频道 (363)",CCTV-07咪咕
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="📺 央视频道 (365)",CCTV-07咪咕
 http://180.154.73.187:58888/rtp/233.18.204.73:5140
-#EXTINF:-1 tvg-id="46" tvg-name="CCTV-07咪咕" tvg-logo="./pic/logosCCTV-07咪咕.png" group-title="📺 央视频道 (363)",CCTV-07咪咕
+#EXTINF:-1 tvg-id="46" tvg-name="CCTV-07咪咕" tvg-logo="./pic/logosCCTV-07咪咕.png" group-title="📺 央视频道 (365)",CCTV-07咪咕
 http://221.220.135.189:8168/rtp/239.3.1.61:8104
-#EXTINF:-1 tvg-name="CCTV-7国防科技" group-title="📺 央视频道 (363)",CCTV-7国防科技
+#EXTINF:-1 tvg-name="CCTV-7国防科技" group-title="📺 央视频道 (365)",CCTV-7国防科技
 http://223.198.227.222:4000/rtp/239.253.64.54:5140
-#EXTINF:-1 tvg-id="75" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (363)",CCTV-08咪咕
+#EXTINF:-1 tvg-id="75" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (365)",CCTV-08咪咕
 http://171.213.147.128:4022/udp/239.94.0.35:5140
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (363)",CCTV-08咪咕
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (365)",CCTV-08咪咕
 http://180.165.58.191:4022/rtp/233.18.204.74:5140
-#EXTINF:-1 tvg-id="43" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (363)",CCTV-08咪咕
+#EXTINF:-1 tvg-id="43" tvg-name="CCTV-08咪咕" tvg-logo="./pic/logosCCTV-08咪咕.png" group-title="📺 央视频道 (365)",CCTV-08咪咕
 http://221.220.135.189:8168/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-id="35" tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="📺 央视频道 (363)",CCTV-09咪咕
+#EXTINF:-1 tvg-id="35" tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV9.png" group-title="📺 央视频道 (365)",CCTV-09咪咕
 http://221.220.135.189:8168/rtp/239.3.1.62:8112
-#EXTINF:-1 tvg-id="59" tvg-name="CCTV-09咪咕" tvg-logo="./pic/logosCCTV-09咪咕.png" group-title="📺 央视频道 (363)",CCTV-09咪咕
+#EXTINF:-1 tvg-id="59" tvg-name="CCTV-09咪咕" tvg-logo="./pic/logosCCTV-09咪咕.png" group-title="📺 央视频道 (365)",CCTV-09咪咕
 http://60.16.0.36:5757/hls/10/index.m3u8
-#EXTINF:-1 tvg-id="30" tvg-name="CCTV-9" tvg-logo="./pic/logosCCTV-09咪咕.png" group-title="📺 央视频道 (363)",CCTV-09咪咕
+#EXTINF:-1 tvg-id="30" tvg-name="CCTV-9" tvg-logo="./pic/logosCCTV-09咪咕.png" group-title="📺 央视频道 (365)",CCTV-09咪咕
 http://121.57.88.206:898/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-name="CCTV-Health" group-title="📺 央视频道 (363)",CCTV-Health
+#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-name="CCTV-Health" group-title="📺 央视频道 (365)",CCTV-Health
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV-NEWS" tvg-name="CCTV-NEWS" tvg-logo="https://live.fanmingming.cn/tv/CCTV-NEWS.png" group-title="📺 央视频道 (363)",CCTV-NEWS
+#EXTINF:-1 tvg-id="CCTV-NEWS" tvg-name="CCTV-NEWS" tvg-logo="https://live.fanmingming.cn/tv/CCTV-NEWS.png" group-title="📺 央视频道 (365)",CCTV-NEWS
 http://183.11.239.36:808/hls/34/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/pan8664716/IPTV/refs/heads/main/logo/CCTV世界地理.png" group-title="📺 央视频道 (363)",CCTV-世界地理
+#EXTINF:-1 tvg-name="CCTV-世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/pan8664716/IPTV/refs/heads/main/logo/CCTV世界地理.png" group-title="📺 央视频道 (365)",CCTV-世界地理
 http://171.83.41.65:4022/rtp/239.69.1.91:10186
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/世界地理.png" group-title="📺 央视频道 (363)",CCTV-世界地理
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV-世界地理" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/世界地理.png" group-title="📺 央视频道 (365)",CCTV-世界地理
 http://220.169.100.41:10087/udp/239.76.254.57:9000
-#EXTINF:-1 tvg-name="CCTV-世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/pan8664716/IPTV/refs/heads/main/logo/CCTV世界地理.png" group-title="📺 央视频道 (363)",CCTV-世界地理
+#EXTINF:-1 tvg-name="CCTV-世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/pan8664716/IPTV/refs/heads/main/logo/CCTV世界地理.png" group-title="📺 央视频道 (365)",CCTV-世界地理
 http://118.79.113.114:6000/rtp/226.0.2.222:9688
-#EXTINF:-1 tvg-id="CCTV中国天气" tvg-name="CCTV-中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (363)",CCTV-中国天气
+#EXTINF:-1 tvg-id="CCTV中国天气" tvg-name="CCTV-中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (365)",CCTV-中国天气
 http://192.151.150.154/live/zgqx.m3u8
-#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV-中学生" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-中学生.png" group-title="📺 央视频道 (363)",CCTV-中学生
+#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV-中学生" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-中学生.png" group-title="📺 央视频道 (365)",CCTV-中学生
 http://14.145.187.183:4022/rtp/239.77.1.195:5146
-#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV中学生" tvg-logo="https://live.fanmingming.cn/tv/CCTV-中学生.png" group-title="📺 央视频道 (363)",CCTV-中学生
+#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV中学生" tvg-logo="https://live.fanmingming.cn/tv/CCTV-中学生.png" group-title="📺 央视频道 (365)",CCTV-中学生
 http://38.75.136.137:98/gslb/dsdqpub/zxs.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (363)",CCTV-兵器科技
+#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (365)",CCTV-兵器科技
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.178:5140
-#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵器科技.png" group-title="📺 央视频道 (363)",CCTV-兵器科技
+#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵器科技.png" group-title="📺 央视频道 (365)",CCTV-兵器科技
 http://124.165.232.26:8082/rtp/226.0.2.223:9696
-#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (363)",CCTV-兵器科技
+#EXTINF:-1 tvg-name="CCTV-兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (365)",CCTV-兵器科技
 http://220.169.109.72:802/udp/239.76.254.59:9000
-#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (363)",CCTV-卫生健康
+#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (365)",CCTV-卫生健康
 http://111.122.65.130:4000/rtp/238.255.2.144:5999
-#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (363)",CCTV-卫生健康
+#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (365)",CCTV-卫生健康
 http://nas.xxika.net:8188/udp/239.77.0.212:5146
-#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (363)",CCTV-卫生健康
+#EXTINF:-1 tvg-name="CCTV-卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (365)",CCTV-卫生健康
 http://www.tyio.cc:8188/udp/239.77.0.212:5146
-#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/央视台球.png" group-title="📺 央视频道 (363)",CCTV-央视台球
+#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/央视台球.png" group-title="📺 央视频道 (365)",CCTV-央视台球
 http://219.139.231.220:8989/rtp/239.69.1.98:10224
-#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/央视台球.png" group-title="📺 央视频道 (363)",CCTV-央视台球
+#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/央视台球.png" group-title="📺 央视频道 (365)",CCTV-央视台球
 http://171.83.41.65:4022/rtp/239.69.1.98:10224
-#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://live.fanmingming.cn/tv/CCTV央视台球.png" group-title="📺 央视频道 (363)",CCTV-央视台球
+#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-logo="https://live.fanmingming.cn/tv/CCTV央视台球.png" group-title="📺 央视频道 (365)",CCTV-央视台球
 http://221.232.103.122:9999/rtp/239.69.1.98:10224
-#EXTINF:-1 tvg-id="CCTV-央视文化精品" tvg-name="CCTV-央视文化精品" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-央视文化精品.png" group-title="📺 央视频道 (363)",CCTV-央视文化精品
+#EXTINF:-1 tvg-id="CCTV-央视文化精品" tvg-name="CCTV-央视文化精品" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-央视文化精品.png" group-title="📺 央视频道 (365)",CCTV-央视文化精品
 http://14.145.187.183:4022/rtp/239.253.43.13:5146
-#EXTINF:-1 tvg-id="CCTV-央视精品" tvg-name="CCTV-央视精品" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-央视精品.png" group-title="📺 央视频道 (363)",CCTV-央视精品
+#EXTINF:-1 tvg-id="CCTV-央视精品" tvg-name="CCTV-央视精品" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-央视精品.png" group-title="📺 央视频道 (365)",CCTV-央视精品
 http://14.145.187.183:4022/rtp/239.253.43.27:5146
-#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV-央视高网" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (363)",CCTV-央视高网
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV-央视高网" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (365)",CCTV-央视高网
 http://dassby.qqff.top:99/live/高尔夫网球/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV女性时尚.png" group-title="📺 央视频道 (363)",CCTV-女性时尚
+#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV女性时尚.png" group-title="📺 央视频道 (365)",CCTV-女性时尚
 http://118.79.113.114:6000/rtp/226.0.2.226:9720
-#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV女性时尚.png" group-title="📺 央视频道 (363)",CCTV-女性时尚
+#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV女性时尚.png" group-title="📺 央视频道 (365)",CCTV-女性时尚
 http://118.79.114.19:6000/rtp/226.0.2.226:9720
-#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://live.fanmingming.cn/tv/CCTV女性时尚.png" group-title="📺 央视频道 (363)",CCTV-女性时尚
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://live.fanmingming.cn/tv/CCTV女性时尚.png" group-title="📺 央视频道 (365)",CCTV-女性时尚
 http://61.145.188.90:60033/udp/239.253.43.8:5146
-#EXTINF:-1 tvg-name="CCTV-怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (363)",CCTV-怀旧剧场
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (365)",CCTV-怀旧剧场
 http://118.79.113.114:6000/rtp/226.0.2.224:9704
-#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (363)",CCTV-怀旧剧场
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV-怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (365)",CCTV-怀旧剧场
 http://61.145.188.90:50055/udp/239.253.43.5:5146
-#EXTINF:-1 tvg-id="7" tvg-name="CCTV-怀旧剧场" tvg-logo="./pic/logos怀旧剧场.png" group-title="📺 央视频道 (363)",CCTV-怀旧剧场
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV-怀旧剧场" tvg-logo="./pic/logos怀旧剧场.png" group-title="📺 央视频道 (365)",CCTV-怀旧剧场
 http://220.169.109.72:802/udp/239.76.254.53:9000
-#EXTINF:-1 tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (363)",CCTV-文化精品
+#EXTINF:-1 tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (365)",CCTV-文化精品
 http://14.154.179.162:4022/udp/239.253.43.13:5146
-#EXTINF:-1 tvg-id="CCTV文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (363)",CCTV-文化精品
+#EXTINF:-1 tvg-id="CCTV文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (365)",CCTV-文化精品
 http://61.145.188.90:60033/udp/239.253.43.13:5146
-#EXTINF:-1 tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (363)",CCTV-文化精品
+#EXTINF:-1 tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (365)",CCTV-文化精品
 http://118.79.113.114:6000/rtp/226.0.2.219:9664
-#EXTINF:-1 tvg-id="CCTV-游戏风云" tvg-name="CCTV-游戏风云" tvg-logo="https://live.fanmingming.cn/tv/CCTV-游戏风云.png" group-title="📺 央视频道 (363)",CCTV-游戏风云
+#EXTINF:-1 tvg-id="CCTV-游戏风云" tvg-name="CCTV-游戏风云" tvg-logo="https://live.fanmingming.cn/tv/CCTV-游戏风云.png" group-title="📺 央视频道 (365)",CCTV-游戏风云
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=yxfyhd
-#EXTINF:-1 tvg-name="CCTV-游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (363)",CCTV-游戏风云
+#EXTINF:-1 tvg-name="CCTV-游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (365)",CCTV-游戏风云
 http://192.151.150.154/live/yxfyhd.m3u8
-#EXTINF:-1 tvg-id="CCTV-游戏风云" tvg-name="CCTV-游戏风云" tvg-logo="https://live.fanmingming.cn/tv/CCTV-游戏风云.png" group-title="📺 央视频道 (363)",CCTV-游戏风云
+#EXTINF:-1 tvg-id="CCTV-游戏风云" tvg-name="CCTV-游戏风云" tvg-logo="https://live.fanmingming.cn/tv/CCTV-游戏风云.png" group-title="📺 央视频道 (365)",CCTV-游戏风云
 http://38.75.136.137:98/gslb/dsdqbv/yxfyhd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV-电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",CCTV-电视指南
+#EXTINF:-1 tvg-name="CCTV-电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",CCTV-电视指南
 http://183.184.46.165:8001/rtp/226.0.2.218:9656
-#EXTINF:-1 tvg-name="CCTV-电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",CCTV-电视指南
+#EXTINF:-1 tvg-name="CCTV-电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",CCTV-电视指南
 http://220.169.109.72:802/udp/239.76.254.61:9000
-#EXTINF:-1 tvg-id="CCTV电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (363)",CCTV-电视指南
+#EXTINF:-1 tvg-id="CCTV电视指南" tvg-name="CCTV-电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (365)",CCTV-电视指南
 http://124.165.232.26:8082/rtp/226.0.2.218:9656
-#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (363)",CCTV-第一剧场
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV-第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (365)",CCTV-第一剧场
 http://124.165.232.26:8082/rtp/226.0.2.221:9680
-#EXTINF:-1 tvg-name="CCTV-第一剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (363)",CCTV-第一剧场
+#EXTINF:-1 tvg-name="CCTV-第一剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (365)",CCTV-第一剧场
 http://171.83.41.65:4022/rtp/239.69.1.74:10084
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/第一剧场.png" group-title="📺 央视频道 (363)",CCTV-第一剧场
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV-第一剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/第一剧场.png" group-title="📺 央视频道 (365)",CCTV-第一剧场
 http://14.154.194.175:8188/udp/239.253.43.15:5146
-#EXTINF:-1 tvg-id="CCTV-老故事" tvg-name="CCTV-老故事" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-老故事.png" group-title="📺 央视频道 (363)",CCTV-老故事
+#EXTINF:-1 tvg-id="CCTV-老故事" tvg-name="CCTV-老故事" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-老故事.png" group-title="📺 央视频道 (365)",CCTV-老故事
 http://14.145.187.183:4022/rtp/239.77.0.220:5146
-#EXTINF:-1 tvg-id="CCTV-老故事" tvg-name="CCTV-老故事" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-老故事.png" group-title="📺 央视频道 (363)",CCTV-老故事
+#EXTINF:-1 tvg-id="CCTV-老故事" tvg-name="CCTV-老故事" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-老故事.png" group-title="📺 央视频道 (365)",CCTV-老故事
 http://14.145.187.183:4022/rtp/239.77.1.197:5146
-#EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (363)",CCTV-风云剧场
+#EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV-风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (365)",CCTV-风云剧场
 http://124.165.232.26:8085/rtp/226.0.2.227:9728
-#EXTINF:-1 tvg-name="CCTV-风云剧场" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (363)",CCTV-风云剧场
+#EXTINF:-1 tvg-name="CCTV-风云剧场" tvg-logo="https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (365)",CCTV-风云剧场
 http://rongrong.synology.me:14022/rtp/233.18.204.183:5140
-#EXTINF:-1 tvg-name="CCTV-风云剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (363)",CCTV-风云剧场
+#EXTINF:-1 tvg-name="CCTV-风云剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (365)",CCTV-风云剧场
 http://shenhua.asuscomm.com:8888/rtp/233.18.204.183:5140
-#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (363)",CCTV-风云足球
+#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (365)",CCTV-风云足球
 http://118.79.114.19:6000/rtp/226.0.2.225:9712
-#EXTINF:-1 tvg-id="风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV风云足球.png" group-title="📺 央视频道 (363)",CCTV-风云足球
+#EXTINF:-1 tvg-id="风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV风云足球.png" group-title="📺 央视频道 (365)",CCTV-风云足球
 http://118.79.113.114:6000/rtp/226.0.2.225:9712
-#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (363)",CCTV-风云足球
+#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (365)",CCTV-风云足球
 http://183.184.46.165:8001/rtp/226.0.2.225:9712
-#EXTINF:-1 tvg-id="CCTV风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云音乐.png" group-title="📺 央视频道 (363)",CCTV-风云音乐
+#EXTINF:-1 tvg-id="CCTV风云音乐" tvg-name="CCTV-风云音乐" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云音乐.png" group-title="📺 央视频道 (365)",CCTV-风云音乐
 http://61.145.188.90:50055/udp/239.253.43.6:5146
-#EXTINF:-1 tvg-name="CCTV-风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风云音乐.png" group-title="📺 央视频道 (363)",CCTV-风云音乐
+#EXTINF:-1 tvg-name="CCTV-风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风云音乐.png" group-title="📺 央视频道 (365)",CCTV-风云音乐
 http://183.184.46.165:8001/rtp/226.0.2.220:9672
-#EXTINF:-1 tvg-id="37" tvg-name="CCTV-风云音乐" tvg-logo="./pic/logos风云音乐.png" group-title="📺 央视频道 (363)",CCTV-风云音乐
+#EXTINF:-1 tvg-id="37" tvg-name="CCTV-风云音乐" tvg-logo="./pic/logos风云音乐.png" group-title="📺 央视频道 (365)",CCTV-风云音乐
 http://220.169.109.72:802/udp/239.76.254.51:9000
-#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV-高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV-高尔夫·网球
+#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV-高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV-高尔夫·网球
 http://61.145.188.90:60033/udp/239.253.43.12:5146
-#EXTINF:-1 tvg-name="CCTV-高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV-高尔夫·网球
+#EXTINF:-1 tvg-name="CCTV-高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV-高尔夫·网球
 http://113.104.186.124:7088/udp/239.253.43.12:5146
-#EXTINF:-1 tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV-高尔夫网球
+#EXTINF:-1 tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV-高尔夫网球
 http://171.83.41.65:4022/rtp/239.69.1.83:10138
-#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV-高尔夫网球
+#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV-高尔夫网球
 http://124.165.232.26:8085/rtp/226.0.2.217:9648
-#EXTINF:-1 tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV-高尔夫网球
+#EXTINF:-1 tvg-name="CCTV-高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV-高尔夫网球
 http://118.79.113.114:6000/rtp/226.0.2.217:9648
-#EXTINF:-1 tvg-id="583727" tvg-name="CCTV-16" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_16_%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="📺 央视频道 (363)",CCTV 16 超
+#EXTINF:-1 tvg-id="583727" tvg-name="CCTV-16" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/CCTV_16_%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="📺 央视频道 (365)",CCTV 16 超
 https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 tvg-name="CCTV1港澳版" group-title="📺 央视频道 (363)",CCTV1港澳版
+#EXTINF:-1 tvg-name="CCTV1港澳版" group-title="📺 央视频道 (365)",CCTV1港澳版
 https://cdn.qd.je/163189/cctv1
-#EXTINF:-1 tvg-name="CCTV1港澳版" group-title="📺 央视频道 (363)",CCTV1港澳版
+#EXTINF:-1 tvg-name="CCTV1港澳版" group-title="📺 央视频道 (365)",CCTV1港澳版
 https://cdn6.cc.cd/163189/cctv1
-#EXTINF:-1 tvg-id="492872" tvg-name="CCTV-4" tvg-logo="https://jrys.top/channellogo/CCTV4.png" group-title="📺 央视频道 (363)",CCTV4-央視
+#EXTINF:-1 tvg-id="492872" tvg-name="CCTV-4" tvg-logo="https://jrys.top/channellogo/CCTV4.png" group-title="📺 央视频道 (365)",CCTV4-央視
 http://sg.jjg.ccwu.cc/stream/live1034.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1 tvg-id="27" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4欧洲
+#EXTINF:-1 tvg-id="27" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4欧洲
 http://175.164.188.203:8188/rtp/232.0.0.53:1234
-#EXTINF:-1 tvg-id="32" tvg-name="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4欧洲
+#EXTINF:-1 tvg-id="32" tvg-name="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4欧洲
 http://123.112.181.227:4022/rtp/239.3.1.213:4220
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4欧洲
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV-4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4欧洲
 http://121.29.90.151:7077/rtp/239.253.93.192:6370
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4美洲
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4美洲
 http://123.112.210.241:4022/rtp/239.3.1.214:4220
-#EXTINF:-1 tvg-id="26" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4美洲
+#EXTINF:-1 tvg-id="26" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4美洲
 http://175.164.188.203:8188/rtp/232.0.0.59:1234
-#EXTINF:-1 tvg-id="17" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (363)",CCTV4美洲
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV-4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="📺 央视频道 (365)",CCTV4美洲
 http://121.29.90.151:7077/rtp/239.253.93.193:6371
-#EXTINF:-1 tvg-id="CCTV5+体育 -测试" tvg-name="CCTV5+体育 -测试" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV5+体育 -测试.png" group-title="📺 央视频道 (363)",CCTV5+体育 -测试
+#EXTINF:-1 tvg-id="CCTV5+体育 -测试" tvg-name="CCTV5+体育 -测试" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV5+体育 -测试.png" group-title="📺 央视频道 (365)",CCTV5+体育 -测试
 http://14.145.187.183:4022/rtp/239.77.0.87:5146
-#EXTINF:-1 tvg-name="CCTV5＋" group-title="📺 央视频道 (363)",CCTV5＋
+#EXTINF:-1 tvg-name="CCTV5＋" group-title="📺 央视频道 (365)",CCTV5＋
 http://124.88.73.78:8901/CCTV-5＋体育赛事?cors
-#EXTINF:-1 tvg-name="CCTV6电影1080p" group-title="📺 央视频道 (363)",CCTV6电影1080p
+#EXTINF:-1 tvg-name="CCTV6电影1080p" group-title="📺 央视频道 (365)",CCTV6电影1080p
 http://kouki.pro:8888/udp/239.49.8.76:8000
-#EXTINF:-1 tvg-id="CCTVKunnamkulam.in@SD" tvg-name="CCTV Kunnamkulam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png" group-title="📺 央视频道 (363)",CCTV Kunnamkulam
+#EXTINF:-1 tvg-id="CCTVKunnamkulam.in@SD" tvg-name="CCTV Kunnamkulam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png" group-title="📺 央视频道 (365)",CCTV Kunnamkulam
 https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="CCTVNEWS" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTVNEWS.png" group-title="📺 央视频道 (363)",CCTVNEWS
+#EXTINF:-1 tvg-name="CCTVNEWS" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTVNEWS.png" group-title="📺 央视频道 (365)",CCTVNEWS
 http://144.255.36.56:8288/rtp/239.21.1.10:5002
-#EXTINF:-1 tvg-name="CCTVNEWS" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTVNEWS.png" group-title="📺 央视频道 (363)",CCTVNEWS
+#EXTINF:-1 tvg-name="CCTVNEWS" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTVNEWS.png" group-title="📺 央视频道 (365)",CCTVNEWS
 http://123.168.210.194:6777/rtp/239.21.1.10:5002
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (363)",CCTV世界地理
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (365)",CCTV世界地理
 http://124.235.218.154:8800/rtp/239.37.0.79:5540
-#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://simlive.github.io/tvlogo/img/CCTVsjdl.png" group-title="📺 央视频道 (363)",CCTV世界地理
+#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://simlive.github.io/tvlogo/img/CCTVsjdl.png" group-title="📺 央视频道 (365)",CCTV世界地理
 http://202.99.136.208:8188/rtp/239.253.92.131:6113
-#EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/世界地理.png" group-title="📺 央视频道 (363)",CCTV世界地理
+#EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/世界地理.png" group-title="📺 央视频道 (365)",CCTV世界地理
 http://60.30.67.44:8834/rtp/225.1.2.171:5002
-#EXTINF:-1 tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (363)",CCTV中国天气
+#EXTINF:-1 tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (365)",CCTV中国天气
 http://www.893224162.xyz:8188/rtp/239.94.1.167:5140
-#EXTINF:-1 tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (363)",CCTV中国天气
+#EXTINF:-1 tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (365)",CCTV中国天气
 http://e3.woc.iiiya.cn:18888/rtp/239.61.2.64:8378
-#EXTINF:-1 tvg-id="CCTV-中国天气" tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (363)",CCTV中国天气
+#EXTINF:-1 tvg-id="CCTV-中国天气" tvg-name="CCTV中国天气" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/中国天气.png" group-title="📺 央视频道 (365)",CCTV中国天气
 http://204.12.221.218:8181/3m1080p/zgqx.m3u8
-#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV中学生" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-中学生.png" group-title="📺 央视频道 (363)",CCTV中学生
+#EXTINF:-1 tvg-id="CCTV-中学生" tvg-name="CCTV中学生" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-中学生.png" group-title="📺 央视频道 (365)",CCTV中学生
 http://198.204.228.26/live/zxs.m3u8
-#EXTINF:-1 tvg-id="中学生" tvg-name="CCTV中学生" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV中学生.png" group-title="📺 央视频道 (363)",CCTV中学生
+#EXTINF:-1 tvg-id="中学生" tvg-name="CCTV中学生" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV中学生.png" group-title="📺 央视频道 (365)",CCTV中学生
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zxs
-#EXTINF:-1 tvg-id="zxs" tvg-name="CCTV中学生" tvg-logo="http://tb.91kds.cn/tb/zyxy-zxs.jpg" group-title="📺 央视频道 (363)",CCTV中学生
+#EXTINF:-1 tvg-id="zxs" tvg-name="CCTV中学生" tvg-logo="http://tb.91kds.cn/tb/zyxy-zxs.jpg" group-title="📺 央视频道 (365)",CCTV中学生
 http://38.75.136.137:98/gslb/dsdqbv/zxs.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV俄语" group-title="📺 央视频道 (363)",CCTV俄语
+#EXTINF:-1 tvg-name="CCTV俄语" group-title="📺 央视频道 (365)",CCTV俄语
 http://k.061899.xyz/k.php?id=cgtnr
-#EXTINF:-1 tvg-name="CCTV俄语" group-title="📺 央视频道 (363)",CCTV俄语
+#EXTINF:-1 tvg-name="CCTV俄语" group-title="📺 央视频道 (365)",CCTV俄语
 http://1.56.158.197:4022/rtp/229.58.190.20:5000
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (363)",CCTV兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (365)",CCTV兵器科技
 http://60.4.28.142:4000/rtp/239.253.93.47:6435
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (363)",CCTV兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (365)",CCTV兵器科技
 http://117.9.47.27:4022/rtp/225.1.2.166:5002
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (363)",CCTV兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://live.fanmingming.cn/tv/CCTV兵器科技.png" group-title="📺 央视频道 (365)",CCTV兵器科技
 http://111.227.173.10:4022/rtp/239.254.201.225:7249
-#EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (363)",CCTV卫生健康
+#EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/卫生健康.png" group-title="📺 央视频道 (365)",CCTV卫生健康
 http://36.106.104.2:8118/rtp/239.5.1.131:5000
-#EXTINF:-1 tvg-id="卫生健康" tvg-name="CCTV卫生健康" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV卫生健康.png" group-title="📺 央视频道 (363)",CCTV卫生健康
+#EXTINF:-1 tvg-id="卫生健康" tvg-name="CCTV卫生健康" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV卫生健康.png" group-title="📺 央视频道 (365)",CCTV卫生健康
 http://124.235.218.154:8800/rtp/239.37.0.229:5540
-#EXTINF:-1 tvg-id="cctv_ystq" tvg-name="CCTV 台球" tvg-logo="http://tb.91kds.cn/tb/cctv.png" group-title="📺 央视频道 (363)",CCTV 台球
+#EXTINF:-1 tvg-id="cctv_ystq" tvg-name="CCTV 台球" tvg-logo="http://tb.91kds.cn/tb/cctv.png" group-title="📺 央视频道 (365)",CCTV 台球
 http://38.75.136.137:98/gslb/dsdqbv/ystq.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://live.fanmingming.cn/tv/CCTV央视台球.png" group-title="📺 央视频道 (363)",CCTV央视台球
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://live.fanmingming.cn/tv/CCTV央视台球.png" group-title="📺 央视频道 (365)",CCTV央视台球
 http://180.165.58.191:4022/rtp/233.18.204.177:5140
-#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV央视台球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/央视台球.png" group-title="📺 央视频道 (363)",CCTV央视台球
+#EXTINF:-1 tvg-id="CCTV央视台球" tvg-name="CCTV央视台球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/央视台球.png" group-title="📺 央视频道 (365)",CCTV央视台球
 http://117.9.45.83:8188/rtp/225.1.2.170:5002
-#EXTINF:-1 tvg-id="央视台球" tvg-name="CCTV央视台球" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV央视台球.png" group-title="📺 央视频道 (363)",CCTV央视台球
+#EXTINF:-1 tvg-id="央视台球" tvg-name="CCTV央视台球" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/CCTV央视台球.png" group-title="📺 央视频道 (365)",CCTV央视台球
 http://117.8.140.103:8834/rtp/225.1.2.170:5002
-#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (363)",CCTV央视文化精品
+#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (365)",CCTV央视文化精品
 http://60.4.28.142:4000/rtp/239.253.93.175:6439
-#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (363)",CCTV央视文化精品
+#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (365)",CCTV央视文化精品
 http://120.0.49.216:9999/rtp/239.253.93.175:6439
-#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (363)",CCTV央视文化精品
+#EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://epg.112114.xyz/logo/CCTV央视文化精品.png" group-title="📺 央视频道 (365)",CCTV央视文化精品
 http://223.10.160.169:8459/udp/239.1.1.91:8091
-#EXTINF:-1 tvg-id="5" tvg-name="CCTV女性时尚" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/女性时尚.png" group-title="📺 央视频道 (363)",CCTV女性时尚
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV女性时尚" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/女性时尚.png" group-title="📺 央视频道 (365)",CCTV女性时尚
 http://180.154.73.87:58888/rtp/233.18.204.180:5140
-#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (363)",CCTV女性时尚
+#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (365)",CCTV女性时尚
 http://60.4.28.14:8077/rtp/239.253.92.144:6114
-#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/女性时尚.png" group-title="📺 央视频道 (363)",CCTV女性时尚
+#EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV-女性时尚" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/女性时尚.png" group-title="📺 央视频道 (365)",CCTV女性时尚
 http://124.165.232.26:8084/rtp/226.0.2.226:9720
-#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV少儿" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-14.png" group-title="📺 央视频道 (363)",CCTV少儿
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV少儿" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/icons/CCTV-14.png" group-title="📺 央视频道 (365)",CCTV少儿
 http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV少儿" tvg-name="CCTV少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTV%E5%B0%91%E5%84%BF.png" group-title="📺 央视频道 (363)",CCTV少儿
+#EXTINF:-1 tvg-id="CCTV少儿" tvg-name="CCTV少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/Jarrey/iptv_logo/main/tv/CCTV%E5%B0%91%E5%84%BF.png" group-title="📺 央视频道 (365)",CCTV少儿
 http://221.7.175.154:8445/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (363)",CCTV怀旧剧场
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (365)",CCTV怀旧剧场
 http://121.29.90.151:7077/rtp/239.253.93.252:6430
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (363)",CCTV怀旧剧场
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="📺 央视频道 (365)",CCTV怀旧剧场
 http://175.164.188.203:8188/rtp/232.0.0.38:1234
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (363)",CCTV怀旧剧场
+#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV怀旧剧场.png" group-title="📺 央视频道 (365)",CCTV怀旧剧场
 http://120.0.49.216:9999/rtp/239.253.93.252:6430
-#EXTINF:-1 tvg-id="CCTV文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (363)",CCTV文化精品
+#EXTINF:-1 tvg-id="CCTV文化精品" tvg-name="CCTV-文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV文化精品.png" group-title="📺 央视频道 (365)",CCTV文化精品
 http://124.165.232.26:8085/rtp/226.0.2.219:9664
-#EXTINF:-1 tvg-id="8" tvg-name="文化精品" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/文化精品.png" group-title="📺 央视频道 (363)",CCTV文化精品
+#EXTINF:-1 tvg-id="8" tvg-name="文化精品" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/文化精品.png" group-title="📺 央视频道 (365)",CCTV文化精品
 http://180.154.73.187:58888/rtp/233.18.204.186:5140
-#EXTINF:-1 tvg-id="16" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (363)",CCTV文化精品
+#EXTINF:-1 tvg-id="16" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (365)",CCTV文化精品
 http://204.12.221.218:8181/3m1080p/ysjp.m3u8
-#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (363)",CCTV梨园
+#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (365)",CCTV梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=8943ae739363158abc1ad910e2c8f1ee&wsTime=1796630621
-#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (363)",CCTV梨园
+#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (365)",CCTV梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=45ee4d63dfaad1d79f8ca47c3e3ae162&wsTime=1796025812
-#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (363)",CCTV梨园
+#EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV-梨园" tvg-logo="https://live.fanmingming.cn/tv/CCTV梨园.png" group-title="📺 央视频道 (365)",CCTV梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=975c2c42fbaf3474e5b5da406653f22d&wsTime=1772510349
-#EXTINF:-1 tvg-name="CCTV法语" group-title="📺 央视频道 (363)",CCTV法语
+#EXTINF:-1 tvg-name="CCTV法语" group-title="📺 央视频道 (365)",CCTV法语
 http://1.56.158.197:4022/rtp/229.58.190.8:5000
-#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (363)",CCTV游戏风云
+#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (365)",CCTV游戏风云
 http://sagrad.org:8181/3m1080p/yxfyhd.m3u8
-#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (363)",CCTV游戏风云
+#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (365)",CCTV游戏风云
 http://38.75.136.137:98/gslb/dsdqpub/yxfyhd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (363)",CCTV游戏风云
+#EXTINF:-1 tvg-name="CCTV游戏风云" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/游戏风云.png" group-title="📺 央视频道 (365)",CCTV游戏风云
 http://204.12.221.218:8181/3m1080p/yxfyhd.m3u8
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (363)",CCTV电视指南
+#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (365)",CCTV电视指南
 http://111.226.232.87:10010/rtp/239.254.201.217:7250
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (363)",CCTV电视指南
+#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="📺 央视频道 (365)",CCTV电视指南
 http://111.227.173.10:4022/rtp/239.254.201.217:7250
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",CCTV电视指南
+#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://cdn.jsdelivr.net/gh/Hawaiine/Oasisic-IPTV@main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",CCTV电视指南
 http://202.99.136.208:8188/rtp/239.253.93.249:6427
-#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (363)",CCTV第一剧场
+#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (365)",CCTV第一剧场
 http://120.0.49.216:9999/rtp/239.253.93.138:6428
-#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (363)",CCTV第一剧场
+#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV第一剧场.png" group-title="📺 央视频道 (365)",CCTV第一剧场
 http://175.164.188.203:8188/rtp/232.0.0.29:1234
-#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV第一剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/第一剧场.png" group-title="📺 央视频道 (363)",CCTV第一剧场
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV第一剧场" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/第一剧场.png" group-title="📺 央视频道 (365)",CCTV第一剧场
 http://60.30.67.44:8834/rtp/225.1.2.175:5002
-#EXTINF:-1 tvg-name="CCTV英语新闻" group-title="📺 央视频道 (363)",CCTV英语新闻
+#EXTINF:-1 tvg-name="CCTV英语新闻" group-title="📺 央视频道 (365)",CCTV英语新闻
 http://1.56.158.197:4022/rtp/229.58.190.138:5000
-#EXTINF:-1 tvg-id="CCTV音乐" tvg-name="CCTV音乐" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV音乐.png" group-title="📺 央视频道 (363)",CCTV音乐
+#EXTINF:-1 tvg-id="CCTV音乐" tvg-name="CCTV音乐" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV音乐.png" group-title="📺 央视频道 (365)",CCTV音乐
 http://112.99.193.34:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (363)",CCTV风云剧场
+#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (365)",CCTV风云剧场
 http://120.0.49.216:9999/rtp/239.253.93.251:6429
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (363)",CCTV风云剧场
+#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (365)",CCTV风云剧场
 http://117.9.47.27:4022/rtp/225.1.2.174:5002
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (363)",CCTV风云剧场
+#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云剧场.png" group-title="📺 央视频道 (365)",CCTV风云剧场
 http://60.4.28.142:4000/rtp/239.253.93.251:6429
-#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/世界地理.png" group-title="📺 央视频道 (363)",CCTV风云足球
+#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/世界地理.png" group-title="📺 央视频道 (365)",CCTV风云足球
 http://111.227.173.10:4022/rtp/239.254.201.222:7251
-#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/世界地理.png" group-title="📺 央视频道 (363)",CCTV风云足球
+#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/世界地理.png" group-title="📺 央视频道 (365)",CCTV风云足球
 http://183.11.239.36:808/hls/11/index.m3u8
-#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (363)",CCTV风云足球
+#EXTINF:-1 tvg-id="CCTV风云足球" tvg-name="CCTV-风云足球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/风云足球.png" group-title="📺 央视频道 (365)",CCTV风云足球
 http://124.165.232.26:8085/rtp/226.0.2.225:9712
-#EXTINF:-1 tvg-id="39" tvg-name="CCTV风云音乐" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/风云音乐.png" group-title="📺 央视频道 (363)",CCTV风云音乐
+#EXTINF:-1 tvg-id="39" tvg-name="CCTV风云音乐" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/风云音乐.png" group-title="📺 央视频道 (365)",CCTV风云音乐
 http://223.8.183.65:8066/udp/239.1.1.96:8096
-#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风云音乐.png" group-title="📺 央视频道 (363)",CCTV风云音乐
+#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风云音乐.png" group-title="📺 央视频道 (365)",CCTV风云音乐
 http://111.122.65.130:4000/rtp/238.255.2.24:5999
-#EXTINF:-1 tvg-id="34" tvg-name="CCTV风云音乐" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/风云音乐.png" group-title="📺 央视频道 (363)",CCTV风云音乐
+#EXTINF:-1 tvg-id="34" tvg-name="CCTV风云音乐" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/风云音乐.png" group-title="📺 央视频道 (365)",CCTV风云音乐
 http://180.154.73.87:58888/rtp/233.18.204.185:5140
-#EXTINF:-1 tvg-name="CCTV高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV高尔夫·网球
+#EXTINF:-1 tvg-name="CCTV高尔夫·网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV高尔夫·网球
 http://emby.xlangnan.cn:8189/rtp/239.254.201.223:7252
-#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV高尔夫网球
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/CCTV高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV高尔夫网球
 http://117.8.143.54:8834/rtp/225.1.2.169:5002
-#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV高尔夫网球
+#EXTINF:-1 tvg-name="CCTV高尔夫网球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV高尔夫网球
 http://36.106.104.2:8118/rtp/239.5.1.120:5000
-#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV高尔夫网球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/高尔夫网球.png" group-title="📺 央视频道 (363)",CCTV高尔夫网球
+#EXTINF:-1 tvg-id="CCTV高尔夫网球" tvg-name="CCTV高尔夫网球" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/高尔夫网球.png" group-title="📺 央视频道 (365)",CCTV高尔夫网球
 http://60.30.67.44:8834/rtp/225.1.2.169:5002
-#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (363)",GCTN英语
+#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (365)",GCTN英语
 http://121.237.245.5:8888/rtp/239.49.0.9:8064
-#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (363)",GCTN英语
+#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (365)",GCTN英语
 http://180.114.247.52:8800/rtp/239.49.0.9:8064
-#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (363)",GCTN英语
+#EXTINF:-1 tvg-name="GCTN英语" tvg-logo="https://live.fanmingming.cn/tv/GCTN英语.png" group-title="📺 央视频道 (365)",GCTN英语
 http://180.114.245.203:8800/rtp/239.49.0.9:8064
-#EXTINF:-1 tvg-id="3" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (363)",世界地理
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (365)",世界地理
 http://180.154.73.187:58888/rtp/233.18.204.179:5140
-#EXTINF:-1 tvg-id="10" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (363)",世界地理
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (365)",世界地理
 http://111.122.65.130:4000/rtp/238.255.2.26:5999
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV-世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (363)",世界地理
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV-世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="📺 央视频道 (365)",世界地理
 http://171.83.46.66:4022/rtp/239.69.1.91:10186
-#EXTINF:-1 tvg-id="9" tvg-name="CCTV兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (363)",兵器科技
+#EXTINF:-1 tvg-id="9" tvg-name="CCTV兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (365)",兵器科技
 http://180.154.73.87:58888/rtp/233.18.204.178:5140
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (363)",兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (365)",兵器科技
 http://124.112.188.208:4022/rtp/238.1.79.56:4584
-#EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (363)",兵器科技
+#EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="📺 央视频道 (365)",兵器科技
 http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="卫生健康" tvg-name="CCTV-卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (363)",卫生健康
+#EXTINF:-1 tvg-id="卫生健康" tvg-name="CCTV-卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (365)",卫生健康
 http://204.12.221.218:8181/3m1080p/wsjk.m3u8
-#EXTINF:-1 tvg-id="卫生健康" tvg-name="卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (363)",卫生健康
+#EXTINF:-1 tvg-id="卫生健康" tvg-name="卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (365)",卫生健康
 http://sagrad.org:8181/3m1080p/wsjk.m3u8
-#EXTINF:-1 tvg-id="卫生健康" tvg-name="卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (363)",卫生健康
+#EXTINF:-1 tvg-id="卫生健康" tvg-name="卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="📺 央视频道 (365)",卫生健康
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
-#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="📺 央视频道 (363)",央视台球
+#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="📺 央视频道 (365)",央视台球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
-#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (363)",央视台球
+#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (365)",央视台球
 http://111.122.65.130:4000/rtp/238.255.2.224:5999
-#EXTINF:-1 tvg-id="3" tvg-name="央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (363)",央视台球
+#EXTINF:-1 tvg-id="3" tvg-name="央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="📺 央视频道 (365)",央视台球
 http://180.154.73.187:58888/rtp/233.18.204.177:5140
-#EXTINF:-1 tvg-id="11" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (363)",央视文化
+#EXTINF:-1 tvg-id="11" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (365)",央视文化
 http://120.238.84.45:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="央视文化" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (363)",央视文化
+#EXTINF:-1 tvg-name="央视文化" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (365)",央视文化
 http://120.196.235.42:9901/tsfile/live/1099_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="17" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (363)",央视文化精品
+#EXTINF:-1 tvg-id="17" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (365)",央视文化精品
 http://198.204.228.26/live/ysjp.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (363)",央视文化精品
+#EXTINF:-1 tvg-id="14" tvg-name="文化精品" tvg-logo="./pic/logos文化精品.png" group-title="📺 央视频道 (365)",央视文化精品
 http://192.151.150.154/live/ysjp.m3u8
-#EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/央视文化精品.png" group-title="📺 央视频道 (363)",央视文化精品
+#EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/央视文化精品.png" group-title="📺 央视频道 (365)",央视文化精品
 http://183.11.239.36:808/hls/97/index.m3u8
-#EXTINF:-1 tvg-id="CCTV+" tvg-name="央视新闻·正直播(CCTV+官方-600P)" group-title="📺 央视频道 (363)",央视新闻·正直播(CCTV+官方-600P)
+#EXTINF:-1 tvg-id="CCTV+" tvg-name="央视新闻·正直播(CCTV+官方-600P)" group-title="📺 央视频道 (365)",央视新闻·正直播(CCTV+官方-600P)
 http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w1018196661_b1000000.m3u8
-#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (363)",央视精品
+#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (365)",央视精品
 http://221.7.49.226:50085/tsfile/live/0017_11.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (363)",央视精品
+#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (365)",央视精品
 http://rongrong.synology.me:14022/rtp/233.18.204.186:5140
-#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (363)",央视精品
+#EXTINF:-1 tvg-name="央视精品" group-title="📺 央视频道 (365)",央视精品
 http://emby.xlangnan.cn:8189/rtp/239.254.201.229:7260
-#EXTINF:-1 tvg-name="央视网美学" tvg-logo="https://live.yang-1989.eu.org/logo/douyin/48025733893" group-title="📺 央视频道 (363)",央视网美学
+#EXTINF:-1 tvg-name="央视网美学" tvg-logo="https://live.yang-1989.eu.org/logo/douyin/48025733893" group-title="📺 央视频道 (365)",央视网美学
 https://live.yang-1989.eu.org/douyin/48025733893
-#EXTINF:-1 tvg-id="女性时尚" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (363)",女性时尚
+#EXTINF:-1 tvg-id="女性时尚" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (365)",女性时尚
 http://111.61.236.247:9081/hls/59/index.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (363)",女性时尚
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (365)",女性时尚
 http://36.106.104.2:8118/rtp/239.5.1.127:5000
-#EXTINF:-1 tvg-id="4" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (363)",女性时尚
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="📺 央视频道 (365)",女性时尚
 http://180.154.73.187:58888/rtp/233.18.204.180:5140
-#EXTINF:-1 tvg-id="3" tvg-name="CCTV电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",电视指南
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",电视指南
 http://117.8.140.103:8834/rtp/225.1.2.167:5002
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",电视指南
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",电视指南
 http://117.9.45.83:8188/rtp/225.1.2.167:5002
-#EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (363)",电视指南
+#EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="📺 央视频道 (365)",电视指南
 http://14.145.187.183:4022/rtp/239.253.43.19:5146
 #EXTINF:-1 tvg-id="19" tvg-name="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📡 卫视频道 (231)",湖南卫视
 http://171.213.136.47:4022/udp/239.94.0.116:5140
