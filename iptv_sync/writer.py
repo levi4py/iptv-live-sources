@@ -22,7 +22,7 @@ _CLASSIC_CN_GROUPS = (
     "🎬 影视剧场",
     "⚽ 体育赛事",
 )
-_CLASSIC_CN_EXCLUDE_RE = re.compile(r"91\s*康|康先生", re.IGNORECASE)
+_CLASSIC_CN_EXCLUDE_RE = re.compile(r"91\s*康|康先生|美国之音|\bvoa\b|voa-|爆操", re.IGNORECASE)
 
 
 def _escape_attr(value: str) -> str:

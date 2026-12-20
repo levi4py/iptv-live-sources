@@ -97,6 +97,9 @@ def test_writer_classic_cn_playlist_filters_groups_and_spam(tmp_path: Path):
         CheckResult(channel=Channel(name="湖南卫视", group="📡 卫视频道", url="http://cn/2.m3u8"), ok=True, mode="direct", latency_ms=110.0),
         CheckResult(channel=Channel(name="北京文艺", group="🏙️ 地方频道", url="http://cn/3.m3u8"), ok=True, mode="direct", latency_ms=120.0),
         CheckResult(channel=Channel(name="91康先生-测试", group="🏙️ 地方频道", url="http://bad/4.m3u8"), ok=True, mode="direct", latency_ms=130.0),
+        CheckResult(channel=Channel(name="VoA TV China (1080p)", group="📺 央视频道", url="http://bad/voa.m3u8"), ok=True, mode="direct", latency_ms=131.0),
+        CheckResult(channel=Channel(name="美国之音中文", group="📺 央视频道", url="http://bad/voacn.m3u8"), ok=True, mode="direct", latency_ms=132.0),
+        CheckResult(channel=Channel(name="JDYP-021爆操测试", group="🎬 影视剧场", url="http://bad/bc.m3u8"), ok=True, mode="direct", latency_ms=133.0),
         CheckResult(channel=Channel(name="电影台", group="🎬 影视剧场", url="http://cn/5.m3u8"), ok=True, mode="direct", latency_ms=140.0),
         CheckResult(channel=Channel(name="体育台", group="⚽ 体育赛事", url="http://cn/6.m3u8"), ok=True, mode="direct", latency_ms=150.0),
         CheckResult(channel=Channel(name="少儿台", group="🧸 少儿动画", url="http://cn/7.m3u8"), ok=True, mode="direct", latency_ms=160.0),
@@ -118,6 +121,9 @@ def test_writer_classic_cn_playlist_filters_groups_and_spam(tmp_path: Path):
     assert paths["classic_cn"].name == "大陆经典.m3u"
     assert 'group-title="📊 合计 5 条 / 5 组"' in classic_text
     assert "91康先生" not in classic_text
+    assert "VoA" not in classic_text
+    assert "美国之音" not in classic_text
+    assert "爆操" not in classic_text
     assert "少儿台" not in classic_text
     assert "CNN" not in classic_text
     assert "CCTV-1 综合" in classic_text
