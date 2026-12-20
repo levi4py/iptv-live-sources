@@ -18,6 +18,43 @@ max_playlist_depth: 2
 # 输出目录（相对项目根目录或绝对路径）
 output_dir: "output"
 
+# 同分组内每个同名频道最多保留的最快备用线路数（0 或留空表示不限制）
+max_links_per_channel: 5
+
+# 双环境增量缓存设置（保存直连与 VPN/代理各自测通的结果，自动合并保留两边有效源）
+cache_dir: "cache"
+cache_max_age_days: 7
+
+# 地区锁状态码（海外分组命中这些状态码时保留并标注 "-需对应地区代理"，仅剔除 404/410/死链）
+geo_blocked_statuses:
+  - 403
+  - 451
+
+# 赛事按需开播分组（非比赛时段无流，只要不是 404/410/域名死链则保留并标注）
+event_groups:
+  - "赛事-NBA"
+  - "赛事-F1"
+  - "咪咕视频①"
+  - "咪咕视频②"
+
+# 大陆外分组关键词（用于自动识别社区/第三方源里的港澳台与海外分组）
+overseas_group_keywords:
+  - "港澳台"
+  - "港·澳·台"
+  - "香港"
+  - "台湾"
+  - "湾湾"
+  - "澳门"
+  - "海外"
+  - "美国"
+  - "日本"
+  - "韩国"
+  - "英国"
+  - "法国"
+  - "加拿大"
+  - "新加坡"
+  - "马来西亚"
+
 # 过滤规则：直接丢弃的分组
 exclude_groups:
   - "V6网络专用"
@@ -53,10 +90,103 @@ overseas_groups:
   - "法国频道"
   - "加拿大频道"
   - "国际频道"
+  - "新加坡频道"
+  - "马来西亚频道"
   - "4K/UHD频道"
   - "赛事-NBA"
   - "赛事-F1"
   - "埋堆堆频道"
+
+# 精选 GitHub / 网络开源直播源（均已实测 200 OK）
+community_sources:
+  - name: "Guovin/iptv-api"
+    url: "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+    enabled: true
+  - name: "suxuang/myIPTV"
+    url: "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"
+    enabled: true
+  - name: "YanG-1989/m3u"
+    url: "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
+    enabled: true
+  - name: "Kimentanm/aptv"
+    url: "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    enabled: true
+  - name: "YueChan/Live"
+    url: "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+    enabled: true
+  - name: "BurningC4/Chinese-IPTV"
+    url: "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u"
+    enabled: true
+  - name: "iptv-org/cn"
+    url: "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    default_group: "地方频道"
+    enabled: true
+  - name: "iptv-org/hk"
+    url: "https://iptv-org.github.io/iptv/countries/hk.m3u"
+    default_group: "香港频道①"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/tw"
+    url: "https://iptv-org.github.io/iptv/countries/tw.m3u"
+    default_group: "湾湾频道①"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/us"
+    url: "https://iptv-org.github.io/iptv/countries/us.m3u"
+    default_group: "美国频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/jp"
+    url: "https://iptv-org.github.io/iptv/countries/jp.m3u"
+    default_group: "日本频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/kr"
+    url: "https://iptv-org.github.io/iptv/countries/kr.m3u"
+    default_group: "韩国频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/uk"
+    url: "https://iptv-org.github.io/iptv/countries/uk.m3u"
+    default_group: "英国频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/fr"
+    url: "https://iptv-org.github.io/iptv/countries/fr.m3u"
+    default_group: "法国频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/ca"
+    url: "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    default_group: "加拿大频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/sg"
+    url: "https://iptv-org.github.io/iptv/countries/sg.m3u"
+    default_group: "新加坡频道"
+    is_overseas: true
+    enabled: true
+  - name: "iptv-org/my"
+    url: "https://iptv-org.github.io/iptv/countries/my.m3u"
+    default_group: "马来西亚频道"
+    is_overseas: true
+    enabled: true
+
+# 可选：GitHub Search API 自动发现最新更新的 IPTV 仓库（可通过 CLI --discover 开启）
+github_discovery:
+  enabled: false
+  queries:
+    - "iptv live m3u"
+    - "tvbox ipv4 m3u"
+  max_repos: 5
+  candidate_paths:
+    - "live.m3u"
+    - "ipv4.m3u"
+    - "result.m3u"
+    - "iptv.m3u"
+    - "Gather.m3u"
+    - "output/result.m3u"
+    - "live.txt"
 
 # Git 自动同步设置
 git:

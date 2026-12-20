@@ -33,6 +33,40 @@ def normalize_url(url: str) -> str:
     return url.strip()
 
 
+_NAME_SUFFIX_RE = re.compile(
+    r"[\s_\-]*(?:\[(?:高清|超清|标清|4k|uhd|fhd|hd|sd|geo-blocked|not 24/7|\d+\s*[*x×]\s*\d+)\]|"
+    r"\((?:高清|超清|标清|4k|uhd|fhd|hd|sd|\d+p|\d+\s*[*x×]\s*\d+|geo-blocked|not 24/7)\)|"
+    r"(?:高清|超清|标清|4k|uhd|fhd|hd|sd|1080p|720p))+$",
+    re.IGNORECASE,
+)
+
+
+def normalize_channel_name(name: str) -> str:
+    """Normalize channel display name for grouping backup streams of the same channel."""
+    s = name.strip()
+    while True:
+        cleaned = _NAME_SUFFIX_RE.sub("", s).strip()
+        if cleaned == s:
+            break
+        s = cleaned
+    s = re.sub(r"\s+", "", s).lower()
+    s = re.sub(r"^(cctv-?)0+(\d+)", r"\1\2", s)
+    return s or name.strip().lower()
+
+
+def is_overseas_group_name(
+    group: str,
+    overseas_groups: set[str],
+    overseas_keywords: list[str] | None = None,
+) -> bool:
+    base = re.sub(r"-(?:直连|代理|需对应地区代理)$", "", group.strip())
+    if base in overseas_groups or group in overseas_groups:
+        return True
+    if overseas_keywords:
+        return any(kw in base for kw in overseas_keywords)
+    return False
+
+
 def _parse_extinf(line: str) -> tuple[str, dict[str, str]]:
     """Parse a tolerant #EXTINF line into (channel_name, attributes)."""
     # Strip leading #EXTINF:
@@ -80,7 +114,95 @@ def _extract_epg_urls(line: str) -> list[str]:
     return urls
 
 
-def parse_m3u(text: str, config: dict[str, Any]) -> ParsedPlaylist:
+def _filter_and_build_channel(
+    name: str,
+    group: str,
+    url: str,
+    attrs: dict[str, str],
+    exclude_groups: set[str],
+    exclude_logo_substrings: list[str],
+    exclude_name_regexes: list[re.Pattern[str]],
+    exclude_ipv6: bool,
+    overseas_groups: set[str],
+    overseas_keywords: list[str],
+    url_seen: set[str],
+    stats: ParseStats,
+    default_group: str | None = None,
+    force_overseas: bool | None = None,
+    source: str = "primary",
+) -> Channel | None:
+    stats.total_raw += 1
+
+    try:
+        scheme = urlsplit(url).scheme.lower()
+    except ValueError:
+        stats.dropped_invalid_url += 1
+        return None
+
+    if scheme not in _SUPPORTED_SCHEMES:
+        stats.dropped_invalid_url += 1
+        return None
+
+    raw_group = (default_group if default_group else group).strip() or "未分组"
+    clean_group = re.sub(r"-(?:直连|代理|需对应地区代理)$", "", raw_group) or raw_group
+    logo = attrs.get("tvg-logo", "").strip()
+    tvg_name = attrs.get("tvg-name", "").strip()
+    tvg_id = attrs.get("tvg-id", "").strip()
+
+    if group in exclude_groups or clean_group in exclude_groups:
+        stats.dropped_group += 1
+        return None
+
+    logo_lower = logo.lower()
+    if any(sub in logo_lower for sub in exclude_logo_substrings):
+        stats.dropped_ad_or_tip += 1
+        return None
+
+    if any(rx.search(name) for rx in exclude_name_regexes):
+        stats.dropped_ad_or_tip += 1
+        return None
+
+    if exclude_ipv6 and is_ipv6_url(url):
+        stats.dropped_ipv6 += 1
+        return None
+
+    norm = normalize_url(url)
+    if norm in url_seen:
+        stats.dropped_duplicate += 1
+        return None
+    url_seen.add(norm)
+
+    is_overseas = (
+        bool(force_overseas)
+        if force_overseas is not None
+        else is_overseas_group_name(clean_group, overseas_groups, overseas_keywords)
+    )
+    ch = Channel(
+        name=name or tvg_name or "未命名频道",
+        group=clean_group,
+        url=norm,
+        tvg_id=tvg_id,
+        tvg_name=tvg_name,
+        tvg_logo=logo,
+        raw_attrs=attrs,
+        is_overseas=is_overseas,
+        source=source,
+    )
+    stats.kept += 1
+    if is_overseas:
+        stats.kept_overseas += 1
+    else:
+        stats.kept_domestic += 1
+    return ch
+
+
+def parse_m3u(
+    text: str,
+    config: dict[str, Any],
+    default_group: str | None = None,
+    force_overseas: bool | None = None,
+    source: str = "primary",
+) -> ParsedPlaylist:
     """Parse raw M3U text, merge EPG headers, filter ads/IPv6, and deduplicate."""
     exclude_groups = set(config.get("exclude_groups", []))
     exclude_logo_substrings = [s.lower() for s in config.get("exclude_logo_substrings", [])]
@@ -89,6 +211,7 @@ def parse_m3u(text: str, config: dict[str, Any]) -> ParsedPlaylist:
     ]
     exclude_ipv6 = bool(config.get("exclude_ipv6_urls", True))
     overseas_groups = set(config.get("overseas_groups", []))
+    overseas_keywords = [str(k) for k in (config.get("overseas_group_keywords") or [])]
 
     epg_urls: list[str] = []
     epg_seen: set[str] = set()
@@ -115,71 +238,128 @@ def parse_m3u(text: str, config: dict[str, Any]) -> ParsedPlaylist:
             continue
 
         if line.startswith("#"):
-            # Skip comments / section banners / #EXTVLCOPT not used in this playlist
             continue
 
-        # Stream URL line
         if pending_meta is None:
             continue
 
         name, attrs = pending_meta
         pending_meta = None
-        stats.total_raw += 1
-
-        try:
-            scheme = urlsplit(line).scheme.lower()
-        except ValueError:
-            stats.dropped_invalid_url += 1
-            continue
-
-        if scheme not in _SUPPORTED_SCHEMES:
-            stats.dropped_invalid_url += 1
-            continue
-
         group = attrs.get("group-title", "未分组").strip() or "未分组"
-        logo = attrs.get("tvg-logo", "").strip()
-        tvg_name = attrs.get("tvg-name", "").strip()
-        tvg_id = attrs.get("tvg-id", "").strip()
 
-        if group in exclude_groups:
-            stats.dropped_group += 1
-            continue
-
-        logo_lower = logo.lower()
-        if any(sub in logo_lower for sub in exclude_logo_substrings):
-            stats.dropped_ad_or_tip += 1
-            continue
-
-        if any(rx.search(name) for rx in exclude_name_regexes):
-            stats.dropped_ad_or_tip += 1
-            continue
-
-        if exclude_ipv6 and is_ipv6_url(line):
-            stats.dropped_ipv6 += 1
-            continue
-
-        norm = normalize_url(line)
-        if norm in url_seen:
-            stats.dropped_duplicate += 1
-            continue
-        url_seen.add(norm)
-
-        is_overseas = group in overseas_groups
-        ch = Channel(
-            name=name or tvg_name or "未命名频道",
+        ch = _filter_and_build_channel(
+            name=name,
             group=group,
-            url=norm,
-            tvg_id=tvg_id,
-            tvg_name=tvg_name,
-            tvg_logo=logo,
-            raw_attrs=attrs,
-            is_overseas=is_overseas,
+            url=line,
+            attrs=attrs,
+            exclude_groups=exclude_groups,
+            exclude_logo_substrings=exclude_logo_substrings,
+            exclude_name_regexes=exclude_name_regexes,
+            exclude_ipv6=exclude_ipv6,
+            overseas_groups=overseas_groups,
+            overseas_keywords=overseas_keywords,
+            url_seen=url_seen,
+            stats=stats,
+            default_group=default_group,
+            force_overseas=force_overseas,
+            source=source,
         )
-        channels.append(ch)
-        stats.kept += 1
-        if is_overseas:
-            stats.kept_overseas += 1
-        else:
-            stats.kept_domestic += 1
+        if ch is not None:
+            channels.append(ch)
 
     return ParsedPlaylist(epg_urls=epg_urls, channels=channels, stats=stats)
+
+
+def parse_txt(
+    text: str,
+    config: dict[str, Any],
+    default_group: str | None = None,
+    force_overseas: bool | None = None,
+    source: str = "community",
+) -> ParsedPlaylist:
+    """Parse TVBox/genre TXT playlist format (`Group,#genre#` + `Name,URL1#URL2`)."""
+    exclude_groups = set(config.get("exclude_groups", []))
+    exclude_logo_substrings = [s.lower() for s in config.get("exclude_logo_substrings", [])]
+    exclude_name_regexes = [
+        re.compile(pat, re.IGNORECASE) for pat in config.get("exclude_name_patterns", [])
+    ]
+    exclude_ipv6 = bool(config.get("exclude_ipv6_urls", True))
+    overseas_groups = set(config.get("overseas_groups", []))
+    overseas_keywords = [str(k) for k in (config.get("overseas_group_keywords") or [])]
+
+    channels: list[Channel] = []
+    url_seen: set[str] = set()
+    stats = ParseStats()
+    current_group = default_group or "网络精选"
+
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "," not in line:
+            continue
+
+        left, right = line.split(",", 1)
+        left = left.strip()
+        right = right.strip()
+        if not left or not right:
+            continue
+
+        if right.lower() == "#genre#":
+            current_group = left
+            continue
+
+        for candidate_url in right.split("#"):
+            url = candidate_url.strip()
+            if not url:
+                continue
+            ch = _filter_and_build_channel(
+                name=left,
+                group=current_group,
+                url=url,
+                attrs={"tvg-name": left, "group-title": current_group},
+                exclude_groups=exclude_groups,
+                exclude_logo_substrings=exclude_logo_substrings,
+                exclude_name_regexes=exclude_name_regexes,
+                exclude_ipv6=exclude_ipv6,
+                overseas_groups=overseas_groups,
+                overseas_keywords=overseas_keywords,
+                url_seen=url_seen,
+                stats=stats,
+                default_group=default_group,
+                force_overseas=force_overseas,
+                source=source,
+            )
+            if ch is not None:
+                channels.append(ch)
+
+    return ParsedPlaylist(epg_urls=[], channels=channels, stats=stats)
+
+
+def parse_playlist(
+    text: str,
+    config: dict[str, Any],
+    default_group: str | None = None,
+    force_overseas: bool | None = None,
+    source: str = "primary",
+) -> ParsedPlaylist:
+    """Auto-detect M3U or TVBox TXT format and parse into ParsedPlaylist."""
+    head = text[:4096]
+    if "#EXTM3U" in head or "#EXTINF" in head:
+        return parse_m3u(
+            text,
+            config,
+            default_group=default_group,
+            force_overseas=force_overseas,
+            source=source,
+        )
+    if ",#genre#" in head or any(
+        "," in ln and ("http://" in ln or "https://" in ln or "rtmp://" in ln)
+        for ln in head.splitlines()
+    ):
+        return parse_txt(
+            text,
+            config,
+            default_group=default_group,
+            force_overseas=force_overseas,
+            source=source,
+        )
+    return ParsedPlaylist(epg_urls=[], channels=[], stats=ParseStats())

@@ -53,6 +53,12 @@ def _is_obvious_error_body(head: bytes, content_type: str) -> bool:
         return True
     if "text/html" in ct and not low.startswith(b"#extm3u"):
         return True
+    if ("application/json" in ct or "text/json" in ct) and not low.startswith(b"#extm3u"):
+        return True
+    if "text/plain" in ct and not low.startswith(b"#extm3u"):
+        return True
+    if low.startswith((b"{", b"[")) and not low.startswith(b"#extm3u"):
+        return True
     return False
 
 
@@ -229,9 +235,10 @@ async def check_channels(
     channels: list[Channel],
     config: dict[str, Any],
     proxy_url: str | None = None,
+    default_mode: CheckMode = "direct",
     progress_cb: Callable[[int, int, CheckResult], None] | None = None,
 ) -> list[CheckResult]:
-    """Check all channels concurrently with optional proxy fallback for overseas groups."""
+    """Check all channels concurrently with optional proxy fallback and geo/event preservation."""
     user_agent = str(config.get("user_agent", "AptvPlayer/1.4.2"))
     timeout = float(config.get("timeout_seconds", 6.0))
     segment_timeout = float(config.get("segment_timeout_seconds", 5.0))
@@ -240,6 +247,21 @@ async def check_channels(
     conc_proxy = int(config.get("concurrency_proxy", 20))
     conc_rtmp = int(config.get("concurrency_rtmp", 4))
     max_per_host = max(1, int(config.get("max_per_host", 6)))
+    geo_statuses = {int(s) for s in (config.get("geo_blocked_statuses") or [])}
+    event_groups = set(config.get("event_groups") or [])
+
+    def _should_keep_as_geo_or_event(
+        ch: Channel,
+        status: int | None,
+        reason: str,
+    ) -> tuple[bool, str]:
+        if status in (404, 410):
+            return False, reason
+        if ch.is_overseas and status is not None and status in geo_statuses:
+            return True, f"geo_keep_{status}"
+        if ch.group in event_groups and reason not in ("err:ConnectError", "invalid_m3u8"):
+            return True, "event_keep"
+        return False, reason
 
     sem_direct = asyncio.Semaphore(max(1, conc_direct))
     sem_proxy = asyncio.Semaphore(max(1, conc_proxy))
@@ -286,7 +308,7 @@ async def check_channels(
                 if scheme in ("rtmp", "rtmps"):
                     async with sem_rtmp:
                         ok, latency, status, reason, resolved = await _probe_rtmp(ch.url, timeout)
-                    mode: CheckMode = "direct" if ok else "failed"
+                    mode: CheckMode = default_mode if ok else "failed"
                     res = CheckResult(
                         channel=ch,
                         ok=ok,
@@ -308,7 +330,7 @@ async def check_channels(
                         res = CheckResult(
                             channel=ch,
                             ok=True,
-                            mode="direct",
+                            mode=default_mode,
                             latency_ms=round(latency, 1),
                             status_code=status,
                             reason=reason,
@@ -319,23 +341,36 @@ async def check_channels(
                             p_ok, p_latency, p_status, p_reason, p_resolved = await _probe_http_with_retry(
                                 proxy_client, ch.url
                             )
-                        res = CheckResult(
-                            channel=ch,
-                            ok=p_ok,
-                            mode="proxy" if p_ok else "failed",
-                            latency_ms=round(p_latency, 1) if p_ok else None,
-                            status_code=p_status,
-                            reason=p_reason,
-                            resolved_url=p_resolved,
-                        )
+                        if p_ok:
+                            res = CheckResult(
+                                channel=ch,
+                                ok=True,
+                                mode="proxy",
+                                latency_ms=round(p_latency, 1),
+                                status_code=p_status,
+                                reason=p_reason,
+                                resolved_url=p_resolved,
+                            )
+                        else:
+                            keep_geo, geo_reason = _should_keep_as_geo_or_event(ch, p_status, p_reason)
+                            res = CheckResult(
+                                channel=ch,
+                                ok=keep_geo,
+                                mode="geo_proxy" if keep_geo else "failed",
+                                latency_ms=None,
+                                status_code=p_status,
+                                reason=geo_reason,
+                                resolved_url=p_resolved,
+                            )
                     else:
+                        keep_geo, geo_reason = _should_keep_as_geo_or_event(ch, status, reason)
                         res = CheckResult(
                             channel=ch,
-                            ok=False,
-                            mode="failed",
+                            ok=keep_geo,
+                            mode="geo_proxy" if keep_geo else "failed",
                             latency_ms=None,
                             status_code=status,
-                            reason=reason,
+                            reason=geo_reason,
                             resolved_url=resolved,
                         )
 

@@ -1,4 +1,4 @@
-from iptv_sync.parser import is_ipv6_url, parse_m3u
+from iptv_sync.parser import is_ipv6_url, normalize_channel_name, parse_m3u, parse_playlist
 
 BASE_CONFIG = {
     "exclude_groups": ["V6网络专用", "🏵售后请联系新QQ🏵"],
@@ -58,3 +58,24 @@ https://hk.example.com/tvb.m3u8
     assert tvb.is_overseas is True
     assert tvb.display_group("direct") == "香港频道①-直连"
     assert tvb.display_group("proxy") == "香港频道①-代理"
+
+
+def test_normalize_channel_name():
+    assert normalize_channel_name("CCTV1 HD") == "cctv1"
+    assert normalize_channel_name("CCTV1 [高清]") == "cctv1"
+    assert normalize_channel_name("CNN (1080p) (Geo-blocked)") == "cnn"
+    assert normalize_channel_name("CCTV-1 超清") == "cctv-1"
+
+
+def test_parse_txt_genre_and_multi_urls():
+    txt = """央视频道,#genre#
+CCTV1,http://a.example.com/1.m3u8#http://b.example.com/1.m3u8
+CCTV1 V6,http://[2409::1]/1.m3u8
+海外频道,#genre#
+CNN,https://us.example.com/cnn.m3u8
+"""
+    parsed = parse_playlist(txt, BASE_CONFIG, default_group="美国频道", force_overseas=True, source="gh:txt")
+    assert parsed.stats.total_raw == 4
+    assert parsed.stats.dropped_ipv6 == 1
+    assert parsed.stats.kept == 3
+    assert all(ch.group == "美国频道" and ch.is_overseas and ch.source == "gh:txt" for ch in parsed.channels)

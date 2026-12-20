@@ -8,8 +8,9 @@
 - 自动剔除 QQ 售后广告、`温馨提示.png` 占位提示条目
 - 自动剔除国内 IPv6 源（`V6网络专用` 分组 + 所有 IPv6 字面量 URL）
 - 两级快速探活（HTTP/M3U8 入口 + 首个子列表/分片可达性；`rtmp://` 使用 `ffprobe` 兜底）
-- 大陆外分组自动执行 **直连 → 代理回退** 双检测，并在 `group-title` 追加 `-直连` 或 `-代理`
-- 同分组内按响应延迟升序排列，生成全量、拆分列表与统计报告 `report.md`
+- 大陆外分组自动执行 **直连 → 代理回退 → 地区锁/赛事保留** 三级策略，分别标注 `-直连`、`-代理` 或 `-需对应地区代理`（仅剔除 404/410/死链）
+- 支持 **双环境增量缓存（`cache/direct.json` + `cache/proxy.json`）**：自动识别系统级全局 VPN（如 `surfshark_tun`），无论开或关 Surfshark 跑都会自动合并保留直连与代理两边的有效频道，并支持 `--skip-cached` 极速补测
+- 同分组内按响应延迟升序排列并限制同名频道最多保留最快 5 条线路，生成全量、拆分列表与统计报告 `report.md`
 
 ## 安装依赖
 
@@ -22,14 +23,23 @@ pip install -r requirements.txt
 ## 常用命令
 
 ```bash
-# 快速冒烟测试（仅测前 60 条，不推送）
-python3 sync.py --limit 60 --no-push
+# 快速冒烟测试（仅测社区源前 100 条，不推送）
+python3 sync.py --community-only --limit 100 --no-push
 
-# 全量更新（直连 + 代理回退）并自动推送到 GitHub
-python3 sync.py --proxy http://127.0.0.1:7890
-
-# 仅直连更新并自动推送
+# 全量更新（自动识别当前是直连还是 Surfshark VPN，并与另一环境的缓存自动合并后推送）
 python3 sync.py --no-proxy
+
+# 关掉/切换 Surfshark 后的极速增量补测（跳过已缓存有效源，仅测之前未通的频道）
+python3 sync.py --no-proxy --skip-cached
+
+# 全量更新并开启 GitHub Search API 自动发现新仓库
+python3 sync.py --no-proxy --discover
+
+# 仅跑主订阅（跳过社区源）
+python3 sync.py --no-proxy --no-community
+
+# 使用本地 HTTP/SOCKS5 代理做大陆外双检
+python3 sync.py --proxy http://127.0.0.1:7890
 ```
 
 也可以在 [config.yaml](config.yaml) 中直接配置 `proxy`，或通过环境变量 `IPTV_PROXY` 传入。
@@ -48,3 +58,5 @@ gh repo create iptv-live-sources --public --source=. --remote=origin --push
 - 国内及常规：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/domestic.m3u`
 - 大陆外直连：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_direct.m3u`
 - 大陆外代理：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_proxy.m3u`
+- 大陆外地区锁/赛事保留：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_geo.m3u`
+- GitHub/网络精选独立对比：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/community.m3u`

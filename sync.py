@@ -14,10 +14,19 @@ from urllib.parse import urlsplit
 import httpx
 import yaml
 
+from iptv_sync.cache_store import (
+    EnvMode,
+    bootstrap_cache_from_m3u,
+    detect_vpn_interface,
+    load_verified_cache_map,
+    merge_with_other_env_cache,
+    save_cache,
+)
 from iptv_sync.checker import check_channels
+from iptv_sync.crawler import fetch_community_sources
 from iptv_sync.git_sync import commit_and_push
-from iptv_sync.models import CheckResult
-from iptv_sync.parser import parse_m3u
+from iptv_sync.models import Channel, CheckResult, ParseStats
+from iptv_sync.parser import normalize_url, parse_playlist
 from iptv_sync.writer import write_outputs
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -43,16 +52,38 @@ async def fetch_subscription(url: str, user_agent: str, timeout: float = 30.0) -
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="拉取 IPTV 订阅源，清洗/去 IPv6/双路验活，并更新保存到 GitHub。"
+        description="拉取 IPTV 订阅源与 GitHub 开源源，清洗/去 IPv6/双环境合并验活，并更新保存到 GitHub。"
     )
     parser.add_argument("--config", type=Path, default=BASE_DIR / "config.yaml", help="配置文件路径")
     parser.add_argument("--source", type=str, default=None, help="覆盖订阅源 URL")
     parser.add_argument("--input-file", type=Path, default=None, help="从本地 M3U 文件读取（跳过下载）")
+    parser.add_argument(
+        "--mode",
+        choices=["auto", "direct", "vpn"],
+        default="auto",
+        help="当前网络环境模式：auto 自动识别全局 VPN 网卡（如 surfshark_tun），direct 直连，vpn 全局代理",
+    )
     parser.add_argument("--proxy", type=str, default=None, help="大陆外回退代理地址，如 http://127.0.0.1:7890")
-    parser.add_argument("--no-proxy", action="store_true", help="禁用代理，仅测直连")
+    parser.add_argument("--no-proxy", action="store_true", help="禁用本地代理端口")
+    parser.add_argument("--no-cache", action="store_true", help="禁用双环境缓存读写与合并")
+    parser.add_argument(
+        "--skip-cached",
+        action="store_true",
+        help="跳过已在缓存中验证有效的 URL，仅探活新源与上次未通的源（极速补测）",
+    )
+    parser.add_argument(
+        "--bootstrap-from-output",
+        choices=["direct", "vpn"],
+        default=None,
+        help="仅将当前 output/live.m3u 快速导入为 direct 或 vpn 缓存（不发起网络请求）",
+    )
     parser.add_argument("--concurrency", type=int, default=None, help="覆盖直连并发数")
     parser.add_argument("--timeout", type=float, default=None, help="覆盖请求超时（秒）")
     parser.add_argument("--limit", type=int, default=None, help="仅检测前 N 条频道（用于快速测试）")
+    parser.add_argument("--no-community", action="store_true", help="跳过 GitHub/网络精选源，仅检测主订阅")
+    parser.add_argument("--community-only", action="store_true", help="仅爬取并检测 GitHub/网络精选源")
+    parser.add_argument("--discover", action="store_true", help="开启 GitHub Search API 自动发现新仓库")
+    parser.add_argument("--max-per-channel", type=int, default=None, help="同分组同名频道最多保留线路数（默认读取配置）")
     parser.add_argument("--output-dir", type=Path, default=None, help="覆盖输出目录")
     parser.add_argument("--no-push", action="store_true", help="只生成本地文件，不执行 git 提交和推送")
     return parser.parse_args()
@@ -71,8 +102,19 @@ def _check_proxy_reachable(proxy_url: str, timeout: float = 2.0) -> bool:
         return False
 
 
+def _resolve_env_mode(requested_mode: str) -> tuple[EnvMode, str]:
+    if requested_mode == "direct":
+        return "direct", "direct（手动指定直连）"
+    if requested_mode == "vpn":
+        return "proxy", "vpn（手动指定全局 VPN/代理）"
+    vpn_iface = detect_vpn_interface()
+    if vpn_iface:
+        return "proxy", f"vpn（自动检测到全局 VPN 网卡: {vpn_iface}）"
+    return "direct", "direct（自动检测：无全局 VPN 网卡）"
+
+
 def _make_progress_printer(step: int = 50, interval_sec: float = 5.0):
-    counts = {"ok": 0, "direct": 0, "proxy": 0, "failed": 0}
+    counts = {"ok": 0, "direct": 0, "proxy": 0, "geo": 0, "failed": 0}
     start = time.monotonic()
     last_print = start
 
@@ -82,6 +124,8 @@ def _make_progress_printer(step: int = 50, interval_sec: float = 5.0):
             counts["ok"] += 1
             if res.mode == "proxy":
                 counts["proxy"] += 1
+            elif res.mode == "geo_proxy":
+                counts["geo"] += 1
             else:
                 counts["direct"] += 1
         else:
@@ -95,8 +139,8 @@ def _make_progress_printer(step: int = 50, interval_sec: float = 5.0):
             pct = (done / total * 100.0) if total else 100.0
             print(
                 f"进度: {done}/{total} ({pct:5.1f}%) | "
-                f"有效 {counts['ok']} (直连 {counts['direct']} / 代理 {counts['proxy']}) | "
-                f"失效 {counts['failed']} | {rate:4.1f} 条/秒",
+                f"保留 {counts['ok']} (直连 {counts['direct']} / 代理 {counts['proxy']} / 地区锁 {counts['geo']}) | "
+                f"死链 {counts['failed']} | {rate:4.1f} 条/秒",
                 flush=True,
             )
 
@@ -105,8 +149,29 @@ def _make_progress_printer(step: int = 50, interval_sec: float = 5.0):
 
 async def main_async(args: argparse.Namespace) -> int:
     config = load_config(args.config)
+    output_dir = args.output_dir or (BASE_DIR / str(config.get("output_dir", "output")))
+    cache_dir = BASE_DIR / str(config.get("cache_dir", "cache"))
+    cache_max_age = float(config.get("cache_max_age_days", 7.0))
+
+    if args.bootstrap_from_output:
+        target_env: EnvMode = "proxy" if args.bootstrap_from_output == "vpn" else "direct"
+        live_path = output_dir / "live.m3u"
+        if not live_path.exists():
+            print(f"错误: 找不到 {live_path}，无法导入缓存。", file=sys.stderr)
+            return 2
+        cache_path, cnt = bootstrap_cache_from_m3u(
+            m3u_path=live_path,
+            cache_dir=cache_dir,
+            env_mode=target_env,
+            config=config,
+            community_m3u_path=output_dir / "community.m3u",
+        )
+        print(f"已从 {live_path} 导入 {cnt} 条有效频道到缓存: {cache_path}")
+        return 0
+
     source_url = args.source or str(config.get("source_url", "")).strip()
     user_agent = str(config.get("user_agent", "AptvPlayer/1.4.2"))
+    env_mode, env_label = _resolve_env_mode(args.mode)
 
     if args.concurrency is not None:
         config["concurrency_direct"] = args.concurrency
@@ -125,64 +190,185 @@ async def main_async(args: argparse.Namespace) -> int:
         if proxy_url and not _check_proxy_reachable(proxy_url):
             print(
                 f"警告: 代理 {proxy_url} 当前无法连接（端口未监听或被拒绝），"
-                f"将自动降级为仅直连模式。如已开启代理，请确认真实端口后通过 --proxy 传入。"
+                f"将自动降级为无本地代理端口模式。"
             )
             proxy_url = None
 
-    output_dir = args.output_dir or (BASE_DIR / str(config.get("output_dir", "output")))
+    max_per_channel = (
+        args.max_per_channel
+        if args.max_per_channel is not None
+        else int(config.get("max_links_per_channel", 5))
+    )
+
+    print(f"当前运行环境: {env_label}")
 
     t0 = time.monotonic()
-    if args.input_file:
-        print(f"正在读取本地文件: {args.input_file}")
-        raw_text = args.input_file.read_text(encoding="utf-8", errors="ignore")
-        source_label = str(args.input_file)
-    else:
-        if not source_url:
-            print("错误: 未配置 source_url，也未指定 --input-file。", file=sys.stderr)
-            return 2
-        print(f"正在下载订阅源: {source_url}")
-        raw_text = await fetch_subscription(source_url, user_agent=user_agent)
-        source_label = source_url
+    epg_urls: list[str] = []
+    epg_seen: set[str] = set()
+    url_seen: set[str] = set()
+    channels: list[Channel] = []
+    total_stats = ParseStats()
+    source_labels: list[str] = []
 
-    playlist = parse_m3u(raw_text, config)
-    st = playlist.stats
+    def _merge_parsed(parsed) -> int:
+        added = 0
+        for epg in parsed.epg_urls:
+            if epg not in epg_seen:
+                epg_seen.add(epg)
+                epg_urls.append(epg)
+        total_stats.total_raw += parsed.stats.total_raw
+        total_stats.dropped_group += parsed.stats.dropped_group
+        total_stats.dropped_ad_or_tip += parsed.stats.dropped_ad_or_tip
+        total_stats.dropped_ipv6 += parsed.stats.dropped_ipv6
+        total_stats.dropped_duplicate += parsed.stats.dropped_duplicate
+        total_stats.dropped_invalid_url += parsed.stats.dropped_invalid_url
+
+        for ch in parsed.channels:
+            norm = normalize_url(ch.url)
+            if norm in url_seen:
+                total_stats.dropped_duplicate += 1
+                continue
+            url_seen.add(norm)
+            channels.append(ch)
+            total_stats.kept += 1
+            if ch.is_overseas:
+                total_stats.kept_overseas += 1
+            else:
+                total_stats.kept_domestic += 1
+            added += 1
+        return added
+
+    if not args.community_only:
+        if args.input_file:
+            print(f"正在读取本地文件: {args.input_file}")
+            raw_text = args.input_file.read_text(encoding="utf-8", errors="ignore")
+            source_labels.append(str(args.input_file))
+        else:
+            if not source_url:
+                print("错误: 未配置 source_url，也未指定 --input-file。", file=sys.stderr)
+                return 2
+            print(f"正在下载主订阅源: {source_url}")
+            raw_text = await fetch_subscription(source_url, user_agent=user_agent)
+            source_labels.append(source_url)
+        added = _merge_parsed(parse_playlist(raw_text, config, source="primary"))
+        print(f"  主订阅解析保留 {added} 条频道")
+
+    if not args.no_community:
+        print("正在爬取 GitHub / 网络精选直播源 ...")
+        crawl = await fetch_community_sources(
+            config=config,
+            user_agent=user_agent,
+            enable_discovery=args.discover,
+        )
+        source_labels.append(f"GitHub/社区源 ({len(crawl.succeeded)} 成功 / {len(crawl.failed)} 失败)")
+        print(
+            f"社区源抓取完成: 成功 {len(crawl.succeeded)} 个, 失败 {len(crawl.failed)} 个"
+            + (f", 自动发现仓库 {crawl.discovered_repos} 个" if args.discover else "")
+        )
+        for name, url, err in crawl.failed:
+            print(f"  [跳过] {name} ({err}): {url}")
+        for fetched in crawl.succeeded:
+            parsed = parse_playlist(
+                fetched.text,
+                config,
+                default_group=fetched.default_group,
+                force_overseas=fetched.is_overseas,
+                source=fetched.name,
+            )
+            added = _merge_parsed(parsed)
+            tag = "[发现] " if fetched.discovered else ""
+            print(f"  + {tag}{fetched.name}: 新增 {added} 条 (原始 {parsed.stats.total_raw})")
+
+    st = total_stats
+    source_label = " + ".join(source_labels) if source_labels else source_url
     print(
-        f"解析完成: 原始 {st.total_raw} 条 | "
+        f"合并解析完成: 原始 {st.total_raw} 条 | "
         f"剔除分组 {st.dropped_group} | 剔除广告/提示 {st.dropped_ad_or_tip} | "
         f"剔除 IPv6 {st.dropped_ipv6} | 去重 {st.dropped_duplicate} | "
         f"保留待测 {st.kept} 条 (国内/常规 {st.kept_domestic}, 大陆外 {st.kept_overseas})"
     )
 
-    channels = playlist.channels
     if args.limit is not None and args.limit > 0:
         channels = channels[: args.limit]
         print(f"测试模式: 仅检测前 {len(channels)} 条频道")
 
+    pre_cached_results: list[CheckResult] = []
+    channels_to_probe = channels
+    if args.skip_cached and not args.no_cache:
+        verified_map = load_verified_cache_map(cache_dir, max_age_days=cache_max_age)
+        if verified_map:
+            remaining: list[Channel] = []
+            for ch in channels:
+                cached = verified_map.get(normalize_url(ch.url))
+                if cached is not None:
+                    pre_cached_results.append(
+                        CheckResult(
+                            channel=ch,
+                            ok=True,
+                            mode=cached.mode,
+                            latency_ms=cached.latency_ms,
+                            status_code=cached.status_code,
+                            reason=cached.reason,
+                            resolved_url=cached.resolved_url,
+                        )
+                    )
+                else:
+                    remaining.append(ch)
+            channels_to_probe = remaining
+            print(
+                f"增量跳过已缓存有效源: 直接复用 {len(pre_cached_results)} 条, "
+                f"仅需实际探活 {len(channels_to_probe)} 条"
+            )
+
     print(
-        f"开始两级探活 (直连并发 {config.get('concurrency_direct', 60)}, "
-        f"代理: {proxy_url or '未启用'}) ..."
+        f"开始两级探活 (待测 {len(channels_to_probe)} 条, 直连并发 {config.get('concurrency_direct', 60)}, "
+        f"默认模式: {env_mode}, 代理端口: {proxy_url or '无'}, 单频道上限: {max_per_channel or '不限制'}) ..."
     )
-    step = 20 if len(channels) <= 200 else 100
-    results = await check_channels(
-        channels,
-        config=config,
-        proxy_url=proxy_url,
-        progress_cb=_make_progress_printer(step=step),
+    step = 20 if len(channels_to_probe) <= 200 else 100
+    probed_results = (
+        await check_channels(
+            channels_to_probe,
+            config=config,
+            proxy_url=proxy_url,
+            default_mode=env_mode,
+            progress_cb=_make_progress_printer(step=step),
+        )
+        if channels_to_probe
+        else []
     )
+
+    results = pre_cached_results + probed_results
+    cache_restored = 0
+    if not args.no_cache:
+        cache_path, saved_cnt = save_cache(cache_dir=cache_dir, env_mode=env_mode, results=probed_results)
+        results, cache_restored = merge_with_other_env_cache(
+            cache_dir=cache_dir,
+            current_results=results,
+            current_env=env_mode,
+            max_age_days=cache_max_age,
+            append_missing=(args.limit is None),
+        )
+        print(
+            f"双环境缓存已更新: {cache_path.name} ({saved_cnt} 条) | "
+            f"跨环境缓存补回有效频道: {cache_restored} 条"
+        )
 
     elapsed = time.monotonic() - t0
     paths = write_outputs(
         output_dir=output_dir,
-        epg_urls=playlist.epg_urls,
+        epg_urls=epg_urls,
         source_url=source_label,
         stats=st,
         results=results,
         proxy_used=proxy_url,
         elapsed_seconds=elapsed,
+        max_per_channel=max_per_channel,
+        env_label=env_label,
+        cache_restored=cache_restored,
     )
 
     valid_count = sum(1 for r in results if r.ok)
-    print(f"完成! 共有效 {valid_count}/{len(results)} 条，耗时 {elapsed:.1f} 秒。")
+    print(f"完成! 共保留/有效 {valid_count}/{len(results)} 条，耗时 {elapsed:.1f} 秒。")
     for key, p in paths.items():
         print(f"  - {key}: {p}")
 

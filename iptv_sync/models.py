@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from typing import Literal
 
 
-CheckMode = Literal["direct", "proxy", "failed"]
+CheckMode = Literal["direct", "proxy", "geo_proxy", "failed"]
 
 
 @dataclass
@@ -17,6 +17,7 @@ class Channel:
     tvg_logo: str = ""
     raw_attrs: dict[str, str] = field(default_factory=dict)
     is_overseas: bool = False
+    source: str = "primary"
 
     def display_group(self, mode: CheckMode | None = None) -> str:
         """Return group title with overseas connectivity suffix when applicable."""
@@ -26,6 +27,8 @@ class Channel:
             return f"{self.group}-直连"
         if mode == "proxy":
             return f"{self.group}-代理"
+        if mode == "geo_proxy":
+            return f"{self.group}-需对应地区代理"
         return self.group
 
 
