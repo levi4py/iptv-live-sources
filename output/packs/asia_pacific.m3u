@@ -1,367 +1,365 @@
 #EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://gcore.jsdelivr.net/gh/QingYan1012/streamtv-sources@main/epg.xml.gz,https://epg.pw/xmltv/epg_US.xml.gz,https://epg.51zmt.top:8000/e.xml.gz,https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz,https://epgshare01.online/epgshare01/locomotiontv.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 747 条 / 5 组",共 703 台 · 747 条可看 · 更新 12-20
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 746 条 / 5 组",共 702 台 · 746 条可看 · 更新 12-20
 https://amg02040-lguplus-amg02040c12-lg-jp-10637.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02040-lguplus-arirang-lgjp/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
-#EXTINF:-1 tvg-id="201.arirang" tvg-name="201 Arirang" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Arirang-images/Arirang_logo_400x200_wh.png" group-title="🇯🇵 日本 (181)",201 Arirang [代理]
+#EXTINF:-1 tvg-id="201.arirang" tvg-name="201 Arirang" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Arirang-images/Arirang_logo_400x200_wh.png" group-title="🇯🇵 日本 (180)",201 Arirang [代理]
 https://amg02040-lguplus-amg02040c12-lg-jp-10637.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02040-lguplus-arirang-lgjp/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
-#EXTINF:-1 tvg-id="212.傲慢と偏見" tvg-name="212 傲慢と偏見" tvg-logo="http://accio.its-newid.net/channel/newid_312/lg_channels/img/channel_logo/default/channel_logo.png" group-title="🇯🇵 日本 (181)",212 傲慢と偏見 [代理]
+#EXTINF:-1 tvg-id="212.傲慢と偏見" tvg-name="212 傲慢と偏見" tvg-logo="http://accio.its-newid.net/channel/newid_312/lg_channels/img/channel_logo/default/channel_logo.png" group-title="🇯🇵 日本 (180)",212 傲慢と偏見 [代理]
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=%EC%98%A4%EB%A7%8C%EA%B3%BC%ED%8E%B8%EA%B2%AC&channel_id=newid_312&mpf=3bec93f2-39af1962-61dab0af&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=d990d899-0a62f176-fbd7b897-a9200cf5&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
-#EXTINF:-1 tvg-id="gx02" tvg-name="ABC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/abc.png" group-title="🇯🇵 日本 (181)",ABC [需地区代理]
+#EXTINF:-1 tvg-id="gx02" tvg-name="ABC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/abc.png" group-title="🇯🇵 日本 (180)",ABC [需地区代理]
 http://58.82.168.138:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
-#EXTINF:-1 tvg-id="CH.650" tvg-name="Action Channel (AXN)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/action_channel_axn.png" group-title="🇯🇵 日本 (181)",Action Channel (AXN) [需地区代理]
+#EXTINF:-1 tvg-id="CH.650" tvg-name="Action Channel (AXN)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/action_channel_axn.png" group-title="🇯🇵 日本 (180)",Action Channel (AXN) [需地区代理]
 http://haru.charandom.blog/stream/jp/action_channel_%28axn%29/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.677" tvg-name="Animal Planet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animal_planet.png" group-title="🇯🇵 日本 (181)",Animal Planet [需地区代理]
+#EXTINF:-1 tvg-id="CH.677" tvg-name="Animal Planet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animal_planet.png" group-title="🇯🇵 日本 (180)",Animal Planet [需地区代理]
 http://58.82.168.138:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying
-#EXTINF:-1 tvg-id="CH.670" tvg-name="Animax" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animax.png" group-title="🇯🇵 日本 (181)",Animax [需地区代理]
+#EXTINF:-1 tvg-id="CH.670" tvg-name="Animax" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animax.png" group-title="🇯🇵 日本 (180)",Animax [需地区代理]
 http://58.82.168.138:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying
-#EXTINF:-1 tvg-id="CH.667" tvg-name="AT-X" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/at_x.png" group-title="🇯🇵 日本 (181)",AT-X [需地区代理]
+#EXTINF:-1 tvg-id="CH.667" tvg-name="AT-X" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/at_x.png" group-title="🇯🇵 日本 (180)",AT-X [需地区代理]
 http://haru.charandom.blog/stream/jp/at-x/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="AT-X（アニメシアターX）" tvg-name="AT-X（アニメシアターX）" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/AT-X（アニメシアターX）.png" group-title="🇯🇵 日本 (181)",AT-X（アニメシアターX） [代理]
+#EXTINF:-1 tvg-id="AT-X（アニメシアターX）" tvg-name="AT-X（アニメシアターX）" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/AT-X（アニメシアターX）.png" group-title="🇯🇵 日本 (180)",AT-X（アニメシアターX） [代理]
 http://167.88.62.43:64001/0.ts
-#EXTINF:-1 tvg-id="jp34" tvg-name="BS 10" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10.png" group-title="🇯🇵 日本 (181)",BS 10 [需地区代理]
+#EXTINF:-1 tvg-id="jp34" tvg-name="BS 10" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10.png" group-title="🇯🇵 日本 (180)",BS 10 [需地区代理]
 http://haru.charandom.blog/stream/jp/bs10/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png" group-title="🇯🇵 日本 (181)",BS 10 Premium [需地区代理]
+#EXTINF:-1 tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png" group-title="🇯🇵 日本 (180)",BS 10 Premium [需地区代理]
 http://58.82.168.138:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying
-#EXTINF:-1 tvg-id="jp28" tvg-name="BS11" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs11.png" group-title="🇯🇵 日本 (181)",BS11 [需地区代理]
+#EXTINF:-1 tvg-id="jp28" tvg-name="BS11" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs11.png" group-title="🇯🇵 日本 (180)",BS11 [需地区代理]
 http://haru.charandom.blog/stream/jp/bs11/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="bs12" tvg-name="BS 12" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_12.png" group-title="🇯🇵 日本 (181)",BS 12 [需地区代理]
+#EXTINF:-1 tvg-id="bs12" tvg-name="BS 12" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_12.png" group-title="🇯🇵 日本 (180)",BS 12 [需地区代理]
 http://haru.charandom.blog/stream/jp/bs_12/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="bs03" tvg-name="BS Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_asahi.png" group-title="🇯🇵 日本 (181)",BS Asahi [需地区代理]
+#EXTINF:-1 tvg-id="bs03" tvg-name="BS Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_asahi.png" group-title="🇯🇵 日本 (180)",BS Asahi [需地区代理]
 http://58.82.168.138:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying
-#EXTINF:-1 tvg-id="bs06" tvg-name="BS Fuji" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_fuji.png" group-title="🇯🇵 日本 (181)",BS Fuji [需地区代理]
+#EXTINF:-1 tvg-id="bs06" tvg-name="BS Fuji" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_fuji.png" group-title="🇯🇵 日本 (180)",BS Fuji [需地区代理]
 http://58.82.168.138:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying
-#EXTINF:-1 tvg-id="bs02" tvg-name="BS NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_ntv.png" group-title="🇯🇵 日本 (181)",BS NTV [需地区代理]
+#EXTINF:-1 tvg-id="bs02" tvg-name="BS NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_ntv.png" group-title="🇯🇵 日本 (180)",BS NTV [需地区代理]
 http://58.82.168.138:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying
-#EXTINF:-1 tvg-id="bs04" tvg-name="BS TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tbs.png" group-title="🇯🇵 日本 (181)",BS TBS [需地区代理]
+#EXTINF:-1 tvg-id="bs04" tvg-name="BS TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tbs.png" group-title="🇯🇵 日本 (180)",BS TBS [需地区代理]
 http://58.82.168.138:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying
-#EXTINF:-1 tvg-id="bs05" tvg-name="BS TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tv_tokyo.png" group-title="🇯🇵 日本 (181)",BS TV Tokyo [需地区代理]
+#EXTINF:-1 tvg-id="bs05" tvg-name="BS TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tv_tokyo.png" group-title="🇯🇵 日本 (180)",BS TV Tokyo [需地区代理]
 http://58.82.168.138:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying
-#EXTINF:-1 tvg-id="BSよしもと_jp" tvg-name="BS Yoshimoto" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_yoshimoto.png" group-title="🇯🇵 日本 (181)",BS Yoshimoto [需地区代理]
+#EXTINF:-1 tvg-id="BSよしもと_jp" tvg-name="BS Yoshimoto" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_yoshimoto.png" group-title="🇯🇵 日本 (180)",BS Yoshimoto [需地区代理]
 https://haru.charandom.blog/stream/jp/bs_yoshimoto/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="10700" tvg-name="BSテレ東" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BSテレ東.png" group-title="🇯🇵 日本 (181)",BSテレ東 [代理]
+#EXTINF:-1 tvg-id="10700" tvg-name="BSテレ東" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BSテレ東.png" group-title="🇯🇵 日本 (180)",BSテレ東 [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=bs05
-#EXTINF:-1 tvg-id="10808" tvg-name="BSフジ" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BSフジ.png" group-title="🇯🇵 日本 (181)",BSフジ [代理]
+#EXTINF:-1 tvg-id="10808" tvg-name="BSフジ" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BSフジ.png" group-title="🇯🇵 日本 (180)",BSフジ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=bs06
-#EXTINF:-1 tvg-id="10832" tvg-name="BS日テレ" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BS日テレ.png" group-title="🇯🇵 日本 (181)",BS日テレ [代理]
+#EXTINF:-1 tvg-id="10832" tvg-name="BS日テレ" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/BS日テレ.png" group-title="🇯🇵 日本 (180)",BS日テレ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=bs02
-#EXTINF:-1 tvg-id="CH.668" tvg-name="Cartoon Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cartoon_network.png" group-title="🇯🇵 日本 (181)",Cartoon Network [需地区代理]
+#EXTINF:-1 tvg-id="CH.668" tvg-name="Cartoon Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cartoon_network.png" group-title="🇯🇵 日本 (180)",Cartoon Network [需地区代理]
 http://58.82.168.138:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
-#EXTINF:-1 tvg-id="CH.566" tvg-name="CNNj" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cnnj.png" group-title="🇯🇵 日本 (181)",CNNj [需地区代理]
+#EXTINF:-1 tvg-id="CH.566" tvg-name="CNNj" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cnnj.png" group-title="🇯🇵 日本 (180)",CNNj [需地区代理]
 http://58.82.168.138:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying
-#EXTINF:-1 tvg-id="CH.676" tvg-name="Discovery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/discovery_channel.png" group-title="🇯🇵 日本 (181)",Discovery Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.676" tvg-name="Discovery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/discovery_channel.png" group-title="🇯🇵 日本 (180)",Discovery Channel [需地区代理]
 http://58.82.168.138:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
-#EXTINF:-1 tvg-id="CH.620" tvg-name="Disney Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_channel.png" group-title="🇯🇵 日本 (181)",Disney Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.620" tvg-name="Disney Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_channel.png" group-title="🇯🇵 日本 (180)",Disney Channel [需地区代理]
 http://58.82.168.138:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
-#EXTINF:-1 tvg-id="CH.672" tvg-name="Disney Junior" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_junior.png" group-title="🇯🇵 日本 (181)",Disney Junior [需地区代理]
+#EXTINF:-1 tvg-id="CH.672" tvg-name="Disney Junior" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_junior.png" group-title="🇯🇵 日本 (180)",Disney Junior [需地区代理]
 http://58.82.168.138:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying
-#EXTINF:-1 tvg-id="Dlife(ディーライフ)_jp" tvg-name="Dlife" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/dlife.png" group-title="🇯🇵 日本 (181)",Dlife [需地区代理]
+#EXTINF:-1 tvg-id="Dlife(ディーライフ)_jp" tvg-name="Dlife" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/dlife.png" group-title="🇯🇵 日本 (180)",Dlife [需地区代理]
 http://haru.charandom.blog/stream/jp/dlife/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png" group-title="🇯🇵 日本 (181)",Eisei Gekijo [需地区代理]
+#EXTINF:-1 tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png" group-title="🇯🇵 日本 (180)",Eisei Gekijo [需地区代理]
 http://58.82.168.138:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying
-#EXTINF:-1 tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png" group-title="🇯🇵 日本 (181)",Family Gekijyo [需地区代理]
+#EXTINF:-1 tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png" group-title="🇯🇵 日本 (180)",Family Gekijyo [需地区代理]
 http://58.82.168.138:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying
-#EXTINF:-1 tvg-id="fastch_v2_snyon" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo" group-title="🇯🇵 日本 (181)",FASHION+ [代理]
+#EXTINF:-1 tvg-id="fastch_v2_snyon" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo" group-title="🇯🇵 日本 (180)",FASHION+ [代理]
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
-#EXTINF:-1 tvg-id="CH.600" tvg-name="Fighting TV Samurai" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fighting_tv_samurai.png" group-title="🇯🇵 日本 (181)",Fighting TV Samurai [需地区代理]
+#EXTINF:-1 tvg-id="CH.600" tvg-name="Fighting TV Samurai" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fighting_tv_samurai.png" group-title="🇯🇵 日本 (180)",Fighting TV Samurai [需地区代理]
 http://haru.charandom.blog/stream/jp/fighting_tv_samurai/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_108.png" group-title="🇯🇵 日本 (181)",FNNプライムオンライン [代理]
+#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_108.png" group-title="🇯🇵 日本 (180)",FNNプライムオンライン [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_64" tvg-name="FUEL TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuel_tv.png" group-title="🇯🇵 日本 (181)",FUEL TV [代理]
+#EXTINF:-1 tvg-id="rch_64" tvg-name="FUEL TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuel_tv.png" group-title="🇯🇵 日本 (180)",FUEL TV [代理]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="hdgd05" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png" group-title="🇯🇵 日本 (181)",Fuji TV [需地区代理]
+#EXTINF:-1 tvg-id="hdgd05" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png" group-title="🇯🇵 日本 (180)",Fuji TV [需地区代理]
 http://58.82.168.138:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
-#EXTINF:-1 tvg-id="CH.613" tvg-name="Fuji TV NEXT" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_next.png" group-title="🇯🇵 日本 (181)",Fuji TV NEXT [需地区代理]
+#EXTINF:-1 tvg-id="CH.613" tvg-name="Fuji TV NEXT" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_next.png" group-title="🇯🇵 日本 (180)",Fuji TV NEXT [需地区代理]
 http://58.82.168.138:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying
-#EXTINF:-1 tvg-id="CH.614" tvg-name="Fuji TV ONE" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_one.png" group-title="🇯🇵 日本 (181)",Fuji TV ONE [需地区代理]
+#EXTINF:-1 tvg-id="CH.614" tvg-name="Fuji TV ONE" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_one.png" group-title="🇯🇵 日本 (180)",Fuji TV ONE [需地区代理]
 http://haru.charandom.blog/stream/jp/fuji_tv_one/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.615" tvg-name="Fuji TV TWO" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_two.png" group-title="🇯🇵 日本 (181)",Fuji TV TWO [需地区代理]
+#EXTINF:-1 tvg-id="CH.615" tvg-name="Fuji TV TWO" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_two.png" group-title="🇯🇵 日本 (180)",Fuji TV TWO [需地区代理]
 http://haru.charandom.blog/stream/jp/fuji_tv_two/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_51" tvg-name="Gaora Sports" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gaora_sports.png" group-title="🇯🇵 日本 (181)",Gaora Sports [需地区代理]
+#EXTINF:-1 tvg-id="rch_51" tvg-name="Gaora Sports" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gaora_sports.png" group-title="🇯🇵 日本 (180)",Gaora Sports [需地区代理]
 http://58.82.168.138:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying
-#EXTINF:-1 tvg-id="fastch_v2_bgolf" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo" group-title="🇯🇵 日本 (181)",GOLF LIFE [代理]
+#EXTINF:-1 tvg-id="fastch_v2_bgolf" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo" group-title="🇯🇵 日本 (180)",GOLF LIFE [代理]
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
-#EXTINF:-1 tvg-id="rch_75" tvg-name="Golf Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_network.png" group-title="🇯🇵 日本 (181)",Golf Network [需地区代理]
+#EXTINF:-1 tvg-id="rch_75" tvg-name="Golf Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_network.png" group-title="🇯🇵 日本 (180)",Golf Network [需地区代理]
 http://58.82.168.138:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
-#EXTINF:-1 tvg-id="CH.688" tvg-name="Green Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/green_channel.png" group-title="🇯🇵 日本 (181)",Green Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.688" tvg-name="Green Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/green_channel.png" group-title="🇯🇵 日本 (180)",Green Channel [需地区代理]
 http://58.82.168.138:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying
-#EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gstv.png" group-title="🇯🇵 日本 (181)",GSTV [代理]
+#EXTINF:-1 tvg-id="rch_112" tvg-name="GSTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gstv.png" group-title="🇯🇵 日本 (180)",GSTV [代理]
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
-#EXTINF:-1 tvg-id="rch_43" tvg-name="History" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/history.png" group-title="🇯🇵 日本 (181)",History [需地区代理]
+#EXTINF:-1 tvg-id="rch_43" tvg-name="History" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/history.png" group-title="🇯🇵 日本 (180)",History [需地区代理]
 http://58.82.168.138:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying
-#EXTINF:-1 tvg-id="CH.661" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png" group-title="🇯🇵 日本 (181)",Home Drama Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.661" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png" group-title="🇯🇵 日本 (180)",Home Drama Channel [需地区代理]
 http://58.82.168.138:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying
-#EXTINF:-1 tvg-id="CH.662" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png" group-title="🇯🇵 日本 (181)",Jidaigeki Senmon [需地区代理]
+#EXTINF:-1 tvg-id="CH.662" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png" group-title="🇯🇵 日本 (180)",Jidaigeki Senmon [需地区代理]
 http://58.82.168.138:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying
-#EXTINF:-1 tvg-id="CH.603" tvg-name="JSport 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_1.png" group-title="🇯🇵 日本 (181)",JSport 1 [需地区代理]
+#EXTINF:-1 tvg-id="CH.603" tvg-name="JSport 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_1.png" group-title="🇯🇵 日本 (180)",JSport 1 [需地区代理]
 http://58.82.168.138:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying
-#EXTINF:-1 tvg-id="CH.604" tvg-name="JSport 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_2.png" group-title="🇯🇵 日本 (181)",JSport 2 [需地区代理]
+#EXTINF:-1 tvg-id="CH.604" tvg-name="JSport 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_2.png" group-title="🇯🇵 日本 (180)",JSport 2 [需地区代理]
 http://58.82.168.138:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying
-#EXTINF:-1 tvg-id="CH.606" tvg-name="JSport 3" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_3.png" group-title="🇯🇵 日本 (181)",JSport 3 [需地区代理]
+#EXTINF:-1 tvg-id="CH.606" tvg-name="JSport 3" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_3.png" group-title="🇯🇵 日本 (180)",JSport 3 [需地区代理]
 http://58.82.168.138:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying
-#EXTINF:-1 tvg-id="CH.605" tvg-name="JSport 4" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_4.png" group-title="🇯🇵 日本 (181)",JSport 4 [需地区代理]
+#EXTINF:-1 tvg-id="CH.605" tvg-name="JSport 4" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_4.png" group-title="🇯🇵 日本 (180)",JSport 4 [需地区代理]
 http://58.82.168.138:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying
-#EXTINF:-1 tvg-id="gx03" tvg-name="Kansai TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kansai_tv.png" group-title="🇯🇵 日本 (181)",Kansai TV [需地区代理]
+#EXTINF:-1 tvg-id="gx03" tvg-name="Kansai TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kansai_tv.png" group-title="🇯🇵 日本 (180)",Kansai TV [需地区代理]
 http://58.82.168.138:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
-#EXTINF:-1 tvg-id="rch_85" tvg-name="Kayo Pops" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kayo_pops.png" group-title="🇯🇵 日本 (181)",Kayo Pops [需地区代理]
+#EXTINF:-1 tvg-id="rch_85" tvg-name="Kayo Pops" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kayo_pops.png" group-title="🇯🇵 日本 (180)",Kayo Pops [需地区代理]
 http://58.82.168.138:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying
-#EXTINF:-1 tvg-id="jp16" tvg-name="KBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kbs.png" group-title="🇯🇵 日本 (181)",KBS [需地区代理]
+#EXTINF:-1 tvg-id="jp16" tvg-name="KBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kbs.png" group-title="🇯🇵 日本 (180)",KBS [需地区代理]
 http://haru.charandom.blog/stream/jp/kbs/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.656" tvg-name="KBS World" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kbs_world.png" group-title="🇯🇵 日本 (181)",KBS World [需地区代理]
+#EXTINF:-1 tvg-id="CH.656" tvg-name="KBS World" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kbs_world.png" group-title="🇯🇵 日本 (180)",KBS World [需地区代理]
 http://haru.charandom.blog/stream/jp/kbs_world/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.669" tvg-name="Kids Staton" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kids_staton.png" group-title="🇯🇵 日本 (181)",Kids Staton [需地区代理]
+#EXTINF:-1 tvg-id="CH.669" tvg-name="Kids Staton" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kids_staton.png" group-title="🇯🇵 日本 (180)",Kids Staton [需地区代理]
 http://58.82.168.138:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying
-#EXTINF:-1 tvg-id="CH.657" tvg-name="KNTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kntv.png" group-title="🇯🇵 日本 (181)",KNTV [需地区代理]
+#EXTINF:-1 tvg-id="CH.657" tvg-name="KNTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kntv.png" group-title="🇯🇵 日本 (180)",KNTV [需地区代理]
 http://haru.charandom.blog/stream/jp/kntv/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.654" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png" group-title="🇯🇵 日本 (181)",LaLa TV [需地区代理]
+#EXTINF:-1 tvg-id="CH.654" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png" group-title="🇯🇵 日本 (180)",LaLa TV [需地区代理]
 http://58.82.168.138:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying
-#EXTINF:-1 tvg-id="fastch_v2_comdy" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/comdy/channel_logo" group-title="🇯🇵 日本 (181)",Lemino TV [代理]
+#EXTINF:-1 tvg-id="fastch_v2_comdy" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/comdy/channel_logo" group-title="🇯🇵 日本 (180)",Lemino TV [代理]
 https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
-#EXTINF:-1 tvg-id="gx01" tvg-name="MBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mbs.png" group-title="🇯🇵 日本 (181)",MBS [需地区代理]
+#EXTINF:-1 tvg-id="gx01" tvg-name="MBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mbs.png" group-title="🇯🇵 日本 (180)",MBS [需地区代理]
 http://58.82.168.138:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
-#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_115.png" group-title="🇯🇵 日本 (181)",MBSニュース [代理]
+#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_115.png" group-title="🇯🇵 日本 (180)",MBSニュース [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="メ～テレNEXT_jp" tvg-name="Me-Tele Next" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/me_tele_next.png" group-title="🇯🇵 日本 (181)",Me-Tele Next [需地区代理]
+#EXTINF:-1 tvg-id="メ～テレNEXT_jp" tvg-name="Me-Tele Next" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/me_tele_next.png" group-title="🇯🇵 日本 (180)",Me-Tele Next [需地区代理]
 http://haru.charandom.blog/stream/jp/me-tele_next/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="🇯🇵 日本 (181)",MNB World (1080p) [需地区代理]
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" group-title="🇯🇵 日本 (180)",MNB World (1080p) [需地区代理]
 https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
-#EXTINF:-1 tvg-id="CH.658" tvg-name="Mnet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mnet.png" group-title="🇯🇵 日本 (181)",Mnet [需地区代理]
+#EXTINF:-1 tvg-id="CH.658" tvg-name="Mnet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mnet.png" group-title="🇯🇵 日本 (180)",Mnet [需地区代理]
 http://haru.charandom.blog/stream/jp/mnet/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.659" tvg-name="Mondo TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mondo_tv.png" group-title="🇯🇵 日本 (181)",Mondo TV [需地区代理]
+#EXTINF:-1 tvg-id="CH.659" tvg-name="Mondo TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mondo_tv.png" group-title="🇯🇵 日本 (180)",Mondo TV [需地区代理]
 http://58.82.168.138:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying
-#EXTINF:-1 tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png" group-title="🇯🇵 日本 (181)",Movie Plus [需地区代理]
+#EXTINF:-1 tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png" group-title="🇯🇵 日本 (180)",Movie Plus [需地区代理]
 http://58.82.168.138:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying
-#EXTINF:-1 tvg-id="CH.640" tvg-name="MTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mtv.png" group-title="🇯🇵 日本 (181)",MTV [需地区代理]
+#EXTINF:-1 tvg-id="CH.640" tvg-name="MTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mtv.png" group-title="🇯🇵 日本 (180)",MTV [需地区代理]
 http://58.82.168.138:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying
-#EXTINF:-1 tvg-id="ミュージック・エア_jp" tvg-name="Music Air" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_air.png" group-title="🇯🇵 日本 (181)",Music Air [需地区代理]
+#EXTINF:-1 tvg-id="ミュージック・エア_jp" tvg-name="Music Air" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_air.png" group-title="🇯🇵 日本 (180)",Music Air [需地区代理]
 http://haru.charandom.blog/stream/jp/music_air/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.639" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png" group-title="🇯🇵 日本 (181)",Music Japan TV [需地区代理]
+#EXTINF:-1 tvg-id="CH.639" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png" group-title="🇯🇵 日本 (180)",Music Japan TV [需地区代理]
 http://58.82.168.138:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying
-#EXTINF:-1 tvg-id="CH.641" tvg-name="Music ON TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_on_tv.png" group-title="🇯🇵 日本 (181)",Music ON TV [需地区代理]
+#EXTINF:-1 tvg-id="CH.641" tvg-name="Music ON TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_on_tv.png" group-title="🇯🇵 日本 (180)",Music ON TV [需地区代理]
 http://haru.charandom.blog/stream/jp/music_on_tv/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.649" tvg-name="Mystery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mystery_channel.png" group-title="🇯🇵 日本 (181)",Mystery Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.649" tvg-name="Mystery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mystery_channel.png" group-title="🇯🇵 日本 (180)",Mystery Channel [需地区代理]
 http://haru.charandom.blog/stream/jp/mystery_channel/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.675" tvg-name="National Geographic Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/national_geographic_japan.png" group-title="🇯🇵 日本 (181)",National Geographic Japan [需地区代理]
+#EXTINF:-1 tvg-id="CH.675" tvg-name="National Geographic Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/national_geographic_japan.png" group-title="🇯🇵 日本 (180)",National Geographic Japan [需地区代理]
 http://58.82.168.138:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying
-#EXTINF:-1 tvg-id="rch_59" tvg-name="Neco Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/neco_channel.png" group-title="🇯🇵 日本 (181)",Neco Channel [需地区代理]
+#EXTINF:-1 tvg-id="rch_59" tvg-name="Neco Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/neco_channel.png" group-title="🇯🇵 日本 (180)",Neco Channel [需地区代理]
 http://haru.charandom.blog/stream/jp/neco_ch/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_103" tvg-name="NewsWorld" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/newsworld.png" group-title="🇯🇵 日本 (181)",NewsWorld [代理]
+#EXTINF:-1 tvg-id="rch_103" tvg-name="NewsWorld" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/newsworld.png" group-title="🇯🇵 日本 (180)",NewsWorld [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="365923" tvg-name="NHK BS" group-title="🇯🇵 日本 (181)",NHK BS [代理]
+#EXTINF:-1 tvg-id="365923" tvg-name="NHK BS" group-title="🇯🇵 日本 (180)",NHK BS [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=bs11
-#EXTINF:-1 tvg-id="bs11" tvg-name="NHK BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs.png" group-title="🇯🇵 日本 (181)",NHK BS [需地区代理]
+#EXTINF:-1 tvg-id="bs11" tvg-name="NHK BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs.png" group-title="🇯🇵 日本 (180)",NHK BS [需地区代理]
 http://58.82.168.138:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
-#EXTINF:-1 tvg-id="bs01" tvg-name="NHK BS4K" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs4k.png" group-title="🇯🇵 日本 (181)",NHK BS4K [需地区代理]
+#EXTINF:-1 tvg-id="bs01" tvg-name="NHK BS4K" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs4k.png" group-title="🇯🇵 日本 (180)",NHK BS4K [需地区代理]
 http://58.82.168.138:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
-#EXTINF:-1 tvg-id="jp20" tvg-name="NHK BS (Sub Ch.)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs_sub_ch.png" group-title="🇯🇵 日本 (181)",NHK BS (Sub Ch.) [需地区代理]
+#EXTINF:-1 tvg-id="jp20" tvg-name="NHK BS (Sub Ch.)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs_sub_ch.png" group-title="🇯🇵 日本 (180)",NHK BS (Sub Ch.) [需地区代理]
 http://haru.charandom.blog/stream/jp/nhk_bs_%28subch%29/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="hdgd02" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png" group-title="🇯🇵 日本 (181)",NHK E [需地区代理]
+#EXTINF:-1 tvg-id="hdgd02" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png" group-title="🇯🇵 日本 (180)",NHK E [需地区代理]
 http://58.82.168.138:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
-#EXTINF:-1 tvg-id="10810" tvg-name="NHK Eテレ（東京）" group-title="🇯🇵 日本 (181)",NHK Eテレ（東京） [代理]
+#EXTINF:-1 tvg-id="10810" tvg-name="NHK Eテレ（東京）" group-title="🇯🇵 日本 (180)",NHK Eテレ（東京） [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
-#EXTINF:-1 tvg-id="hdgd01" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="🇯🇵 日本 (181)",NHK G [需地区代理]
+#EXTINF:-1 tvg-id="hdgd01" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="🇯🇵 日本 (180)",NHK G [需地区代理]
 http://58.82.168.138:5002/hdgd01.m3u8?token=guoziyun&gid=hdgd01&channel=zhongying
-#EXTINF:-1 tvg-id="jp2" tvg-name="NHK G (Sub Ch.)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_sub_ch.png" group-title="🇯🇵 日本 (181)",NHK G (Sub Ch.) [需地区代理]
+#EXTINF:-1 tvg-id="jp2" tvg-name="NHK G (Sub Ch.)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_sub_ch.png" group-title="🇯🇵 日本 (180)",NHK G (Sub Ch.) [需地区代理]
 http://haru.charandom.blog/stream/jp/nhk_g_%28subch%29/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="🇯🇵 日本 (181)",NHK General TV JOJG-DTV (1080i) [代理]
+#EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="🇯🇵 日本 (180)",NHK General TV JOJG-DTV (1080i) [代理]
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
-#EXTINF:-1 tvg-id="gx06" tvg-name="NHK G Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_osaka.png" group-title="🇯🇵 日本 (181)",NHK G Osaka [需地区代理]
+#EXTINF:-1 tvg-id="gx06" tvg-name="NHK G Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_osaka.png" group-title="🇯🇵 日本 (180)",NHK G Osaka [需地区代理]
 http://58.82.168.138:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
-#EXTINF:-1 tvg-id="369ffecf-00a9-49a9-864d-a8f45c7ef6db" tvg-name="NHK World" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/NHKWorld.png" group-title="🇯🇵 日本 (181)",NHK World [代理]
+#EXTINF:-1 tvg-id="369ffecf-00a9-49a9-864d-a8f45c7ef6db" tvg-name="NHK World" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/NHKWorld.png" group-title="🇯🇵 日本 (180)",NHK World [代理]
 https://tvsen6.aynaott.com/xfJ3PuYS/index.m3u8?e=1784102545&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dbc117649b51bf27bb2048647c01a038
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本 (181)",NHK World-Japan [直连]
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png" group-title="🇯🇵 日本 (180)",NHK World-Japan [直连]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHK" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="🇯🇵 日本 (181)",NHK World-Japan [代理]
+#EXTINF:-1 tvg-id="NHK" tvg-name="NHK" tvg-logo="https://epg.112114.xyz/logo/NHK.png" group-title="🇯🇵 日本 (180)",NHK World-Japan [代理]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/1/sig/e52230f79050aa333c4ac6430f40a08f0898e6ec1c43d5cb9bcb82f9573797c4/v2.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" group-title="🇯🇵 日本 (181)",NHK World-Japan [代理]
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" group-title="🇯🇵 日本 (180)",NHK World-Japan [代理]
 https://fta.ektv.in/live/417/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="日本NHK国际" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" group-title="🇯🇵 日本 (181)",NHK WORLD JAPAN [代理]
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="日本NHK国际" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" group-title="🇯🇵 日本 (180)",NHK WORLD JAPAN [代理]
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" group-title="🇯🇵 日本 (181)",NHK World Premium [代理]
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" group-title="🇯🇵 日本 (180)",NHK World Premium [代理]
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK総合 (東京)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="🇯🇵 日本 (181)",NHK総合 (東京) Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK総合 (東京)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="🇯🇵 日本 (180)",NHK総合 (東京) Ⓖ [需地区代理]
 https://nhk4.mov3.co/hls/nhk.m3u8
-#EXTINF:-1 tvg-id="10758" tvg-name="日本 · NHK General TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="🇯🇵 日本 (181)",NHK総合（東京） [代理]
+#EXTINF:-1 tvg-id="10758" tvg-name="日本 · NHK General TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png" group-title="🇯🇵 日本 (180)",NHK総合（東京） [代理]
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
-#EXTINF:-1 tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png" group-title="🇯🇵 日本 (181)",Nihon Eiga Senmon [需地区代理]
+#EXTINF:-1 tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png" group-title="🇯🇵 日本 (180)",Nihon Eiga Senmon [需地区代理]
 http://58.82.168.138:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying
-#EXTINF:-1 tvg-id="CH.608" tvg-name="Nittele G+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_g.png" group-title="🇯🇵 日本 (181)",Nittele G+ [需地区代理]
+#EXTINF:-1 tvg-id="CH.608" tvg-name="Nittele G+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_g.png" group-title="🇯🇵 日本 (180)",Nittele G+ [需地区代理]
 http://58.82.168.138:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying
-#EXTINF:-1 tvg-id="CH.619" tvg-name="Nittele Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_plus.png" group-title="🇯🇵 日本 (181)",Nittele Plus [需地区代理]
+#EXTINF:-1 tvg-id="CH.619" tvg-name="Nittele Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_plus.png" group-title="🇯🇵 日本 (180)",Nittele Plus [需地区代理]
 http://haru.charandom.blog/stream/jp/nittele_plus/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="hdgd03" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png" group-title="🇯🇵 日本 (181)",NTV [需地区代理]
+#EXTINF:-1 tvg-id="hdgd03" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png" group-title="🇯🇵 日本 (180)",NTV [需地区代理]
 http://58.82.168.138:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
-#EXTINF:-1 tvg-id="CH.571" tvg-name="NTV News24" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_news24.png" group-title="🇯🇵 日本 (181)",NTV News24 [需地区代理]
+#EXTINF:-1 tvg-id="CH.571" tvg-name="NTV News24" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_news24.png" group-title="🇯🇵 日本 (180)",NTV News24 [需地区代理]
 http://haru.charandom.blog/stream/jp/ntv_news24/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_97" tvg-name="NTV Pro Wrestling" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_pro_wrestling.png" group-title="🇯🇵 日本 (181)",NTV Pro Wrestling [代理]
+#EXTINF:-1 tvg-id="rch_97" tvg-name="NTV Pro Wrestling" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv_pro_wrestling.png" group-title="🇯🇵 日本 (180)",NTV Pro Wrestling [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_41" tvg-name="Pigoo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/pigoo.png" group-title="🇯🇵 日本 (181)",Pigoo [需地区代理]
+#EXTINF:-1 tvg-id="rch_41" tvg-name="Pigoo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/pigoo.png" group-title="🇯🇵 日本 (180)",Pigoo [需地区代理]
 http://haru.charandom.blog/stream/jp/pigoo_nsfw/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_102" tvg-name="QVC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/qvc.png" group-title="🇯🇵 日本 (181)",QVC [代理]
+#EXTINF:-1 tvg-id="rch_102" tvg-name="QVC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/qvc.png" group-title="🇯🇵 日本 (180)",QVC [代理]
 https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
-#EXTINF:-1 tvg-id="QVC.jp@SD" tvg-name="QVC (Japan)" group-title="🇯🇵 日本 (181)",QVC (Japan) [代理]
+#EXTINF:-1 tvg-id="QVC.jp@SD" tvg-name="QVC (Japan)" group-title="🇯🇵 日本 (180)",QVC (Japan) [代理]
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
-#EXTINF:-1 tvg-id="rch_120" tvg-name="Reuters 60" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/reuters_60.png" group-title="🇯🇵 日本 (181)",Reuters 60 [代理]
+#EXTINF:-1 tvg-id="rch_120" tvg-name="Reuters 60" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/reuters_60.png" group-title="🇯🇵 日本 (180)",Reuters 60 [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="SakuranboTV.jp@JOCYDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="🇯🇵 日本 (181)",Sakuranbo TV (1080i) [代理]
+#EXTINF:-1 tvg-id="SakuranboTV.jp@JOCYDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="🇯🇵 日本 (180)",Sakuranbo TV (1080i) [代理]
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
-#EXTINF:-1 tvg-id="rch_36" tvg-name="Shogi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/shogi_channel.png" group-title="🇯🇵 日本 (181)",Shogi Channel [需地区代理]
+#EXTINF:-1 tvg-id="rch_36" tvg-name="Shogi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/shogi_channel.png" group-title="🇯🇵 日本 (180)",Shogi Channel [需地区代理]
 http://haru.charandom.blog/stream/jp/shogi_channel/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_49" tvg-name="Sky A" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sky_a.png" group-title="🇯🇵 日本 (181)",Sky A [需地区代理]
+#EXTINF:-1 tvg-id="rch_49" tvg-name="Sky A" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sky_a.png" group-title="🇯🇵 日本 (180)",Sky A [需地区代理]
 http://58.82.168.138:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying
-#EXTINF:-1 tvg-id="bs26" tvg-name="Space Shower TV (HD)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/space_shower_tv.png" group-title="🇯🇵 日本 (181)",Space Shower TV (HD) [需地区代理]
+#EXTINF:-1 tvg-id="bs26" tvg-name="Space Shower TV (HD)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/space_shower_tv.png" group-title="🇯🇵 日本 (180)",Space Shower TV (HD) [需地区代理]
 http://58.82.168.138:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying
-#EXTINF:-1 tvg-id="CH.580" tvg-name="Sport Live Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sport_live_plus.png" group-title="🇯🇵 日本 (181)",Sport Live Plus [需地区代理]
+#EXTINF:-1 tvg-id="CH.580" tvg-name="Sport Live Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sport_live_plus.png" group-title="🇯🇵 日本 (180)",Sport Live Plus [需地区代理]
 http://haru.charandom.blog/stream/jp/sport_live_plus/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="gx07" tvg-name="SUN" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sun.png" group-title="🇯🇵 日本 (181)",SUN [需地区代理]
+#EXTINF:-1 tvg-id="gx07" tvg-name="SUN" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sun.png" group-title="🇯🇵 日本 (180)",SUN [需地区代理]
 http://58.82.168.138:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
-#EXTINF:-1 tvg-id="CH.544" tvg-name="Tabi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tabi_channel.png" group-title="🇯🇵 日本 (181)",Tabi Channel [需地区代理]
+#EXTINF:-1 tvg-id="CH.544" tvg-name="Tabi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tabi_channel.png" group-title="🇯🇵 日本 (180)",Tabi Channel [需地区代理]
 http://58.82.168.138:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying
-#EXTINF:-1 tvg-id="hdgd04" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png" group-title="🇯🇵 日本 (181)",TBS [需地区代理]
+#EXTINF:-1 tvg-id="hdgd04" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png" group-title="🇯🇵 日本 (180)",TBS [需地区代理]
 http://58.82.168.138:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
-#EXTINF:-1 tvg-id="CH.616" tvg-name="TBS Channel 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_channel_1.png" group-title="🇯🇵 日本 (181)",TBS Channel 1 [需地区代理]
+#EXTINF:-1 tvg-id="CH.616" tvg-name="TBS Channel 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_channel_1.png" group-title="🇯🇵 日本 (180)",TBS Channel 1 [需地区代理]
 http://haru.charandom.blog/stream/jp/tbs_channel_1/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.617" tvg-name="TBS Channel 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_channel_2.png" group-title="🇯🇵 日本 (181)",TBS Channel 2 [需地区代理]
+#EXTINF:-1 tvg-id="CH.617" tvg-name="TBS Channel 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_channel_2.png" group-title="🇯🇵 日本 (180)",TBS Channel 2 [需地区代理]
 http://haru.charandom.blog/stream/jp/tbs_channel_2/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.572" tvg-name="TBS News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_news.png" group-title="🇯🇵 日本 (181)",TBS News [需地区代理]
+#EXTINF:-1 tvg-id="CH.572" tvg-name="TBS News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_news.png" group-title="🇯🇵 日本 (180)",TBS News [需地区代理]
 http://58.82.168.138:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying
-#EXTINF:-1 tvg-id="10693" tvg-name="TBSテレビ" group-title="🇯🇵 日本 (181)",TBSテレビ [代理]
+#EXTINF:-1 tvg-id="10693" tvg-name="TBSテレビ" group-title="🇯🇵 日本 (180)",TBSテレビ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd04
-#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBSテレビ" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="🇯🇵 日本 (181)",TBSテレビ Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBSテレビ" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="🇯🇵 日本 (180)",TBSテレビ Ⓖ [需地区代理]
 https://tbs5.mov3.co/hls/tbs.m3u8
-#EXTINF:-1 tvg-id="rch_30" tvg-name="Tetsudo Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tetsudo_channel.png" group-title="🇯🇵 日本 (181)",Tetsudo Channel [需地区代理]
+#EXTINF:-1 tvg-id="rch_30" tvg-name="Tetsudo Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tetsudo_channel.png" group-title="🇯🇵 日本 (180)",Tetsudo Channel [需地区代理]
 http://haru.charandom.blog/stream/jp/tetsudo_channel/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_104" tvg-name="that’s 70s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_70s.png" group-title="🇯🇵 日本 (181)",that’s 70s [代理]
+#EXTINF:-1 tvg-id="rch_104" tvg-name="that’s 70s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_70s.png" group-title="🇯🇵 日本 (180)",that’s 70s [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_105" tvg-name="that’s 80s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_80s.png" group-title="🇯🇵 日本 (181)",that’s 80s [代理]
+#EXTINF:-1 tvg-id="rch_105" tvg-name="that’s 80s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_80s.png" group-title="🇯🇵 日本 (180)",that’s 80s [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_106" tvg-name="that’s 90s00s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_90s00s.png" group-title="🇯🇵 日本 (181)",that’s 90s00s [代理]
+#EXTINF:-1 tvg-id="rch_106" tvg-name="that’s 90s00s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_90s00s.png" group-title="🇯🇵 日本 (180)",that’s 90s00s [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_107" tvg-name="that’s Rock" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_rock.png" group-title="🇯🇵 日本 (181)",that’s Rock [代理]
+#EXTINF:-1 tvg-id="rch_107" tvg-name="that’s Rock" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_rock.png" group-title="🇯🇵 日本 (180)",that’s Rock [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="CH.631" tvg-name="The Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/the_cinema.png" group-title="🇯🇵 日本 (181)",The Cinema [需地区代理]
+#EXTINF:-1 tvg-id="CH.631" tvg-name="The Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/the_cinema.png" group-title="🇯🇵 日本 (180)",The Cinema [需地区代理]
 http://haru.charandom.blog/stream/jp/the_cinema/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="hdgd08" tvg-name="TOKYO MX1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx1.png" group-title="🇯🇵 日本 (181)",TOKYO MX1 [需地区代理]
+#EXTINF:-1 tvg-id="hdgd08" tvg-name="TOKYO MX1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx1.png" group-title="🇯🇵 日本 (180)",TOKYO MX1 [需地区代理]
 http://58.82.168.138:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
-#EXTINF:-1 tvg-id="jp10" tvg-name="TOKYO MX2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx2.png" group-title="🇯🇵 日本 (181)",TOKYO MX2 (HD 720p) [需地区代理]
+#EXTINF:-1 tvg-id="jp10" tvg-name="TOKYO MX2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx2.png" group-title="🇯🇵 日本 (180)",TOKYO MX2 (HD 720p) [需地区代理]
 http://haru.charandom.blog/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="TOKYO MX チャンネル" tvg-name="TOKYO MX チャンネル" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/TOKYO MX チャンネル.png" group-title="🇯🇵 日本 (181)",TOKYO MX チャンネル [代理]
+#EXTINF:-1 tvg-id="TOKYO MX チャンネル" tvg-name="TOKYO MX チャンネル" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/TOKYO MX チャンネル.png" group-title="🇯🇵 日本 (180)",TOKYO MX チャンネル [代理]
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
-#EXTINF:-1 tvg-id="rch_89" tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="🇯🇵 日本 (181)",TOP BARÇA [代理]
+#EXTINF:-1 tvg-id="rch_89" tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="🇯🇵 日本 (180)",TOP BARÇA [代理]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="TVUYamagata.jp@JOWIDTV" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="🇯🇵 日本 (181)",TV-U Yamagata (1080i) [代理]
+#EXTINF:-1 tvg-id="TVUYamagata.jp@JOWIDTV" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="🇯🇵 日本 (180)",TV-U Yamagata (1080i) [代理]
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
-#EXTINF:-1 tvg-id="hdgd06" tvg-name="TV Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi.png" group-title="🇯🇵 日本 (181)",TV Asahi [需地区代理]
+#EXTINF:-1 tvg-id="hdgd06" tvg-name="TV Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi.png" group-title="🇯🇵 日本 (180)",TV Asahi [需地区代理]
 http://58.82.168.138:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
-#EXTINF:-1 tvg-id="CH.611" tvg-name="TV Asahi Channel 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi_channel_1.png" group-title="🇯🇵 日本 (181)",TV Asahi Channel 1 [需地区代理]
+#EXTINF:-1 tvg-id="CH.611" tvg-name="TV Asahi Channel 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi_channel_1.png" group-title="🇯🇵 日本 (180)",TV Asahi Channel 1 [需地区代理]
 http://haru.charandom.blog/stream/jp/tv_asahi_channel_1/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.612" tvg-name="TV Asahi Channel 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi_channel_2.png" group-title="🇯🇵 日本 (181)",TV Asahi Channel 2 [需地区代理]
+#EXTINF:-1 tvg-id="CH.612" tvg-name="TV Asahi Channel 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi_channel_2.png" group-title="🇯🇵 日本 (180)",TV Asahi Channel 2 [需地区代理]
 http://haru.charandom.blog/stream/jp/tv_asahi_channel_2/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="gx05" tvg-name="TV Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_osaka.png" group-title="🇯🇵 日本 (181)",TV Osaka [需地区代理]
+#EXTINF:-1 tvg-id="gx05" tvg-name="TV Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_osaka.png" group-title="🇯🇵 日本 (180)",TV Osaka [需地区代理]
 http://58.82.168.138:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
-#EXTINF:-1 tvg-id="hdgd07" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png" group-title="🇯🇵 日本 (181)",TV Tokyo [需地区代理]
+#EXTINF:-1 tvg-id="hdgd07" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png" group-title="🇯🇵 日本 (180)",TV Tokyo [需地区代理]
 http://58.82.168.138:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
-#EXTINF:-1 tvg-id="CH.635" tvg-name="V Paradise" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/v_paradise.png" group-title="🇯🇵 日本 (181)",V Paradise [需地区代理]
+#EXTINF:-1 tvg-id="CH.635" tvg-name="V Paradise" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/v_paradise.png" group-title="🇯🇵 日本 (180)",V Paradise [需地区代理]
 http://haru.charandom.blog/stream/jp/v_paradise_nsfw/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="rch_45" tvg-name="Weather News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/weather_news.png" group-title="🇯🇵 日本 (181)",Weather News [需地区代理]
+#EXTINF:-1 tvg-id="rch_45" tvg-name="Weather News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/weather_news.png" group-title="🇯🇵 日本 (180)",Weather News [需地区代理]
 http://haru.charandom.blog/stream/jp/weather_news/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png" group-title="🇯🇵 日本 (181)",WOWOW Cinema [需地区代理]
+#EXTINF:-1 tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png" group-title="🇯🇵 日本 (180)",WOWOW Cinema [需地区代理]
 http://58.82.168.138:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying
-#EXTINF:-1 tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png" group-title="🇯🇵 日本 (181)",WOWOW Live [需地区代理]
+#EXTINF:-1 tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png" group-title="🇯🇵 日本 (180)",WOWOW Live [需地区代理]
 http://58.82.168.138:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying
-#EXTINF:-1 tvg-id="CH.630" tvg-name="WOWOW Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_plus.png" group-title="🇯🇵 日本 (181)",WOWOW Plus [需地区代理]
+#EXTINF:-1 tvg-id="CH.630" tvg-name="WOWOW Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_plus.png" group-title="🇯🇵 日本 (180)",WOWOW Plus [需地区代理]
 http://haru.charandom.blog/stream/jp/wowow_plus/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png" group-title="🇯🇵 日本 (181)",WOWOW Prime [需地区代理]
+#EXTINF:-1 tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png" group-title="🇯🇵 日本 (180)",WOWOW Prime [需地区代理]
 http://58.82.168.138:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying
-#EXTINF:-1 tvg-id="YTSYamagataTV.jp@JOYIDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="🇯🇵 日本 (181)",YTS Yamagata TV (1080i) [代理]
+#EXTINF:-1 tvg-id="YTSYamagataTV.jp@JOYIDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="🇯🇵 日本 (180)",YTS Yamagata TV (1080i) [代理]
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-#EXTINF:-1 tvg-id="gx04" tvg-name="ytv" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ytv.png" group-title="🇯🇵 日本 (181)",ytv [需地区代理]
+#EXTINF:-1 tvg-id="gx04" tvg-name="ytv" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ytv.png" group-title="🇯🇵 日本 (180)",ytv [需地区代理]
 http://58.82.168.138:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
-#EXTINF:-1 tvg-id="fastch_v2_jpthp" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/jpthp/channel_logo" group-title="🇯🇵 日本 (181)",ぴあ落語ざんまい [代理]
+#EXTINF:-1 tvg-id="fastch_v2_jpthp" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/jpthp/channel_logo" group-title="🇯🇵 日本 (180)",ぴあ落語ざんまい [代理]
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
-#EXTINF:-1 tvg-id="rch_113" tvg-name="ぷれいば！" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_113.png" group-title="🇯🇵 日本 (181)",ぷれいば！ [代理]
+#EXTINF:-1 tvg-id="rch_113" tvg-name="ぷれいば！" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_113.png" group-title="🇯🇵 日本 (180)",ぷれいば！ [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_kids" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/kids/channel_logo" group-title="🇯🇵 日本 (181)",アニマックスFREE [代理]
+#EXTINF:-1 tvg-id="fastch_v2_kids" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/kids/channel_logo" group-title="🇯🇵 日本 (180)",アニマックスFREE [代理]
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
-#EXTINF:-1 tvg-id="ウェザーニュースLiVE" tvg-name="ウェザーニュースLiVE" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ウェザーニュースLiVE.png" group-title="🇯🇵 日本 (181)",ウェザーニュースLiVE [代理]
+#EXTINF:-1 tvg-id="ウェザーニュースLiVE" tvg-name="ウェザーニュースLiVE" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ウェザーニュースLiVE.png" group-title="🇯🇵 日本 (180)",ウェザーニュースLiVE [代理]
 https://jp.ssai.gumgum.com/gs/stream/master/rchannel/hls?stream_url=https%3A%2F%2Frch01e-alive-hls.akamaized.net%2F38fb45b25cdb05a1%2Fout%2Fv1%2F4e907bfabc684a1dae10df8431a84d21%2Findex.m3u8
-#EXTINF:-1 tvg-id="rch_45" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png" group-title="🇯🇵 日本 (181)",ウェザーニュースLiVE [代理]
+#EXTINF:-1 tvg-id="rch_45" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png" group-title="🇯🇵 日本 (180)",ウェザーニュースLiVE [代理]
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_entns" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo" group-title="🇯🇵 日本 (181)",エンタメニュース POWERED BY ORICON NEWS [代理]
+#EXTINF:-1 tvg-id="fastch_v2_entns" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo" group-title="🇯🇵 日本 (180)",エンタメニュース POWERED BY ORICON NEWS [代理]
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_asdrm" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo" group-title="🇯🇵 日本 (181)",エンタメ・アジアFree [代理]
+#EXTINF:-1 tvg-id="fastch_v2_asdrm" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo" group-title="🇯🇵 日本 (180)",エンタメ・アジアFree [代理]
 https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
-#EXTINF:-1 tvg-id="rch_54" tvg-name="オリコンニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_54.png" group-title="🇯🇵 日本 (181)",オリコンニュース [代理]
+#EXTINF:-1 tvg-id="rch_54" tvg-name="オリコンニュース" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_54.png" group-title="🇯🇵 日本 (180)",オリコンニュース [代理]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_camng" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo" group-title="🇯🇵 日本 (181)",キャンプ・アウトドアチャンネルPowered byハピキャン [代理]
+#EXTINF:-1 tvg-id="fastch_v2_camng" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo" group-title="🇯🇵 日本 (180)",キャンプ・アウトドアチャンネルPowered byハピキャン [代理]
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
-#EXTINF:-1 tvg-id="ゴルフ" tvg-name="ゴルフ" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ゴルフ.png" group-title="🇯🇵 日本 (181)",ゴルフ [代理]
+#EXTINF:-1 tvg-id="ゴルフ" tvg-name="ゴルフ" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/ゴルフ.png" group-title="🇯🇵 日本 (180)",ゴルフ [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fitness-cmaf1-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="🇯🇵 日本 (181)",ショップチャンネル [代理]
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="🇯🇵 日本 (180)",ショップチャンネル [代理]
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="🇯🇵 日本 (181)",ショップチャンネル [代理]
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="🇯🇵 日本 (180)",ショップチャンネル [代理]
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_800p/chunklist.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" tvg-logo="https://i.imgur.com/CCMAF7W.png" group-title="🇯🇵 日本 (181)",ショップチャンネル [代理]
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" tvg-logo="https://i.imgur.com/CCMAF7W.png" group-title="🇯🇵 日本 (180)",ショップチャンネル [代理]
 https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="🇯🇵 日本 (181)",テレビX5 [直连]
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="🇯🇵 日本 (180)",テレビX5 [直连]
 http://main5.mov3.co/hls/main.m3u8
-#EXTINF:-1 tvg-id="10805" tvg-name="テレビ朝日" group-title="🇯🇵 日本 (181)",テレビ朝日 [代理]
+#EXTINF:-1 tvg-id="10805" tvg-name="テレビ朝日" group-title="🇯🇵 日本 (180)",テレビ朝日 [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd06
-#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="テレビ朝日" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="🇯🇵 日本 (181)",テレビ朝日 Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="テレビ朝日" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="🇯🇵 日本 (180)",テレビ朝日 Ⓖ [需地区代理]
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="テレビ東京" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="🇯🇵 日本 (181)",テレビ東京 Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="テレビ東京" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="🇯🇵 日本 (180)",テレビ東京 Ⓖ [需地区代理]
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_busns" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo" group-title="🇯🇵 日本 (181)",ビジネス・プレミアムチャンネル [代理]
+#EXTINF:-1 tvg-id="fastch_v2_busns" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo" group-title="🇯🇵 日本 (180)",ビジネス・プレミアムチャンネル [代理]
 https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
-#EXTINF:-1 tvg-id="10816" tvg-name="フジテレビ" group-title="🇯🇵 日本 (181)",フジテレビ [代理]
+#EXTINF:-1 tvg-id="10816" tvg-name="フジテレビ" group-title="🇯🇵 日本 (180)",フジテレビ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05
-#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="フジテレビ" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="🇯🇵 日本 (181)",フジテレビ Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="フジテレビ" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="🇯🇵 日本 (180)",フジテレビ Ⓖ [需地区代理]
 https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo" group-title="🇯🇵 日本 (181)",ペットTV [代理]
+#EXTINF:-1 tvg-id="fastch_v2_pett1" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo" group-title="🇯🇵 日本 (180)",ペットTV [代理]
 https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
-#EXTINF:-1 tvg-name="东映チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东映チャンネル.png" group-title="🇯🇵 日本 (181)",东映チャンネル [代理]
+#EXTINF:-1 tvg-name="东映チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东映チャンネル.png" group-title="🇯🇵 日本 (180)",东映チャンネル [代理]
 https://epg.pw/stream/7c08c183610740794e0f39e158a44d85e6b400eea9eac7e2aaf09706f05bbf40.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_news1" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo" group-title="🇯🇵 日本 (181)",丸ごと九州ch [代理]
+#EXTINF:-1 tvg-id="fastch_v2_news1" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo" group-title="🇯🇵 日本 (180)",丸ごと九州ch [代理]
 https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_hokkaido" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo" group-title="🇯🇵 日本 (181)",丸ごと北海道ch [代理]
+#EXTINF:-1 tvg-id="fastch_v2_hokkaido" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo" group-title="🇯🇵 日本 (180)",丸ごと北海道ch [代理]
 https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
-#EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄　街ネタ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_114.png" group-title="🇯🇵 日本 (181)",九州・沖縄 街ネタ [代理]
+#EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄　街ネタ" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_114.png" group-title="🇯🇵 日本 (180)",九州・沖縄 街ネタ [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_travl" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo" group-title="🇯🇵 日本 (181)",今日のごはん なに？ [代理]
+#EXTINF:-1 tvg-id="fastch_v2_travl" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo" group-title="🇯🇵 日本 (180)",今日のごはん なに？ [代理]
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
-#EXTINF:-1 tvg-name="偷心大盗ヽ龍宝" tvg-logo="http://huyaimg.msstatic.com/avatar/1034/ad/52ee6b86d88cd6de2c12c6051a5ae6_180_135.jpg?1446036196" group-title="🇯🇵 日本 (181)",偷心大盗ヽ龍宝 [代理]
+#EXTINF:-1 tvg-name="偷心大盗ヽ龍宝" tvg-logo="http://huyaimg.msstatic.com/avatar/1034/ad/52ee6b86d88cd6de2c12c6051a5ae6_180_135.jpg?1446036196" group-title="🇯🇵 日本 (180)",偷心大盗ヽ龍宝 [代理]
 https://lunbo.ottiptv.cc/huya/11342386
-#EXTINF:-1 tvg-id="rch_56" tvg-name="共同通信News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_56.png" group-title="🇯🇵 日本 (181)",共同通信News [代理]
+#EXTINF:-1 tvg-id="rch_56" tvg-name="共同通信News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_56.png" group-title="🇯🇵 日本 (180)",共同通信News [代理]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="北海道・東北 街ネタ" tvg-name="北海道・東北 街ネタ" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/北海道・東北 街ネタ.png" group-title="🇯🇵 日本 (181)",北海道・東北 街ネタ [代理]
+#EXTINF:-1 tvg-id="北海道・東北 街ネタ" tvg-name="北海道・東北 街ネタ" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/北海道・東北 街ネタ.png" group-title="🇯🇵 日本 (180)",北海道・東北 街ネタ [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-hokkaidotohoku-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_goshogi" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/goshogi/channel_logo" group-title="🇯🇵 日本 (181)",囲碁・将棋ライト [代理]
+#EXTINF:-1 tvg-id="fastch_v2_goshogi" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/goshogi/channel_logo" group-title="🇯🇵 日本 (180)",囲碁・将棋ライト [代理]
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
-#EXTINF:-1 tvg-name="地狱ヽ妖妖" tvg-logo="http://huyaimg.msstatic.com/avatar/1062/41/605e2cb27decc8fd6dbe2fc7779e49_180_135.jpg?1448346204" group-title="🇯🇵 日本 (181)",地狱ヽ妖妖 [代理]
+#EXTINF:-1 tvg-name="地狱ヽ妖妖" tvg-logo="http://huyaimg.msstatic.com/avatar/1062/41/605e2cb27decc8fd6dbe2fc7779e49_180_135.jpg?1448346204" group-title="🇯🇵 日本 (180)",地狱ヽ妖妖 [代理]
 https://lunbo.ottiptv.cc/huya/11352869
-#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" group-title="🇯🇵 日本 (181)",手塚プロダクションTV [直连]
+#EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_73.png" group-title="🇯🇵 日本 (180)",手塚プロダクションTV [直连]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_47" tvg-name="日テレNEWS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_47.png" group-title="🇯🇵 日本 (181)",日テレNEWS [代理]
+#EXTINF:-1 tvg-id="rch_47" tvg-name="日テレNEWS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_47.png" group-title="🇯🇵 日本 (180)",日テレNEWS [代理]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_101" tvg-name="日テレNEWSセレクト" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_101.png" group-title="🇯🇵 日本 (181)",日テレNEWSセレクト [代理]
+#EXTINF:-1 tvg-id="rch_101" tvg-name="日テレNEWSセレクト" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_101.png" group-title="🇯🇵 日本 (180)",日テレNEWSセレクト [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="10752" tvg-name="日本テレビ" group-title="🇯🇵 日本 (181)",日本テレビ [代理]
+#EXTINF:-1 tvg-id="10752" tvg-name="日本テレビ" group-title="🇯🇵 日本 (180)",日本テレビ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=hdgd03
-#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="日本テレビ" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="🇯🇵 日本 (181)",日本テレビ Ⓖ [需地区代理]
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="日本テレビ" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="🇯🇵 日本 (180)",日本テレビ Ⓖ [需地区代理]
 https://ntv5.mov3.co/hls/ntv.m3u8
-#EXTINF:-1 tvg-name="日本映画専门チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日本映画専门チャンネル.png" group-title="🇯🇵 日本 (181)",日本映画専门チャンネル [代理]
+#EXTINF:-1 tvg-name="日本映画専门チャンネル" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/日本映画専门チャンネル.png" group-title="🇯🇵 日本 (180)",日本映画専门チャンネル [代理]
 https://epg.pw/stream/4ac6d730dcafe4489bb717443135c990423085e6ebdc8253d61fa8dab568bc32.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_samri" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/samri/channel_logo" group-title="🇯🇵 日本 (181)",時代劇TV（Powered by 時代劇専門チャンネル） [代理]
+#EXTINF:-1 tvg-id="fastch_v2_samri" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/samri/channel_logo" group-title="🇯🇵 日本 (180)",時代劇TV（Powered by 時代劇専門チャンネル） [代理]
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
-#EXTINF:-1 tvg-name="朝日放送テレビ" group-title="🇯🇵 日本 (181)",朝日放送テレビ [代理]
+#EXTINF:-1 tvg-name="朝日放送テレビ" group-title="🇯🇵 日本 (180)",朝日放送テレビ [代理]
 https://ri.shinori.my.id/pxx.php?shk_cid=gx02
-#EXTINF:-1 tvg-id="fastch_v2_tokai" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo" group-title="🇯🇵 日本 (181)",東海ロキポch [代理]
+#EXTINF:-1 tvg-id="fastch_v2_tokai" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo" group-title="🇯🇵 日本 (180)",東海ロキポch [代理]
 https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
-#EXTINF:-1 tvg-id="演歌・歌謡" tvg-name="演歌・歌謡" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/演歌・歌謡.png" group-title="🇯🇵 日本 (181)",演歌・歌謡 [代理]
+#EXTINF:-1 tvg-id="演歌・歌謡" tvg-name="演歌・歌謡" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/演歌・歌謡.png" group-title="🇯🇵 日本 (180)",演歌・歌謡 [代理]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="片桐えりりか" group-title="🇯🇵 日本 (181)",片桐えりりか [代理]
-https://v.didivod.com/20220817/vjOcbzJ5/index.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_recip" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo" group-title="🇯🇵 日本 (181)",観るたび PRODUCED by るるぶ [代理]
+#EXTINF:-1 tvg-id="fastch_v2_recip" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo" group-title="🇯🇵 日本 (180)",観るたび PRODUCED by るるぶ [代理]
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
-#EXTINF:-1 tvg-id="fastch_v2_krdrm" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/krdrm/channel_logo" group-title="🇯🇵 日本 (181)",韓流チャンネル [代理]
+#EXTINF:-1 tvg-id="fastch_v2_krdrm" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/krdrm/channel_logo" group-title="🇯🇵 日本 (180)",韓流チャンネル [代理]
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
 #EXTINF:-1 tvg-id="108.mdssphere.일본.드라마.로맨스.특집관" tvg-name="108 MDSSPHERE 일본 드라마 - 로맨스 특집관" tvg-logo="http://accio.its-newid.net/channel/newid_080/lg_channels/img/channel_logo/default/channel_logo.png" group-title="🇰🇷 韩国 (406)",108 MDSSPHERE 일본 드라마 - 로맨스 특집관 [代理]
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=%EB%8B%A5%ED%84%B0x&channel_id=newid_080&mpf=0666f7ce-39af1962-34ac891b&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=e44719a1-c2649180-41f05d50-61266c03&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
