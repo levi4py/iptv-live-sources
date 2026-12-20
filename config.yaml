@@ -1,0 +1,65 @@
+# IPTV 直播源订阅地址
+source_url: "https://xi5.top/bnR3P"
+
+# 代理地址（留空则仅直连检测；也可通过环境变量 IPTV_PROXY 或 CLI 参数 --proxy 覆盖）
+# 支持格式示例: "http://127.0.0.1:7890" 或 "socks5://127.0.0.1:7890"
+proxy: ""
+
+# 请求与并发配置
+user_agent: "AptvPlayer/1.4.2 (iPhone; iOS 17.0)"
+concurrency_direct: 60
+concurrency_proxy: 20
+concurrency_rtmp: 4
+max_per_host: 10
+timeout_seconds: 6.0
+segment_timeout_seconds: 5.0
+max_playlist_depth: 2
+
+# 输出目录（相对项目根目录或绝对路径）
+output_dir: "output"
+
+# 过滤规则：直接丢弃的分组
+exclude_groups:
+  - "V6网络专用"
+  - "🏵售后请联系新QQ🏵"
+  - "🏵QQ:3952987483🏵"
+
+# 过滤规则：台标 URL 包含以下子串的占位/提示条目会被丢弃
+exclude_logo_substrings:
+  - "温馨提示.png"
+
+# 过滤规则：频道名命中以下正则（忽略大小写）的广告/提示条目会被丢弃
+exclude_name_patterns:
+  - "售后"
+  - "联系.*QQ"
+  - "QQ[:：]\\s*\\d+"
+  - "^💎.*💎$"
+
+# 是否过滤所有 IPv6 字面量 URL (http://[...] / https://[...])
+exclude_ipv6_urls: true
+
+# 大陆外分组：先测直连，失败后再用代理复测；分别标注 "-直连" / "-代理"
+overseas_groups:
+  - "香港频道①"
+  - "香港频道②"
+  - "香港"
+  - "湾湾频道①"
+  - "湾湾频道②"
+  - "湾湾频道④"
+  - "美国频道"
+  - "韩国频道"
+  - "日本频道"
+  - "英国频道"
+  - "法国频道"
+  - "加拿大频道"
+  - "国际频道"
+  - "4K/UHD频道"
+  - "赛事-NBA"
+  - "赛事-F1"
+  - "埋堆堆频道"
+
+# Git 自动同步设置
+git:
+  auto_push: true
+  branch: "main"
+  commit_prefix: "chore: update playlists"
