@@ -360,6 +360,8 @@ async def main_async(args: argparse.Namespace) -> int:
                 force_overseas=fetched.is_overseas,
                 source=fetched.name,
             )
+            if fetched.max_channels and len(parsed.channels) > fetched.max_channels:
+                parsed.channels = parsed.channels[: fetched.max_channels]
             added = _merge_parsed(parsed)
             tag = "[发现] " if fetched.discovered else ""
             print(f"  + {tag}{fetched.name}: 新增 {added} 条 (原始 {parsed.stats.total_raw})")

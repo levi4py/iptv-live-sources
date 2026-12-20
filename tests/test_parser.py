@@ -79,3 +79,24 @@ CNN,https://us.example.com/cnn.m3u8
     assert parsed.stats.dropped_ipv6 == 1
     assert parsed.stats.kept == 3
     assert all(ch.group == "美国频道" and ch.is_overseas and ch.source == "gh:txt" for ch in parsed.channels)
+
+
+def test_nsfw_url_and_name_filters_zero_false_positive_on_xumo():
+    import yaml
+    from pathlib import Path
+
+    cfg = yaml.safe_load((Path(__file__).resolve().parents[1] / "config.yaml").read_text(encoding="utf-8"))
+    sample = """#EXTM3U
+#EXTINF:-1 group-title="其他频道",☕️9传媒01
+https://d862cp.cdnedge.live/file/avple-images/hls/abc/playlist.m3u8
+#EXTINF:-1 group-title="其他频道",FC2PPV-1260163 测试
+http://bad.example.com/1.m3u8
+#EXTINF:-1 group-title="其他频道",岛国09
+http://bad.example.com/2.m3u8
+#EXTINF:-1 group-title="USA",ABC News Live [代理]
+https://dbrb49pjoymg4.cloudfront.net/10001/99951517/hls/master.m3u8?ads.xumo_channelId=99951517
+"""
+    parsed = parse_m3u(sample, cfg)
+    assert parsed.stats.dropped_ad_or_tip == 3
+    assert parsed.stats.kept == 1
+    assert parsed.channels[0].name == "ABC News Live [代理]"

@@ -14,11 +14,11 @@ from .organizer import (
     group_sort_rank,
     organize_channel,
 )
+from .packs import write_resource_packs
 
 _CLASSIC_CN_GROUPS = (
     "📺 央视频道",
     "📡 卫视频道",
-    "🏙️ 地方频道",
     "🎬 影视剧场",
     "⚽ 体育赛事",
 )
@@ -123,6 +123,7 @@ def _write_report(
     updated_at: str,
     env_label: str = "direct",
     cache_restored: int = 0,
+    pack_entries: list[dict[str, object]] | None = None,
 ) -> None:
     raw_valid_count = sum(1 for r in all_results if r.ok)
     domestic = [r for r in kept_valid if not r.channel.is_overseas]
@@ -218,6 +219,23 @@ def _write_report(
         avg_lat = f"{float(st['lat_sum']) / lat_cnt:.0f}" if lat_cnt > 0 else "-"
         lines.append(f"| {g} | {unique_cnt} | {valid_cnt} | {failed_cnt} | {avg_lat} |")
 
+    if pack_entries:
+        lines.extend(
+            [
+                "",
+                f"## 用户可选资源包清单（{len(pack_entries)} 个独立包）",
+                "",
+                "| 资源包 ID | 名称 | 维度 | 独立频道数 | 可看总线路 | 文件路径 |",
+                "| :--- | :--- | :---: | ---: | ---: | :--- |",
+            ]
+        )
+        for p in pack_entries:
+            dim_label = "地区包" if p.get("dimension") == "region" else "专题包"
+            lines.append(
+                f"| `{p['pack_id']}` | {p['title']} | {dim_label} | "
+                f"{p['unique_channels']} | {p['total_links']} | `{p['filename']}` |"
+            )
+
     lines.extend(
         [
             "",
@@ -262,13 +280,21 @@ def write_outputs(
     classic_cn = [
         r
         for r in domestic
-        if r.channel.group in _CLASSIC_CN_GROUPS
+        if (r.channel.group in _CLASSIC_CN_GROUPS or r.channel.group.startswith("🏙️ 地方"))
         and not _CLASSIC_CN_EXCLUDE_RE.search(f"{r.channel.name} {r.channel.tvg_name} {r.channel.url}")
     ]
     overseas_direct = [r for r in kept_valid if r.channel.is_overseas and r.mode == "direct"]
     overseas_proxy = [r for r in kept_valid if r.channel.is_overseas and r.mode == "proxy"]
     overseas_geo = [r for r in kept_valid if r.channel.is_overseas and r.mode == "geo_proxy"]
     community_only = [r for r in kept_valid if r.channel.source != "primary"]
+
+    catalog_path, pack_entries = write_resource_packs(
+        output_dir=output_dir,
+        epg_urls=epg_urls,
+        kept_valid=kept_valid,
+        updated_at=updated_at,
+        write_m3u_fn=_write_m3u,
+    )
 
     paths = {
         "live": output_dir / "live.m3u",
@@ -278,6 +304,7 @@ def write_outputs(
         "overseas_proxy": output_dir / "overseas_proxy.m3u",
         "overseas_geo": output_dir / "overseas_geo.m3u",
         "community": output_dir / "community.m3u",
+        "packs_catalog": catalog_path,
         "report": output_dir / "report.md",
     }
 
@@ -301,5 +328,6 @@ def write_outputs(
         updated_at=updated_at,
         env_label=env_label,
         cache_restored=cache_restored,
+        pack_entries=pack_entries,
     )
     return paths

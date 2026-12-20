@@ -22,8 +22,26 @@ def test_clean_channel_name_and_badge_idempotency():
 
 
 def test_organize_reclassifies_misplaced_cctv_and_detects_mode():
+    # County/city channels inside 央视频道 or 其他频道 now route accurately to their 7-region local group!
     county = Channel(name="乐至综合", group="央视频道", url="http://cn/1.m3u8")
-    assert organize_channel(county).group == "📦 综合其他"
+    assert organize_channel(county).group == "🏙️ 地方·西南"
+
+    unmatched_misc = Channel(name="未知测试源XYZ", group="央视频道", url="http://cn/misc.m3u8")
+    assert organize_channel(unmatched_misc).group == "📦 综合其他"
+
+    east = Channel(name="南通社教", group="其他频道", url="http://cn/nt.m3u8")
+    assert organize_channel(east).group == "🏙️ 地方·华东"
+
+    opera = Channel(name="曲剧《哑女告状》完整版", group="其他频道", url="http://cn/op.m3u8")
+    assert organize_channel(opera).group == "🎭 戏曲生活"
+
+    tw_rescue = Channel(name="東森洋片", group="其他频道", url="http://tw/ds.m3u8")
+    org_tw = organize_channel(tw_rescue)
+    assert org_tw.group == "🇹🇼 台湾"
+    assert org_tw.is_overseas is True
+
+    jp_rescue = Channel(name="ウェザーニュースLiVE", group="其他频道", url="http://jp/wn.m3u8")
+    assert organize_channel(jp_rescue).group == "🇯🇵 日本"
 
     ws = Channel(name="湖南卫视", group="央视卫视-A", url="http://cn/2.m3u8")
     assert organize_channel(ws).group == "📡 卫视频道"

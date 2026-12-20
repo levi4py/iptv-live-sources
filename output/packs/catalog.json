@@ -1,0 +1,268 @@
+{
+  "updated_at": "2026-12-20 17:19:50",
+  "total_packs": 16,
+  "packs": [
+    {
+      "pack_id": "cn_core",
+      "title": "大陆核心卫视包",
+      "dimension": "region",
+      "description": "央视全套、各大省级主流卫视与国内 4K 超高清频道",
+      "filename": "packs/cn_core.m3u",
+      "groups": [
+        "📺 央视频道",
+        "📡 卫视频道",
+        "💎 4K超高清"
+      ],
+      "unique_channels": 377,
+      "total_links": 797,
+      "direct_links": 797,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "cn_local_east_south",
+      "title": "华东与华南地方包",
+      "dimension": "region",
+      "description": "沪苏浙皖闽赣鲁 + 粤桂琼省市县地方频道",
+      "filename": "packs/cn_local_east_south.m3u",
+      "groups": [
+        "🏙️ 地方·华东",
+        "🏙️ 地方·华南"
+      ],
+      "unique_channels": 447,
+      "total_links": 804,
+      "direct_links": 804,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "cn_local_sw_central",
+      "title": "西南与华中地方包",
+      "dimension": "region",
+      "description": "川渝贵云藏 + 豫鄂湘省市县地方频道",
+      "filename": "packs/cn_local_sw_central.m3u",
+      "groups": [
+        "🏙️ 地方·西南",
+        "🏙️ 地方·华中"
+      ],
+      "unique_channels": 255,
+      "total_links": 426,
+      "direct_links": 426,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "cn_local_north",
+      "title": "北方地方包（华北/东北/西北）",
+      "dimension": "region",
+      "description": "京津冀晋蒙 + 辽吉黑 + 陕甘青宁新地方与通用地方频道",
+      "filename": "packs/cn_local_north.m3u",
+      "groups": [
+        "🏙️ 地方·华北",
+        "🏙️ 地方·东北",
+        "🏙️ 地方·西北",
+        "🏙️ 地方频道"
+      ],
+      "unique_channels": 701,
+      "total_links": 1140,
+      "direct_links": 1140,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "hmt",
+      "title": "港澳台全享包",
+      "dimension": "region",
+      "description": "香港、台湾、澳门及粤语综合频道",
+      "filename": "packs/hmt.m3u",
+      "groups": [
+        "🇭🇰 香港",
+        "🇹🇼 台湾",
+        "🌊 港澳台"
+      ],
+      "unique_channels": 407,
+      "total_links": 618,
+      "direct_links": 45,
+      "proxy_links": 550,
+      "geo_proxy_links": 23
+    },
+    {
+      "pack_id": "asia_pacific",
+      "title": "日韩与亚太包",
+      "dimension": "region",
+      "description": "日本、韩国、新加坡、马来西亚、东南亚及澳新频道",
+      "filename": "packs/asia_pacific.m3u",
+      "groups": [
+        "🇯🇵 日本",
+        "🇰🇷 韩国",
+        "🇸🇬 新马",
+        "🌴 东南亚",
+        "🇦🇺 澳新"
+      ],
+      "unique_channels": 421,
+      "total_links": 458,
+      "direct_links": 56,
+      "proxy_links": 318,
+      "geo_proxy_links": 84
+    },
+    {
+      "pack_id": "north_america",
+      "title": "北美英语包",
+      "dimension": "region",
+      "description": "美国与加拿大新闻、娱乐及 FAST 流媒体频道",
+      "filename": "packs/north_america.m3u",
+      "groups": [
+        "🇺🇸 美国",
+        "🇨🇦 加拿大"
+      ],
+      "unique_channels": 1809,
+      "total_links": 1952,
+      "direct_links": 28,
+      "proxy_links": 1849,
+      "geo_proxy_links": 75
+    },
+    {
+      "pack_id": "europe",
+      "title": "欧洲多语包",
+      "dimension": "region",
+      "description": "英国、法国、德国及西班牙/意大利等欧洲频道",
+      "filename": "packs/europe.m3u",
+      "groups": [
+        "🇬🇧 英国",
+        "🇫🇷 法国",
+        "🇩🇪 德国",
+        "🇪🇺 欧洲多语"
+      ],
+      "unique_channels": 464,
+      "total_links": 483,
+      "direct_links": 22,
+      "proxy_links": 359,
+      "geo_proxy_links": 102
+    },
+    {
+      "pack_id": "global_general",
+      "title": "国际综合与海外4K包",
+      "dimension": "region",
+      "description": "海外 4K 超高清与多语种国际综合频道",
+      "filename": "packs/global_general.m3u",
+      "groups": [
+        "🎞️ 海外4K",
+        "🌍 国际综合"
+      ],
+      "unique_channels": 2263,
+      "total_links": 2644,
+      "direct_links": 2,
+      "proxy_links": 2638,
+      "geo_proxy_links": 4
+    },
+    {
+      "pack_id": "topic_movies",
+      "title": "影视剧场专题包",
+      "dimension": "topic",
+      "description": "院线电影、热播剧场、经典影视与影院专线",
+      "filename": "packs/topic_movies.m3u",
+      "groups": [
+        "🎬 影视剧场"
+      ],
+      "unique_channels": 723,
+      "total_links": 998,
+      "direct_links": 998,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "topic_sports",
+      "title": "全球体育赛事包",
+      "dimension": "topic",
+      "description": "国内体育台 + 海外 NBA / F1 / 足球搏击赛事",
+      "filename": "packs/topic_sports.m3u",
+      "groups": [
+        "⚽ 体育赛事",
+        "🏀 海外赛事"
+      ],
+      "unique_channels": 248,
+      "total_links": 350,
+      "direct_links": 270,
+      "proxy_links": 2,
+      "geo_proxy_links": 78
+    },
+    {
+      "pack_id": "topic_kids",
+      "title": "少儿动画早教包",
+      "dimension": "topic",
+      "description": "少儿卡通、动漫剧场与早教启蒙频道",
+      "filename": "packs/topic_kids.m3u",
+      "groups": [
+        "🧸 少儿动画"
+      ],
+      "unique_channels": 180,
+      "total_links": 303,
+      "direct_links": 303,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "topic_docu_edu",
+      "title": "科教纪实探索包",
+      "dimension": "topic",
+      "description": "教育课堂、自然探索、历史地理与人文纪录片",
+      "filename": "packs/topic_docu_edu.m3u",
+      "groups": [
+        "🎓 科教纪实"
+      ],
+      "unique_channels": 38,
+      "total_links": 90,
+      "direct_links": 90,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "topic_news_music",
+      "title": "新闻财经与音乐综艺包",
+      "dimension": "topic",
+      "description": "实时新闻资讯、财经证券、音乐现场与综艺晚会",
+      "filename": "packs/topic_news_music.m3u",
+      "groups": [
+        "📰 新闻财经",
+        "🎵 音乐综艺"
+      ],
+      "unique_channels": 1469,
+      "total_links": 2161,
+      "direct_links": 2161,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "topic_lifestyle",
+      "title": "戏曲生活与慢直播包",
+      "dimension": "topic",
+      "description": "传统戏曲、养生垂钓围棋与全国景区风光慢直播",
+      "filename": "packs/topic_lifestyle.m3u",
+      "groups": [
+        "🎭 戏曲生活",
+        "🌄 景区慢直播"
+      ],
+      "unique_channels": 65,
+      "total_links": 138,
+      "direct_links": 138,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    },
+    {
+      "pack_id": "topic_carousel_radio",
+      "title": "网络轮播与广播包",
+      "dimension": "topic",
+      "description": "斗鱼/虎牙/YY/B站精选轮播与广播电台专线",
+      "filename": "packs/topic_carousel_radio.m3u",
+      "groups": [
+        "🎮 网络轮播",
+        "📻 广播与专线"
+      ],
+      "unique_channels": 938,
+      "total_links": 982,
+      "direct_links": 982,
+      "proxy_links": 0,
+      "geo_proxy_links": 0
+    }
+  ]
+}

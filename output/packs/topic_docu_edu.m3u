@@ -1,0 +1,183 @@
+#EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 90 条 / 1 组",共 38 台 · 90 条可看 · 更新 12-20
+http://198.204.228.26/live/cetv1hd.m3u8
+#EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="🎓 科教纪实 (90)",CETV-1
+http://198.204.228.26/live/cetv1hd.m3u8
+#EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="🎓 科教纪实 (90)",CETV-1
+http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV1.png" group-title="🎓 科教纪实 (90)",CETV-1
+http://121.19.134.246:808/hls/62/index.m3u8
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/CETV1.png" group-title="🎓 科教纪实 (90)",CETV-1 中国教育一台
+http://121.19.134.70:808/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CETV-1 综合教育" group-title="🎓 科教纪实 (90)",CETV-1 综合教育
+http://emby.xlangnan.cn:8189/rtp/239.254.200.225:6259
+#EXTINF:-1 tvg-name="CETV1" group-title="🎓 科教纪实 (90)",CETV-1 综合教育
+http://171.213.216.94:8188/udp/239.94.1.2:5140
+#EXTINF:-1 tvg-name="CETV-1 综合教育" group-title="🎓 科教纪实 (90)",CETV-1 综合教育
+http://171.213.147.128:4022/udp/239.94.1.2:5140
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2
+http://123.118.59.161:8686/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2
+http://221.220.135.189:8168/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-name="CETV-2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2
+http://111.227.173.10:4022/rtp/239.254.200.226:6260
+#EXTINF:-1 tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2 空中课堂
+http://pp.ydcb.top:40000/udp/239.94.1.19:5140
+#EXTINF:-1 tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2 空中课堂
+http://emby.xlangnan.cn:8189/rtp/239.254.200.226:6260
+#EXTINF:-1 tvg-name="CETV-2 空中课堂" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV-2 空中课堂
+http://xmzj.f3322.net:8188/udp/239.94.1.19:5140
+#EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV3.png" group-title="🎓 科教纪实 (90)",CETV-3
+http://183.222.15.202:4321/rtp/239.11.0.247:5140
+#EXTINF:-1 tvg-name="CETV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4
+http://220.169.109.72:802/udp/239.76.245.254:1234
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4
+http://14.154.179.162:4022/udp/239.253.43.40:5146
+#EXTINF:-1 tvg-name="CETV-4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4
+http://220.169.100.41:10087/udp/239.76.252.254:9000
+#EXTINF:-1 tvg-name="CETV-4 职业教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4 职业教育
+http://171.213.220.186:4000/udp/239.94.1.20:5140
+#EXTINF:-1 tvg-name="CETV-4 职业教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4 职业教育
+http://xmzj.f3322.net:8188/udp/239.94.1.20:5140
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV-4 职业教育
+http://171.213.216.94:8188/udp/239.94.1.20:5140
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV1.png" group-title="🎓 科教纪实 (90)",CETV1
+http://183.184.150.205:8001/rtp/226.0.2.181:9360
+#EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV1.png" group-title="🎓 科教纪实 (90)",CETV1
+http://61.138.99.166:10080/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV1.png" group-title="🎓 科教纪实 (90)",CETV1
+http://60.4.28.14:8077/rtp/239.253.92.211:6069
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV2
+http://123.112.210.241:4022/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV2
+http://123.118.8.128:8012/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV2.png" group-title="🎓 科教纪实 (90)",CETV2
+http://123.117.173.7:8118/rtp/239.3.1.54:4120
+#EXTINF:-1 tvg-id="cetv4" tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV4
+http://61.138.99.166:10080/hls/19/index.m3u8
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV4
+http://42.237.223.183:8899/rtp/225.1.4.171:1710
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/CETV4.png" group-title="🎓 科教纪实 (90)",CETV4
+http://60.4.28.142:4000/rtp/239.253.92.200:6137
+#EXTINF:-1 tvg-name="CETV早教" group-title="🎓 科教纪实 (90)",CETV早教
+http://183.11.239.36:808/hls/100/index.m3u8
+#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/早期教育.png" group-title="🎓 科教纪实 (90)",CETV早期教育
+http://183.184.46.165:8001/rtp/226.0.2.99:8704
+#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://raw.githubusercontent.com/XinMan939/iptv-api/master/config/logo/早期教育.png" group-title="🎓 科教纪实 (90)",CETV早期教育
+http://183.184.150.205:8001/rtp/226.0.2.99:8704
+#EXTINF:-1 tvg-name="CETV早期教育" tvg-logo="https://live.fanmingming.cn/tv/CETV早期教育.png" group-title="🎓 科教纪实 (90)",CETV早期教育
+http://180.154.73.187:58888/rtp/233.18.204.187:5140
+#EXTINF:-1 tvg-id="456807" tvg-name="Discovery科学台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/Discovery%E7%A7%91%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",Discovery科学台
+http://50.7.38.210:8072/discoverysc_twn/playlist.m3u8?tid=mc6599c2e8abf17200438&ct=17877&tsum=04c82c404888445ec55711287ad6b21b
+#EXTINF:-1 tvg-id="IPTV10解密" tvg-name="IPTV10解密" tvg-logo="https://live.fanmingming.cn/tv/IPTV10解密.png" group-title="🎓 科教纪实 (90)",IPTV10解密
+http://123.117.173.7:8118/rtp/239.3.1.75:4120
+#EXTINF:-1 tvg-name="IPTV10解密" tvg-logo="https://live.fanmingming.cn/tv/IPTV10解密.png" group-title="🎓 科教纪实 (90)",IPTV10解密
+http://111.196.133.116:20000/rtp/239.3.1.75:4120
+#EXTINF:-1 tvg-name="IPTV10解密" tvg-logo="https://live.fanmingming.cn/tv/IPTV10解密.png" group-title="🎓 科教纪实 (90)",IPTV10解密
+http://124.64.217.222:8686/rtp/239.3.1.75:4120
+#EXTINF:-1 tvg-id="IPTV14早教" tvg-name="IPTV14早教" tvg-logo="https://live.fanmingming.cn/tv/IPTV14早教.png" group-title="🎓 科教纪实 (90)",IPTV14早教
+http://123.117.173.7:8118/rtp/239.3.1.79:4120
+#EXTINF:-1 tvg-name="IPTV14早教" tvg-logo="https://live.fanmingming.cn/tv/IPTV14早教.png" group-title="🎓 科教纪实 (90)",IPTV14早教
+http://111.196.133.116:20000/rtp/239.3.1.79:4120
+#EXTINF:-1 tvg-name="IPTV14早教" tvg-logo="https://live.fanmingming.cn/tv/IPTV14早教.png" group-title="🎓 科教纪实 (90)",IPTV14早教
+http://123.112.181.227:4022/rtp/239.3.1.79:4120
+#EXTINF:-1 tvg-name="IPTV国学" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV国学.png" group-title="🎓 科教纪实 (90)",IPTV国学
+http://124.64.217.222:8686/rtp/239.3.1.77:4120
+#EXTINF:-1 tvg-name="IPTV国学" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV国学.png" group-title="🎓 科教纪实 (90)",IPTV国学
+http://106.120.39.86:4022/rtp/225.1.8.237:4120
+#EXTINF:-1 tvg-id="IPTV国学" tvg-name="IPTV国学" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV国学.png" group-title="🎓 科教纪实 (90)",IPTV国学
+http://123.117.173.7:8118/rtp/239.3.1.77:4120
+#EXTINF:-1 tvg-name="IPTV好学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV好学生.png" group-title="🎓 科教纪实 (90)",IPTV好学生
+http://124.64.217.222:8686/rtp/239.3.1.81:4120
+#EXTINF:-1 tvg-id="IPTV好学生" tvg-name="IPTV好学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV好学生.png" group-title="🎓 科教纪实 (90)",IPTV好学生
+http://123.117.173.7:8118/rtp/239.3.1.81:4120
+#EXTINF:-1 tvg-name="IPTV好学生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV好学生.png" group-title="🎓 科教纪实 (90)",IPTV好学生
+http://114.254.34.229:18888/rtp/239.3.1.81:4120
+#EXTINF:-1 tvg-name="IPTV早教" group-title="🎓 科教纪实 (90)",IPTV早教
+http://42.237.223.183:8899/rtp/225.1.4.179:1228
+#EXTINF:-1 tvg-name="IPTV早教" group-title="🎓 科教纪实 (90)",IPTV早教
+http://www.flyju.top:8899/rtp/225.1.4.179:1228
+#EXTINF:-1 tvg-name="IPTV早教" group-title="🎓 科教纪实 (90)",IPTV早教
+http://nnu.qzz.io:4000/rtp/225.1.4.179:1228
+#EXTINF:-1 tvg-name="IPTV解密" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV解密.png" group-title="🎓 科教纪实 (90)",IPTV解密
+http://27.11.187.223:4022/udp/225.0.4.153:7980
+#EXTINF:-1 tvg-name="IPTV解密" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV解密.png" group-title="🎓 科教纪实 (90)",IPTV解密
+http://58.17.134.3:8002/udp/225.0.4.153:7980
+#EXTINF:-1 tvg-name="IPTV解密" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV解密.png" group-title="🎓 科教纪实 (90)",IPTV解密
+http://27.10.88.111:4022/udp/225.0.4.153:7980
+#EXTINF:-1 tvg-id="ViasatHistory.cz@SD" tvg-name="Viasat History" group-title="🎓 科教纪实 (90)",Viasat History
+http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="🎓 科教纪实 (90)",Viasat History
+http://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B21%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育1台
+http://120.0.49.216:9999/rtp/239.253.92.211:6069
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B21%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育1台
+http://183.184.46.165:8001/rtp/226.0.2.181:9360
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B21%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育1台
+http://180.154.73.187:58888/rtp/233.18.204.98:5140
+#EXTINF:-1 tvg-name="中国教育电视台二套" group-title="🎓 科教纪实 (90)",中国教育2
+http://107.150.60.122/live/cetv2.m3u8
+#EXTINF:-1 tvg-name="中国教育2" group-title="🎓 科教纪实 (90)",中国教育2
+http://38.75.136.137:98/gslb/dsdqpub/cetv2.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B22%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育2台
+http://175.164.188.203:8188/rtp/232.0.0.238:1234
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B22%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育2台
+http://111.122.65.130:4000/rtp/238.255.2.221:5999
+#EXTINF:-1 tvg-name="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B22%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育2台
+http://180.154.73.87:58888/rtp/233.18.204.154:5140
+#EXTINF:-1 tvg-name="中国教育电视台四套" group-title="🎓 科教纪实 (90)",中国教育4
+http://107.150.60.122/live/cetv4.m3u8
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B24%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育4台
+http://111.122.65.130:4000/rtp/238.255.2.222:5999
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B24%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育4台
+http://120.0.49.216:9999/rtp/239.253.92.200:6137
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B24%E5%8F%B0.png" group-title="🎓 科教纪实 (90)",中国教育4台
+http://121.29.90.151:7077/rtp/239.253.92.200:6137
+#EXTINF:-1 tvg-id="国学" tvg-name="国学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%BD%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",国学
+http://116.228.170.214:9003/hls/75/index.m3u8
+#EXTINF:-1 tvg-id="国学" tvg-name="国学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%BD%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",国学
+http://14.145.187.183:4022/rtp/239.77.0.226:5146
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%BD%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",国学
+http://38.75.136.137:98/gslb/dsdqbv/gxpd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/国学频道.png" group-title="🎓 科教纪实 (90)",国学频道
+http://42.237.223.183:8899/rtp/225.1.4.196:1311
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/国学频道.png" group-title="🎓 科教纪实 (90)",国学频道
+http://14.145.187.183:4022/rtp/239.77.1.105:5146
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/国学频道.png" group-title="🎓 科教纪实 (90)",国学频道
+http://204.12.221.218:8181/3m1080p/gxpd.m3u8
+#EXTINF:-1 tvg-name="地理" group-title="🎓 科教纪实 (90)",地理
+http://171.213.216.94:8188/udp/239.94.1.54:5140
+#EXTINF:-1 tvg-name="地理" group-title="🎓 科教纪实 (90)",地理
+http://171.213.222.162:8188/udp/239.94.1.54:5140
+#EXTINF:-1 tvg-name="地理" group-title="🎓 科教纪实 (90)",地理
+http://xmzj.f3322.net:8188/udp/239.94.1.54:5140
+#EXTINF:-1 tvg-id="地理中国" tvg-name="地理中国" tvg-logo="https://live.fanmingming.cn/tv/地理中国.png" group-title="🎓 科教纪实 (90)",地理中国
+http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c6baf6f74bb944aeacee1065ea72c798/1200.m3u8
+#EXTINF:-1 tvg-name="好学生" group-title="🎓 科教纪实 (90)",好学生
+http://111.113.88.183:2000/rtp/239.121.4.197:9166
+#EXTINF:-1 tvg-id="宇宁千里江山大型纪录片紫禁城主题歌" tvg-name="宇宁《千里江山（大型纪录片《紫禁城》主题歌" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/fanmingming/live/main/tv/宇宁《千里江山（大型纪录片《紫禁城》主题歌HD.png" group-title="🎓 科教纪实 (90)",宇宁《千里江山（大型纪录片《紫禁城》主题歌HD
+https://vdse.bdstatic.com/688046e42c39cf6585106f945e2798e7.mov
+#EXTINF:-1 tvg-name="早教" group-title="🎓 科教纪实 (90)",早教
+http://111.113.88.183:2000/rtp/239.121.4.198:9172
+#EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",求索科学
+http://113.104.186.124:7088/udp/239.77.0.240:5146
+#EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",求索科学
+http://www.tyio.cc:8188/udp/239.77.0.240:5146
+#EXTINF:-1 tvg-name="求索科学" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6.png" group-title="🎓 科教纪实 (90)",求索科学
+http://nas.xxika.net:8188/udp/239.77.0.240:5146
+#EXTINF:-1 tvg-id="求索纪录" tvg-name="求索纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="🎓 科教纪实 (90)",求索纪录
+http://14.145.187.183:4022/rtp/239.77.0.21:5146
+#EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="🎓 科教纪实 (90)",求索纪录
+http://198.204.228.26/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95.png" group-title="🎓 科教纪实 (90)",求索纪录
+http://www.893224162.xyz:8188/rtp/239.94.1.142:5140
+#EXTINF:-1 tvg-name="纪录片" group-title="🎓 科教纪实 (90)",纪录片
+http://mg.hmysapp.cn:177/gdtv.php?id=94
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="🎓 科教纪实 (90)",美国 · History 2 Latin America
+http://190.93.224.42/HISTORY-2/index.m3u8
+#EXTINF:-1 tvg-name="解密" group-title="🎓 科教纪实 (90)",解密
+http://111.113.88.183:2000/rtp/239.121.4.183:9082
+#EXTINF:-1 tvg-name="解密" group-title="🎓 科教纪实 (90)",解密
+http://xmzj.f3322.net:8188/udp/239.94.1.53:5140
+#EXTINF:-1 tvg-name="解密" group-title="🎓 科教纪实 (90)",解密
+http://pp.ydcb.top:40000/udp/239.94.1.53:5140

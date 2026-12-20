@@ -121,6 +121,7 @@ def _filter_and_build_channel(
     attrs: dict[str, str],
     exclude_groups: set[str],
     exclude_logo_substrings: list[str],
+    exclude_url_substrings: list[str],
     exclude_name_regexes: list[re.Pattern[str]],
     exclude_ipv6: bool,
     overseas_groups: set[str],
@@ -163,7 +164,13 @@ def _filter_and_build_channel(
         stats.dropped_ad_or_tip += 1
         return None
 
-    if any(rx.search(name) for rx in exclude_name_regexes):
+    url_lower = url.lower()
+    if any(sub in url_lower for sub in exclude_url_substrings):
+        stats.dropped_ad_or_tip += 1
+        return None
+
+    name_for_filter = re.sub(r"\s*\[(?:直连|代理|需地区代理|需对应地区代理)\]\s*$", "", name).strip()
+    if any(rx.search(name) or rx.search(name_for_filter) for rx in exclude_name_regexes):
         stats.dropped_ad_or_tip += 1
         return None
 
@@ -211,6 +218,7 @@ def parse_m3u(
     """Parse raw M3U text, merge EPG headers, filter ads/IPv6, and deduplicate."""
     exclude_groups = set(config.get("exclude_groups", []))
     exclude_logo_substrings = [s.lower() for s in config.get("exclude_logo_substrings", [])]
+    exclude_url_substrings = [s.lower() for s in config.get("exclude_url_substrings", [])]
     exclude_name_regexes = [
         re.compile(pat, re.IGNORECASE) for pat in config.get("exclude_name_patterns", [])
     ]
@@ -259,6 +267,7 @@ def parse_m3u(
             attrs=attrs,
             exclude_groups=exclude_groups,
             exclude_logo_substrings=exclude_logo_substrings,
+            exclude_url_substrings=exclude_url_substrings,
             exclude_name_regexes=exclude_name_regexes,
             exclude_ipv6=exclude_ipv6,
             overseas_groups=overseas_groups,
@@ -285,6 +294,7 @@ def parse_txt(
     """Parse TVBox/genre TXT playlist format (`Group,#genre#` + `Name,URL1#URL2`)."""
     exclude_groups = set(config.get("exclude_groups", []))
     exclude_logo_substrings = [s.lower() for s in config.get("exclude_logo_substrings", [])]
+    exclude_url_substrings = [s.lower() for s in config.get("exclude_url_substrings", [])]
     exclude_name_regexes = [
         re.compile(pat, re.IGNORECASE) for pat in config.get("exclude_name_patterns", [])
     ]
@@ -323,6 +333,7 @@ def parse_txt(
                 attrs={"tvg-name": left, "group-title": current_group},
                 exclude_groups=exclude_groups,
                 exclude_logo_substrings=exclude_logo_substrings,
+                exclude_url_substrings=exclude_url_substrings,
                 exclude_name_regexes=exclude_name_regexes,
                 exclude_ipv6=exclude_ipv6,
                 overseas_groups=overseas_groups,

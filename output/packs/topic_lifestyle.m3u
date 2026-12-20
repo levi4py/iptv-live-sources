@@ -1,0 +1,279 @@
+#EXTM3U x-tvg-url="https://tv.mxdyeah.top/epgphp/t.xml.gz,http://epg.51zmt.top:8000/e1.xml.gz,http://epg.51zmt.top:8000/e2.xml.gz,https://epg.v1.mk/fy.xml,https://epg.freejptv.com/jp.xml,https://animenosekai.github.io/japanterebi-xmltv/guide.xml,https://epg.pw/xmltv/epg_HK.xml.gz,https://epg.pw/xmltv/epg_TW.xml.gz,https://jp-epg-26f0ce.gitlab.io/guide.xml.gz,https://gitflic.ru/project/reaperc/kr-tv/blob/raw?file=KR_Categories.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/refs/heads/master/output/epg/epg.gz,http://epg.51zmt.top:8000/e.xml,https://iptv.yang-1989.xyz/epg.xml.gz,https://epg.aptv.app/pp.xml.gz,https://epg.aptv.app/xml,https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-name="合计统计" group-title="📊 合计 138 条 / 2 组",共 65 台 · 138 条可看 · 更新 12-20
+http://fm901.cityfm.tw:8080/901.mp3
+#EXTINF:-1 tvg-name="CityFM台北健康" group-title="🎭 戏曲生活 (53)",CityFM台北健康
+http://fm901.cityfm.tw:8080/901.mp3
+#EXTINF:-1 tvg-name="CQTV汽摩" group-title="🎭 戏曲生活 (53)",CQTV汽摩
+http://113.205.165.104:8005/udp/225.0.4.61:7980
+#EXTINF:-1 tvg-name="CQTV汽摩" group-title="🎭 戏曲生活 (53)",CQTV汽摩
+http://27.10.88.111:4022/udp/225.0.4.61:7980
+#EXTINF:-1 tvg-name="CQTV汽摩" group-title="🎭 戏曲生活 (53)",CQTV汽摩
+http://27.10.115.17:4022/udp/225.0.4.61:7980
+#EXTINF:-1 tvg-name="GRTN健康" group-title="🎭 戏曲生活 (53)",GRTN健康
+http://mg.hmysapp.cn:177/gdtv.php?id=99
+#EXTINF:-1 tvg-name="IPTV墨宝" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV墨宝.png" group-title="🎭 戏曲生活 (53)",IPTV墨宝
+http://123.118.59.161:8686/rtp/239.3.1.83:4120
+#EXTINF:-1 tvg-name="IPTV墨宝" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV墨宝.png" group-title="🎭 戏曲生活 (53)",IPTV墨宝
+http://114.254.34.229:18888/rtp/239.3.1.83:4120
+#EXTINF:-1 tvg-name="IPTV墨宝" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV墨宝.png" group-title="🎭 戏曲生活 (53)",IPTV墨宝
+http://124.64.217.222:8686/rtp/239.3.1.83:4120
+#EXTINF:-1 tvg-name="IPTV武术" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV武术.png" group-title="🎭 戏曲生活 (53)",IPTV武术
+http://114.254.34.229:18888/rtp/239.3.1.87:4120
+#EXTINF:-1 tvg-name="IPTV武术" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV武术.png" group-title="🎭 戏曲生活 (53)",IPTV武术
+http://124.64.217.222:8686/rtp/239.3.1.87:4120
+#EXTINF:-1 tvg-name="IPTV武术" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/IPTV武术.png" group-title="🎭 戏曲生活 (53)",IPTV武术
+http://123.118.8.128:8012/rtp/239.3.1.87:4120
+#EXTINF:-1 tvg-name="书画" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B9%A6%E7%94%BB.png" group-title="🎭 戏曲生活 (53)",书画
+http://183.11.239.36:808/hls/33/index.m3u8
+#EXTINF:-1 tvg-name="书画" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E4%B9%A6%E7%94%BB.png" group-title="🎭 戏曲生活 (53)",书画
+http://qwrt.ansun.de5.net:7088/%E4%B8%93%E4%B8%9A/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93
+#EXTINF:-1 tvg-name="京剧打龙袍选段-袁慧琴孟广禄" group-title="🎭 戏曲生活 (53)",京剧打龙袍选段-袁慧琴孟广禄
+https://vd3.bdstatic.com/mda-jfrgf890pp78h2ck/hd/mda-jfrgf890pp78h2ck.mp4
+#EXTINF:-1 tvg-name="京剧梨花颂-侯红琴张涛" group-title="🎭 戏曲生活 (53)",京剧梨花颂-侯红琴张涛
+http://gcw.bdcdn.shoujiduoduo.com/v/190627/f4fe75219f7462fd5a8e2fa03673c941.mp4
+#EXTINF:-1 tvg-name="健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",健康养生
+http://171.213.220.186:4000/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",健康养生
+http://pp.ydcb.top:40000/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",健康养生
+http://xmzj.f3322.net:8188/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="健康直通车" group-title="🎭 戏曲生活 (53)",健康直通车
+http://36.106.104.2:8118/rtp/239.5.1.141:5000
+#EXTINF:-1 tvg-name="健康直通车" group-title="🎭 戏曲生活 (53)",健康直通车
+http://168250.xyz:1111/rtp/239.5.1.141:5000
+#EXTINF:-1 tvg-name="刘艳丽演唱曲剧《老鼠嫁女》好玩!" group-title="🎭 戏曲生活 (53)",刘艳丽演唱曲剧《老鼠嫁女》好玩!
+http://gcw.bdcdn.shoujiduoduo.com/v/200914/865e9898babe5bee65b4e7a834390aae.mp4
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="🎭 戏曲生活 (53)",四海钓鱼
+http://198.204.228.26/live/shdy.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="🎭 戏曲生活 (53)",四海钓鱼
+http://107.150.60.122/live/shdy.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="🎭 戏曲生活 (53)",四海钓鱼
+http://173.208.212.130:8181/720p/shdy.m3u8
+#EXTINF:-1 tvg-name="墨宝" group-title="🎭 戏曲生活 (53)",墨宝
+http://111.113.88.183:2000/rtp/239.121.4.86:8490
+#EXTINF:-1 tvg-name="墨宝" group-title="🎭 戏曲生活 (53)",墨宝
+http://xmzj.f3322.net:8188/udp/239.94.1.51:5140
+#EXTINF:-1 tvg-name="墨宝" group-title="🎭 戏曲生活 (53)",墨宝
+http://171.213.136.47:4022/udp/239.94.1.51:5140
+#EXTINF:-1 tvg-name="曲剧《卷席筒》海连池、刘兰玉、马二章(79年舞台版146.56.144.225:50001" group-title="🎭 戏曲生活 (53)",曲剧《卷席筒》海连池、刘兰玉、马二章(79年舞台版146.56.144.225:50001
+http://gcw.bdcdn.shoujiduoduo.com/v/190501/effda381decab3a9da4e1d8090de384a.mp4
+#EXTINF:-1 tvg-name="曲剧《哑女告状》完整版" group-title="🎭 戏曲生活 (53)",曲剧《哑女告状》完整版
+http://gcw.bdcdn.shoujiduoduo.com/v/200608/7fcc1b27a03acfbf1b7b8379370387fa.mp4
+#EXTINF:-1 tvg-name="曲剧小折子《孤男寡女》李天方" group-title="🎭 戏曲生活 (53)",曲剧小折子《孤男寡女》李天方
+http://gcw.bdcdn.shoujiduoduo.com/v/190706/3676c145c6f733a449f10d5bf1c6f500.mp4
+#EXTINF:-1 tvg-name="望江黄梅戏" group-title="🎭 戏曲生活 (53)",望江黄梅戏
+https://gnhls.qingmei.tv/live/hmxpd.m3u8?volcTime=1804666907&volcSecret=ef138b32a3fff323dc6b6cef3c9078ca
+#EXTINF:-1 tvg-name="来钓鱼吧" group-title="🎭 戏曲生活 (53)",来钓鱼吧
+http://171.213.131.120:8188/udp/239.94.1.148:5140
+#EXTINF:-1 tvg-name="来钓鱼吧" group-title="🎭 戏曲生活 (53)",来钓鱼吧
+http://171.213.171.223:4022/udp/239.94.1.148:5140
+#EXTINF:-1 tvg-name="来钓鱼吧" group-title="🎭 戏曲生活 (53)",来钓鱼吧
+http://171.213.211.39:8188/udp/239.94.1.148:5140
+#EXTINF:-1 tvg-name="武术" tvg-logo="https://live.fanmingming.cn/tv/武术.png" group-title="🎭 戏曲生活 (53)",武术
+http://111.113.88.183:2000/rtp/239.121.4.191:9130
+#EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://live.fanmingming.cn/tv/武术.png" group-title="🎭 戏曲生活 (53)",武术
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=401a29ca7735dd312db407d735a50b04&wsTime=1797739441
+#EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://live.fanmingming.cn/tv/武术.png" group-title="🎭 戏曲生活 (53)",武术
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=55f2790aad38e4445fb925925aa2148c&wsTime=1797725073
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="🎭 戏曲生活 (53)",武术世界
+http://1.197.250.23:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="🎭 戏曲生活 (53)",武术世界
+http://39.165.39.49:85/tsfile/live/1121_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="7" tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="🎭 戏曲生活 (53)",武术世界
+http://123.207.224.130:123/henan/henan.php?id=wspd
+#EXTINF:-1 tvg-name="武术世界移动" group-title="🎭 戏曲生活 (53)",武术世界移动
+http://39.165.39.49:19901/tsfile/live/1121_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="武术频道" group-title="🎭 戏曲生活 (53)",武术频道
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=e96a9f80944c9eb33dc13c6b9a64521e&wsTime=1797552267
+#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live@main/tv/%E6%B1%BD%E6%91%A9.png" group-title="🎭 戏曲生活 (53)",汽摩
+http://183.11.239.36:808/hls/66/index.m3u8
+#EXTINF:-1 tvg-name="汽摩频道" group-title="🎭 戏曲生活 (53)",汽摩频道
+http://120.198.86.186:9901/tsfile/live/1119_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="汽摩频道" group-title="🎭 戏曲生活 (53)",汽摩频道
+http://111.122.65.130:4000/rtp/238.255.2.148:5999
+#EXTINF:-1 tvg-name="海豚健康" group-title="🎭 戏曲生活 (53)",海豚健康
+http://nicolethree.top:8188/rtp/238.1.79.33:4376
+#EXTINF:-1 tvg-name="百视通健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",百视通健康养生
+http://171.213.131.252:8188/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="百视通健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",百视通健康养生
+http://171.213.131.120:8188/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="百视通健康养生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/健康养生.png" group-title="🎭 戏曲生活 (53)",百视通健康养生
+http://171.213.211.39:8188/udp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="秦腔三堂会审选段-侯红琴" group-title="🎭 戏曲生活 (53)",秦腔三堂会审选段-侯红琴
+http://gcw.bdcdn.shoujiduoduo.com/v/200113/fa6893077e4e9f682d765cce358cfa0a.mp4
+#EXTINF:-1 tvg-name="秦腔频道" group-title="🎭 戏曲生活 (53)",秦腔频道
+http://222.90.21.30:9901/hls/51/index.m3u8
+#EXTINF:-1 tvg-name="茶频道" group-title="🎭 戏曲生活 (53)",茶频道
+http://106.120.39.86:4022/rtp/225.1.8.72:8002
+#EXTINF:-1 tvg-name="葫芦呼噜（王者万象棋）" tvg-logo="https://live.yang-1989.eu.org/logo/douyin/77958080757" group-title="🎭 戏曲生活 (53)",葫芦呼噜（王者万象棋）
+https://live.yang-1989.eu.org/douyin/77958080757
+#EXTINF:-1 tvg-name="慢直播1" group-title="🌄 景区慢直播 (85)",慢直播1
+http://120.0.49.216:9999/rtp/239.253.94.1:6600
+#EXTINF:-1 tvg-name="慢直播1" group-title="🌄 景区慢直播 (85)",慢直播1
+http://121.29.90.151:7077/rtp/239.253.94.1:6600
+#EXTINF:-1 tvg-name="慢直播10" group-title="🌄 景区慢直播 (85)",慢直播10
+http://60.4.28.14:8077/rtp/239.253.94.10:6609
+#EXTINF:-1 tvg-name="慢直播10" group-title="🌄 景区慢直播 (85)",慢直播10
+http://120.0.59.192:8188/rtp/239.253.94.10:6609
+#EXTINF:-1 tvg-name="慢直播10" group-title="🌄 景区慢直播 (85)",慢直播10
+http://121.29.90.151:7077/rtp/239.253.94.10:6609
+#EXTINF:-1 tvg-name="慢直播11" group-title="🌄 景区慢直播 (85)",慢直播11
+http://120.0.49.216:9999/rtp/239.253.94.11:6610
+#EXTINF:-1 tvg-name="慢直播11" group-title="🌄 景区慢直播 (85)",慢直播11
+http://120.0.59.192:8188/rtp/239.253.94.11:6610
+#EXTINF:-1 tvg-name="慢直播11" group-title="🌄 景区慢直播 (85)",慢直播11
+http://121.29.90.151:7077/rtp/239.253.94.11:6610
+#EXTINF:-1 tvg-name="慢直播12" group-title="🌄 景区慢直播 (85)",慢直播12
+http://120.0.49.216:9999/rtp/239.253.94.12:6611
+#EXTINF:-1 tvg-name="慢直播12" group-title="🌄 景区慢直播 (85)",慢直播12
+http://60.4.28.142:4000/rtp/239.253.94.12:6611
+#EXTINF:-1 tvg-name="慢直播12" group-title="🌄 景区慢直播 (85)",慢直播12
+http://121.29.90.151:7077/rtp/239.253.94.12:6611
+#EXTINF:-1 tvg-name="慢直播13" group-title="🌄 景区慢直播 (85)",慢直播13
+http://121.29.90.151:7077/rtp/239.253.94.13:6612
+#EXTINF:-1 tvg-name="慢直播13" group-title="🌄 景区慢直播 (85)",慢直播13
+http://120.0.49.216:9999/rtp/239.253.94.13:6612
+#EXTINF:-1 tvg-name="慢直播13" group-title="🌄 景区慢直播 (85)",慢直播13
+http://202.99.136.208:8188/rtp/239.253.94.13:6612
+#EXTINF:-1 tvg-name="慢直播14" group-title="🌄 景区慢直播 (85)",慢直播14
+http://121.29.90.151:7077/rtp/239.253.94.14:6613
+#EXTINF:-1 tvg-name="慢直播14" group-title="🌄 景区慢直播 (85)",慢直播14
+http://60.4.28.14:8077/rtp/239.253.94.14:6613
+#EXTINF:-1 tvg-name="慢直播14" group-title="🌄 景区慢直播 (85)",慢直播14
+http://120.0.49.216:9999/rtp/239.253.94.14:6613
+#EXTINF:-1 tvg-name="慢直播15" group-title="🌄 景区慢直播 (85)",慢直播15
+http://121.29.90.151:7077/rtp/239.253.94.15:6614
+#EXTINF:-1 tvg-name="慢直播15" group-title="🌄 景区慢直播 (85)",慢直播15
+http://60.4.28.14:8077/rtp/239.253.94.15:6614
+#EXTINF:-1 tvg-name="慢直播15" group-title="🌄 景区慢直播 (85)",慢直播15
+http://120.0.49.216:9999/rtp/239.253.94.15:6614
+#EXTINF:-1 tvg-name="慢直播16" group-title="🌄 景区慢直播 (85)",慢直播16
+http://120.0.49.216:9999/rtp/239.253.94.16:6615
+#EXTINF:-1 tvg-name="慢直播16" group-title="🌄 景区慢直播 (85)",慢直播16
+http://121.29.90.151:7077/rtp/239.253.94.16:6615
+#EXTINF:-1 tvg-name="慢直播16" group-title="🌄 景区慢直播 (85)",慢直播16
+http://60.4.28.14:8077/rtp/239.253.94.16:6615
+#EXTINF:-1 tvg-name="慢直播17" group-title="🌄 景区慢直播 (85)",慢直播17
+http://60.4.28.14:8077/rtp/239.253.94.17:6616
+#EXTINF:-1 tvg-name="慢直播17" group-title="🌄 景区慢直播 (85)",慢直播17
+http://121.29.90.151:7077/rtp/239.253.94.17:6616
+#EXTINF:-1 tvg-name="慢直播17" group-title="🌄 景区慢直播 (85)",慢直播17
+http://202.99.136.208:8188/rtp/239.253.94.17:6616
+#EXTINF:-1 tvg-name="慢直播18" group-title="🌄 景区慢直播 (85)",慢直播18
+http://121.29.90.151:7077/rtp/239.253.94.18:6617
+#EXTINF:-1 tvg-name="慢直播18" group-title="🌄 景区慢直播 (85)",慢直播18
+http://60.4.28.142:4000/rtp/239.253.94.18:6617
+#EXTINF:-1 tvg-name="慢直播18" group-title="🌄 景区慢直播 (85)",慢直播18
+http://202.99.136.208:8188/rtp/239.253.94.18:6617
+#EXTINF:-1 tvg-name="慢直播19" group-title="🌄 景区慢直播 (85)",慢直播19
+http://121.29.90.151:7077/rtp/239.253.94.19:6618
+#EXTINF:-1 tvg-name="慢直播19" group-title="🌄 景区慢直播 (85)",慢直播19
+http://120.0.59.192:8188/rtp/239.253.94.19:6618
+#EXTINF:-1 tvg-name="慢直播19" group-title="🌄 景区慢直播 (85)",慢直播19
+http://120.0.49.216:9999/rtp/239.253.94.19:6618
+#EXTINF:-1 tvg-name="慢直播2" group-title="🌄 景区慢直播 (85)",慢直播2
+http://120.0.59.192:8188/rtp/239.253.94.2:6601
+#EXTINF:-1 tvg-name="慢直播20" group-title="🌄 景区慢直播 (85)",慢直播20
+http://121.29.90.151:7077/rtp/239.253.94.20:6619
+#EXTINF:-1 tvg-name="慢直播20" group-title="🌄 景区慢直播 (85)",慢直播20
+http://120.0.49.216:9999/rtp/239.253.94.20:6619
+#EXTINF:-1 tvg-name="慢直播20" group-title="🌄 景区慢直播 (85)",慢直播20
+http://202.99.136.208:8188/rtp/239.253.94.20:6619
+#EXTINF:-1 tvg-name="慢直播21" group-title="🌄 景区慢直播 (85)",慢直播21
+http://121.29.90.151:7077/rtp/239.253.94.21:6620
+#EXTINF:-1 tvg-name="慢直播21" group-title="🌄 景区慢直播 (85)",慢直播21
+http://120.0.49.216:9999/rtp/239.253.94.21:6620
+#EXTINF:-1 tvg-name="慢直播21" group-title="🌄 景区慢直播 (85)",慢直播21
+http://60.4.28.14:8077/rtp/239.253.94.21:6620
+#EXTINF:-1 tvg-name="慢直播22" group-title="🌄 景区慢直播 (85)",慢直播22
+http://120.0.49.216:9999/rtp/239.253.94.22:6621
+#EXTINF:-1 tvg-name="慢直播22" group-title="🌄 景区慢直播 (85)",慢直播22
+http://121.29.90.151:7077/rtp/239.253.94.22:6621
+#EXTINF:-1 tvg-name="慢直播22" group-title="🌄 景区慢直播 (85)",慢直播22
+http://202.99.136.208:8188/rtp/239.253.94.22:6621
+#EXTINF:-1 tvg-name="慢直播23" group-title="🌄 景区慢直播 (85)",慢直播23
+http://121.29.90.151:7077/rtp/239.253.94.23:6622
+#EXTINF:-1 tvg-name="慢直播23" group-title="🌄 景区慢直播 (85)",慢直播23
+http://120.0.49.216:9999/rtp/239.253.94.23:6622
+#EXTINF:-1 tvg-name="慢直播23" group-title="🌄 景区慢直播 (85)",慢直播23
+http://120.0.59.192:8188/rtp/239.253.94.23:6622
+#EXTINF:-1 tvg-name="慢直播24" group-title="🌄 景区慢直播 (85)",慢直播24
+http://121.29.90.151:7077/rtp/239.253.94.24:6623
+#EXTINF:-1 tvg-name="慢直播24" group-title="🌄 景区慢直播 (85)",慢直播24
+http://120.0.59.192:8188/rtp/239.253.94.24:6623
+#EXTINF:-1 tvg-name="慢直播24" group-title="🌄 景区慢直播 (85)",慢直播24
+http://202.99.136.208:8188/rtp/239.253.94.24:6623
+#EXTINF:-1 tvg-name="慢直播3" group-title="🌄 景区慢直播 (85)",慢直播3
+http://121.29.90.151:7077/rtp/239.253.94.3:6602
+#EXTINF:-1 tvg-name="慢直播3" group-title="🌄 景区慢直播 (85)",慢直播3
+http://202.99.136.208:8188/rtp/239.253.94.3:6602
+#EXTINF:-1 tvg-name="慢直播4" group-title="🌄 景区慢直播 (85)",慢直播4
+http://202.99.136.208:8188/rtp/239.253.94.4:6603
+#EXTINF:-1 tvg-name="慢直播4" group-title="🌄 景区慢直播 (85)",慢直播4
+http://60.4.28.14:8077/rtp/239.253.94.4:6603
+#EXTINF:-1 tvg-name="慢直播4" group-title="🌄 景区慢直播 (85)",慢直播4
+http://121.29.90.151:7077/rtp/239.253.94.4:6603
+#EXTINF:-1 tvg-name="慢直播5" group-title="🌄 景区慢直播 (85)",慢直播5
+http://120.0.49.216:9999/rtp/239.253.94.5:6604
+#EXTINF:-1 tvg-name="慢直播5" group-title="🌄 景区慢直播 (85)",慢直播5
+http://202.99.136.208:8188/rtp/239.253.94.5:6604
+#EXTINF:-1 tvg-name="慢直播5" group-title="🌄 景区慢直播 (85)",慢直播5
+http://60.4.28.142:4000/rtp/239.253.94.5:6604
+#EXTINF:-1 tvg-name="慢直播6" group-title="🌄 景区慢直播 (85)",慢直播6
+http://120.0.49.216:9999/rtp/239.253.94.6:6605
+#EXTINF:-1 tvg-name="慢直播6" group-title="🌄 景区慢直播 (85)",慢直播6
+http://202.99.136.208:8188/rtp/239.253.94.6:6605
+#EXTINF:-1 tvg-name="慢直播6" group-title="🌄 景区慢直播 (85)",慢直播6
+http://121.29.90.151:7077/rtp/239.253.94.6:6605
+#EXTINF:-1 tvg-name="慢直播7" group-title="🌄 景区慢直播 (85)",慢直播7
+http://121.29.90.151:7077/rtp/239.253.94.7:6606
+#EXTINF:-1 tvg-name="慢直播7" group-title="🌄 景区慢直播 (85)",慢直播7
+http://202.99.136.208:8188/rtp/239.253.94.7:6606
+#EXTINF:-1 tvg-name="慢直播7" group-title="🌄 景区慢直播 (85)",慢直播7
+http://120.0.49.216:9999/rtp/239.253.94.7:6606
+#EXTINF:-1 tvg-name="慢直播8" group-title="🌄 景区慢直播 (85)",慢直播8
+http://120.0.49.216:9999/rtp/239.253.94.8:6607
+#EXTINF:-1 tvg-name="慢直播8" group-title="🌄 景区慢直播 (85)",慢直播8
+http://202.99.136.208:8188/rtp/239.253.94.8:6607
+#EXTINF:-1 tvg-name="慢直播8" group-title="🌄 景区慢直播 (85)",慢直播8
+http://121.29.90.151:7077/rtp/239.253.94.8:6607
+#EXTINF:-1 tvg-name="慢直播9" group-title="🌄 景区慢直播 (85)",慢直播9
+http://202.99.136.208:8188/rtp/239.253.94.9:6608
+#EXTINF:-1 tvg-name="慢直播9" group-title="🌄 景区慢直播 (85)",慢直播9
+http://120.0.49.216:9999/rtp/239.253.94.9:6608
+#EXTINF:-1 tvg-name="慢直播9" group-title="🌄 景区慢直播 (85)",慢直播9
+http://121.29.90.151:7077/rtp/239.253.94.9:6608
+#EXTINF:-1 tvg-name="慢直播九屏1" group-title="🌄 景区慢直播 (85)",慢直播九屏1
+http://121.29.90.151:7077/rtp/239.253.94.25:6624
+#EXTINF:-1 tvg-name="慢直播九屏1" group-title="🌄 景区慢直播 (85)",慢直播九屏1
+http://120.0.49.216:9999/rtp/239.253.94.25:6624
+#EXTINF:-1 tvg-name="慢直播九屏1" group-title="🌄 景区慢直播 (85)",慢直播九屏1
+http://202.99.136.208:8188/rtp/239.253.94.25:6624
+#EXTINF:-1 tvg-name="慢直播九屏2" group-title="🌄 景区慢直播 (85)",慢直播九屏2
+http://120.0.49.216:9999/rtp/239.253.94.26:6625
+#EXTINF:-1 tvg-name="慢直播九屏2" group-title="🌄 景区慢直播 (85)",慢直播九屏2
+http://121.29.90.151:7077/rtp/239.253.94.26:6625
+#EXTINF:-1 tvg-name="慢直播九屏2" group-title="🌄 景区慢直播 (85)",慢直播九屏2
+http://202.99.136.208:8188/rtp/239.253.94.26:6625
+#EXTINF:-1 tvg-name="慢直播九屏3" group-title="🌄 景区慢直播 (85)",慢直播九屏3
+http://121.29.90.151:7077/rtp/239.253.94.27:6626
+#EXTINF:-1 tvg-name="慢直播九屏3" group-title="🌄 景区慢直播 (85)",慢直播九屏3
+http://120.0.49.216:9999/rtp/239.253.94.27:6626
+#EXTINF:-1 tvg-name="慢直播九屏3" group-title="🌄 景区慢直播 (85)",慢直播九屏3
+http://202.99.136.208:8188/rtp/239.253.94.27:6626
+#EXTINF:-1 tvg-id="澎湃景区" tvg-name="澎湃景区" tvg-logo="https://gh.felicity.ac.cn/https://raw.githubusercontent.com/taksssss/tv/main/icon/澎湃景区.png" group-title="🌄 景区慢直播 (85)",澎湃景区
+https://play-a2.quklive.com/live/1765245429980053.m3u8
+#EXTINF:-1 tvg-id="静心系列《宁静的冬季旋律》" tvg-name="静心系列《宁静的冬季旋律》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《宁静的冬季旋律》.png" group-title="🌄 景区慢直播 (85)",静心系列《宁静的冬季旋律》
+https://vd3.bdstatic.com/mda-rmc4iy91yc1patnp/360p/h264/1765596385896725263/mda-rmc4iy91yc1patnp.mp4
+#EXTINF:-1 tvg-id="静心系列《拥抱冬天》" tvg-name="静心系列《拥抱冬天》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《拥抱冬天》.png" group-title="🌄 景区慢直播 (85)",静心系列《拥抱冬天》
+https://vd3.bdstatic.com/mda-rmc4iy8bq5jgi38u/360p/h264/1765596374077809105/mda-rmc4iy8bq5jgi38u.mp4
+#EXTINF:-1 tvg-id="静心系列《水晶冰川湾》" tvg-name="静心系列《水晶冰川湾》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《水晶冰川湾》.png" group-title="🌄 景区慢直播 (85)",静心系列《水晶冰川湾》
+https://vd3.bdstatic.com/mda-rmc4iydm1hcz0pae/360p/h264/1765596390753990565/mda-rmc4iydm1hcz0pae.mp4
+#EXTINF:-1 tvg-id="静心系列《河畔的大提琴和钢琴》" tvg-name="静心系列《河畔的大提琴和钢琴》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《河畔的大提琴和钢琴》.png" group-title="🌄 景区慢直播 (85)",静心系列《河畔的大提琴和钢琴》
+https://vd3.bdstatic.com/mda-rmc4iydw2bzdy3xj/360p/h264/1765596380252732035/mda-rmc4iydw2bzdy3xj.mp4
+#EXTINF:-1 tvg-id="静心系列《热带泻湖大桥上-II》" tvg-name="静心系列《热带泻湖大桥上-II》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《热带泻湖大桥上-II》.png" group-title="🌄 景区慢直播 (85)",静心系列《热带泻湖大桥上-II》
+https://vd3.bdstatic.com/mda-rmd2xi05rbcxzkdc/360p/h264/1765678346984587087/mda-rmd2xi05rbcxzkdc.mp4
+#EXTINF:-1 tvg-id="静心系列《热带泻湖大桥上-I》" tvg-name="静心系列《热带泻湖大桥上-I》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《热带泻湖大桥上-I》.png" group-title="🌄 景区慢直播 (85)",静心系列《热带泻湖大桥上-I》
+https://vd3.bdstatic.com/mda-rmd27rnn3sp593bm/360p/h264/1765676274352870381/mda-rmd27rnn3sp593bm.mp4
+#EXTINF:-1 tvg-id="静心系列《舒适的冬季氛围》" tvg-name="静心系列《舒适的冬季氛围》" tvg-logo="https://live.fanmingming.cn/tv/静心系列《舒适的冬季氛围》.png" group-title="🌄 景区慢直播 (85)",静心系列《舒适的冬季氛围》
+https://vd3.bdstatic.com/mda-rmc4iygt5f2x1ymm/360p/h264/1765596390826681602/mda-rmc4iygt5f2x1ymm.mp4
