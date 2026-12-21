@@ -60,3 +60,4 @@ gh repo create iptv-live-sources --public --source=. --remote=origin --push
 - 大陆外代理：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_proxy.m3u`
 - 大陆外地区锁/赛事保留：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_geo.m3u`
 - GitHub/网络精选独立对比：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/community.m3u`
+- 精选（凤凰卫视 / 台湾新闻 / 英美等国际新闻 / 英文影视·动漫·体育·喜剧）：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/精选.m3u`（每次同步自动生成，也可单独运行 `python3 -m iptv_sync.curated`）

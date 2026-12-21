@@ -6,6 +6,7 @@ from dataclasses import replace
 from datetime import datetime
 from pathlib import Path
 
+from .curated import build_curated
 from .models import CheckResult, ParseStats
 from .organizer import (
     channel_in_group_sort_key,
@@ -315,6 +316,7 @@ def write_outputs(
     _write_m3u(paths["overseas_proxy"], epg_urls, overseas_proxy, updated_at)
     _write_m3u(paths["overseas_geo"], epg_urls, overseas_geo, updated_at)
     _write_m3u(paths["community"], epg_urls, community_only, updated_at)
+    build_curated(paths["live"], output_dir / "精选.m3u")
     _write_report(
         paths["report"],
         source_label=source_url,
