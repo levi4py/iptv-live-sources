@@ -60,14 +60,14 @@ gh repo create iptv-live-sources --public --source=. --remote=origin --push
 - 大陆外代理：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_proxy.m3u`
 - 大陆外地区锁/赛事保留：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/overseas_geo.m3u`
 - GitHub/网络精选独立对比：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/community.m3u`
-- 精选（凤凰卫视 / 台湾新闻 / 英美等国际新闻 / 英文影视·动漫·体育·喜剧）：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/精选.m3u`（每次同步自动生成，也可单独运行 `python3 -m iptv_sync.curated`）
+- 精选（央视 / 卫视 / 四川与成都 / 凤凰卫视 / 台湾新闻 / 英美等国际新闻 / 英文影视·动漫·体育·喜剧）：`https://raw.githubusercontent.com/<USER>/iptv-live-sources/main/output/curated.m3u`（每次同步自动生成，也可单独运行 `python3 -m iptv_sync.curated`，默认开启探活剔除死链；支持 `--no-probe` 和 `--proxy`）
 
-## 国内加速访问（精选.m3u）
+## 国内加速访问（curated.m3u）
 
 raw.githubusercontent.com 在国内常打不开，可改用镜像（任选其一）：
 
-- jsDelivr：`https://cdn.jsdelivr.net/gh/levi4py/iptv-live-sources@main/output/%E7%B2%BE%E9%80%89.m3u`
-- jsDelivr 备用：`https://fastly.jsdelivr.net/gh/levi4py/iptv-live-sources@main/output/%E7%B2%BE%E9%80%89.m3u`
-- ghproxy：`https://ghfast.top/https://raw.githubusercontent.com/levi4py/iptv-live-sources/main/output/%E7%B2%BE%E9%80%89.m3u`
+- jsDelivr：`https://cdn.jsdelivr.net/gh/levi4py/iptv-live-sources@main/output/curated.m3u`
+- jsDelivr 备用：`https://fastly.jsdelivr.net/gh/levi4py/iptv-live-sources@main/output/curated.m3u`
+- ghproxy：`https://ghfast.top/https://raw.githubusercontent.com/levi4py/iptv-live-sources/main/output/curated.m3u`
 
-说明：`%E7%B2%BE%E9%80%89` 即「精选」的 URL 编码；jsDelivr 有缓存，更新可能延迟；列表中带 `[代理]` 的频道播放时仍需代理。
+说明：jsDelivr 有缓存，更新可能延迟；列表中带 `[代理]` 的频道播放时仍需代理。
