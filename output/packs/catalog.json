@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:53:43",
+  "updated_at": "2026-12-27 14:47:17",
   "total_packs": 16,
   "packs": [
     {
@@ -13,9 +13,9 @@
         "📡 卫视频道",
         "💎 4K超高清"
       ],
-      "unique_channels": 376,
-      "total_links": 782,
-      "direct_links": 782,
+      "unique_channels": 337,
+      "total_links": 698,
+      "direct_links": 698,
       "proxy_links": 0,
       "geo_proxy_links": 0
     },
@@ -29,9 +29,9 @@
         "🏙️ 地方·华东",
         "🏙️ 地方·华南"
       ],
-      "unique_channels": 439,
-      "total_links": 797,
-      "direct_links": 797,
+      "unique_channels": 456,
+      "total_links": 845,
+      "direct_links": 845,
       "proxy_links": 0,
       "geo_proxy_links": 0
     },
@@ -45,9 +45,9 @@
         "🏙️ 地方·西南",
         "🏙️ 地方·华中"
       ],
-      "unique_channels": 262,
-      "total_links": 441,
-      "direct_links": 441,
+      "unique_channels": 259,
+      "total_links": 484,
+      "direct_links": 484,
       "proxy_links": 0,
       "geo_proxy_links": 0
     },
@@ -63,9 +63,9 @@
         "🏙️ 地方·西北",
         "🏙️ 地方频道"
       ],
-      "unique_channels": 649,
-      "total_links": 1075,
-      "direct_links": 1075,
+      "unique_channels": 610,
+      "total_links": 1084,
+      "direct_links": 1084,
       "proxy_links": 0,
       "geo_proxy_links": 0
     },
@@ -80,11 +80,11 @@
         "🇹🇼 台湾",
         "🌊 港澳台"
       ],
-      "unique_channels": 510,
-      "total_links": 755,
-      "direct_links": 41,
-      "proxy_links": 678,
-      "geo_proxy_links": 36
+      "unique_channels": 395,
+      "total_links": 545,
+      "direct_links": 0,
+      "proxy_links": 515,
+      "geo_proxy_links": 30
     },
     {
       "pack_id": "asia_pacific",
@@ -99,11 +99,11 @@
         "🌴 东南亚",
         "🇦🇺 澳新"
       ],
-      "unique_channels": 702,
-      "total_links": 746,
-      "direct_links": 56,
-      "proxy_links": 512,
-      "geo_proxy_links": 178
+      "unique_channels": 206,
+      "total_links": 220,
+      "direct_links": 0,
+      "proxy_links": 122,
+      "geo_proxy_links": 98
     },
     {
       "pack_id": "north_america",
@@ -115,11 +115,11 @@
         "🇺🇸 美国",
         "🇨🇦 加拿大"
       ],
-      "unique_channels": 4176,
-      "total_links": 6008,
-      "direct_links": 16,
-      "proxy_links": 5655,
-      "geo_proxy_links": 337
+      "unique_channels": 3200,
+      "total_links": 4570,
+      "direct_links": 0,
+      "proxy_links": 3198,
+      "geo_proxy_links": 1372
     },
     {
       "pack_id": "europe",
@@ -133,11 +133,11 @@
         "🇩🇪 德国",
         "🇪🇺 欧洲多语"
       ],
-      "unique_channels": 1218,
-      "total_links": 1294,
-      "direct_links": 23,
-      "proxy_links": 976,
-      "geo_proxy_links": 295
+      "unique_channels": 291,
+      "total_links": 315,
+      "direct_links": 0,
+      "proxy_links": 104,
+      "geo_proxy_links": 211
     },
     {
       "pack_id": "global_general",
@@ -149,11 +149,11 @@
         "🎞️ 海外4K",
         "🌍 国际综合"
       ],
-      "unique_channels": 3207,
-      "total_links": 3664,
-      "direct_links": 5,
-      "proxy_links": 3519,
-      "geo_proxy_links": 140
+      "unique_channels": 761,
+      "total_links": 1013,
+      "direct_links": 0,
+      "proxy_links": 887,
+      "geo_proxy_links": 126
     },
     {
       "pack_id": "topic_movies",
@@ -164,11 +164,11 @@
       "groups": [
         "🎬 影视剧场"
       ],
-      "unique_channels": 1020,
-      "total_links": 1371,
-      "direct_links": 1371,
-      "proxy_links": 0,
-      "geo_proxy_links": 0
+      "unique_channels": 958,
+      "total_links": 1316,
+      "direct_links": 1215,
+      "proxy_links": 79,
+      "geo_proxy_links": 22
     },
     {
       "pack_id": "topic_sports",
@@ -180,11 +180,11 @@
         "⚽ 体育赛事",
         "🏀 海外赛事"
       ],
-      "unique_channels": 356,
-      "total_links": 470,
-      "direct_links": 299,
-      "proxy_links": 61,
-      "geo_proxy_links": 110
+      "unique_channels": 320,
+      "total_links": 431,
+      "direct_links": 304,
+      "proxy_links": 18,
+      "geo_proxy_links": 109
     },
     {
       "pack_id": "topic_kids",
@@ -195,11 +195,11 @@
       "groups": [
         "🧸 少儿动画"
       ],
-      "unique_channels": 338,
-      "total_links": 477,
-      "direct_links": 477,
-      "proxy_links": 0,
-      "geo_proxy_links": 0
+      "unique_channels": 500,
+      "total_links": 620,
+      "direct_links": 589,
+      "proxy_links": 24,
+      "geo_proxy_links": 7
     },
     {
       "pack_id": "topic_docu_edu",
@@ -210,11 +210,11 @@
       "groups": [
         "🎓 科教纪实"
       ],
-      "unique_channels": 81,
-      "total_links": 134,
-      "direct_links": 134,
-      "proxy_links": 0,
-      "geo_proxy_links": 0
+      "unique_channels": 59,
+      "total_links": 110,
+      "direct_links": 98,
+      "proxy_links": 10,
+      "geo_proxy_links": 2
     },
     {
       "pack_id": "topic_news_music",
@@ -226,11 +226,11 @@
         "📰 新闻财经",
         "🎵 音乐综艺"
       ],
-      "unique_channels": 2141,
-      "total_links": 2955,
-      "direct_links": 2955,
-      "proxy_links": 0,
-      "geo_proxy_links": 0
+      "unique_channels": 1579,
+      "total_links": 2312,
+      "direct_links": 2263,
+      "proxy_links": 37,
+      "geo_proxy_links": 12
     },
     {
       "pack_id": "topic_lifestyle",
@@ -242,9 +242,9 @@
         "🎭 戏曲生活",
         "🌄 景区慢直播"
       ],
-      "unique_channels": 68,
-      "total_links": 146,
-      "direct_links": 146,
+      "unique_channels": 70,
+      "total_links": 142,
+      "direct_links": 142,
       "proxy_links": 0,
       "geo_proxy_links": 0
     },
@@ -258,9 +258,9 @@
         "🎮 网络轮播",
         "📻 广播与专线"
       ],
-      "unique_channels": 965,
-      "total_links": 1006,
-      "direct_links": 1006,
+      "unique_channels": 812,
+      "total_links": 843,
+      "direct_links": 843,
       "proxy_links": 0,
       "geo_proxy_links": 0
     }
